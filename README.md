@@ -1,0 +1,57 @@
+# MORPH — experimental results
+
+Results, evaluation metrics and figures of **MORPH (MetaRefactor)**, a Graph RAG-enhanced multi-optimizer framework
+for LLM-based code refactoring, developed for a Master's thesis at the Arab Academy for Science, Technology and
+Maritime Transport (2026).
+
+MORPH builds an AST knowledge graph of a Java repository, detects code smells (heuristic analyzer + SonarQube),
+selects which smells to fix with multi-objective optimizers, lets an LLM refactor the selected code regions with
+Graph RAG context, and verifies every change with Defects4J (compile, tests, coverage) and a SonarQube re-scan.
+
+Every number in this repository comes from an executed run; values that were not measured are reported as
+"not measured", never filled in. The framework source code is not part of this repository.
+
+## Subjects and setup
+
+- Subjects: Defects4J **Lang-1f** and **Lang-5f** (Apache Commons Lang, fixed versions).
+- Closed loop: 3 refactoring rounds per run, 6 seeds per bug and condition.
+- Verification: Defects4J compile/test/coverage before and after, SonarQube before/after scans.
+- Statistics: Wilcoxon signed-rank on runs paired by bug + seed (Mann-Whitney U otherwise), Vargha-Delaney A12,
+  Holm-Bonferroni correction.
+
+## Experiments
+
+| Folder | What it answers | Summary |
+| :-- | :-- | :-- |
+| `experiments_out/rq1/` | RQ1: offline benchmark of 12 multi-objective optimizers + HQ-CCMO ablation (30 runs × 3000 evaluations per optimizer) | [Lang-1f](experiments_out/rq1/Lang-1f/README.md), [Lang-5f](experiments_out/rq1/Lang-5f/README.md) |
+| `experiments_out/lang-thesis-gpu/` | Fix-selection conditions (HQ-CCMO, Optuna MOTPE, all smells, random-k, greedy-k) with qwen2.5-coder:7b, 60 runs | [summary](experiments_out/lang-thesis-gpu/summary/README.md) |
+| `experiments_compare/lang-thesis-gemma4/` | Same 60 runs with gemma4:26b | [summary](experiments_compare/lang-thesis-gemma4/summary/README.md) |
+| `experiments_compare/lang-thesis-anthropic/` | Same 60 runs with Claude Sonnet (claude-sonnet-5-5) | [summary](experiments_compare/lang-thesis-anthropic/summary/README.md) |
+| `experiments_compare/lang-thesis-prompt-ablation/` | Prompt ablation: with vs without Graph RAG context, and a Java 6 language-level rule (qwen2.5-coder:7b, 36 runs) | [summary](experiments_compare/lang-thesis-prompt-ablation/summary/README.md) |
+| `experiments_compare/model_comparison/` | Cross-model comparison (qwen2.5-coder:7b vs gemma4:26b vs Claude) from identical start states, incl. efficiency (time, tokens) | [README](experiments_compare/model_comparison/README.md) |
+
+## Layout
+
+```
+<experiment>/summary/README.md       statistics per condition (median [Q1, Q3], Holm p, A12) with figures
+<experiment>/summary/cells.csv       one row per run (cell): bug, seed, condition, all metrics
+<experiment>/summary/stats.csv       statistical tests vs the reference condition
+<experiment>/summary/figures/*.svg   box plots / convergence per metric
+<experiment>/runs/cNNN/tables/*.csv  per-run tables: smells, smell outcomes, files, rounds, Defects4J,
+                                     changed-code coverage, SonarQube measures and rules, LLM token usage
+<experiment>/runs/cNNN/figures/*.svg per-run figures
+rq1/<bug>/tables/*.csv               optimizer and ablation results (per optimizer and per run)
+```
+
+The mapping from run folder (`cNNN`) to bug, seed and condition is in each experiment's `summary/cells.csv`.
+
+## License and citation
+
+The results, tables and figures are licensed under
+[Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE): you may share and adapt them, including
+commercially, as long as you give appropriate credit. Please cite this repository (see `CITATION.cff` or the
+"Cite this repository" button) and the thesis.
+
+Apache Commons Lang file names and rule identifiers that appear in the tables belong to their respective projects.
+
+Contact: Abdelrahman Amer — A.Mohamed33802@student.aast.edu

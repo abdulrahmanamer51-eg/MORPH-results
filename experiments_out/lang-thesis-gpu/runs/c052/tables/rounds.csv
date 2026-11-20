@@ -1,0 +1,4 @@
+round,strategy,algorithm,candidates,exhausted,approved,files_sent,files_changed,kept,verdict,removed,not_removed,llm_failed,compile_reverted,regression,smells_remaining,sonar_remaining,original_smells_removed,debt_remaining_min,files_changed_total,duration_ms
+1,optimizer,OPTUNA_MOTPE,684,0,406,5,4,true,NO_REGRESSIONS,11,89,0,22,0,674,493,11,9772,4,1915146
+2,optimizer,OPTUNA_MOTPE,620,54,358,5,1,true,NO_REGRESSIONS,2,33,0,58,0,672,491,13,9768,4,1716522
+3,optimizer,OPTUNA_MOTPE,577,95,330,5,1,true,NO_REGRESSIONS,1,19,0,41,0,671,490,14,9764,4,1630552

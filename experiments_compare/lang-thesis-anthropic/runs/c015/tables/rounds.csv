@@ -1,0 +1,4 @@
+round,strategy,algorithm,candidates,exhausted,approved,files_sent,files_changed,kept,verdict,removed,not_removed,llm_failed,compile_reverted,regression,smells_remaining,sonar_remaining,original_smells_removed,debt_remaining_min,files_changed_total,duration_ms
+1,greedy,HYBRID_QUANTUM_CIRCULAR_MEMETIC,676,0,367,5,4,true,NO_REGRESSIONS,7,145,8,0,0,667,485,9,9723,4,244022
+2,greedy,HYBRID_QUANTUM_CIRCULAR_MEMETIC,582,85,291,5,4,true,NO_REGRESSIONS,7,32,0,18,0,667,484,16,9629,8,360160
+3,greedy,HYBRID_QUANTUM_CIRCULAR_MEMETIC,569,98,274,5,4,true,NO_REGRESSIONS,13,40,8,0,0,656,475,29,9546,12,234796

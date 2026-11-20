@@ -1,0 +1,2 @@
+model,trained_context,max_usable_context,calls,retries,prompt_tokens,output_tokens,max_prompt_tokens,max_num_ctx,graph_context_lines_dropped,prompts_not_fitting,not_fitting_detail
+gemma4:26b,262144,32768,37,0,69966,20152,5684,16384,0,0,

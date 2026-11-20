@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use these results, please cite them as below."
+type: dataset
+title: "MORPH: Experimental results of Graph RAG and Multi-Objective Optimization for LLM-Based Code Refactoring"
+abstract: >-
+  Experimental results, evaluation metrics and figures of MORPH (MetaRefactor), a Graph RAG-enhanced
+  multi-optimizer framework for automated code quality improvement and refactoring, evaluated on
+  Defects4J (Apache Commons Lang) with SonarQube code quality assessments.
+authors:
+  - given-names: Abdelrahman
+    family-names: Amer
+    affiliation: Arab Academy for Science, Technology and Maritime Transport
+    email: A.Mohamed33802@student.aast.edu
+repository-code: "https://github.com/abdulrahmanamer51-eg/MORPH-results"
+license: CC-BY-4.0
+date-released: 2026-11-20
+keywords:
+  - refactoring
+  - code smells
+  - large language models
+  - graph RAG
+  - multi-objective optimization
+  - SonarQube
+  - Defects4J
+references:
+  - type: thesis
+    title: "MetaRefactor: Graph RAG and Multi-Objective Optimization for LLM-Based Code Refactoring"
+    thesis-type: "Master's thesis"
+    authors:
+      - given-names: Abdelrahman
+        family-names: Amer
+    institution:
+      name: Arab Academy for Science, Technology and Maritime Transport
+    year: 2026

@@ -1,0 +1,5 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,17,7,6,85.7
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,380,373,98.2,98.2,159,79,79,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,6,3,3,100
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,143,136,95.1,95.1,26,11,11,100

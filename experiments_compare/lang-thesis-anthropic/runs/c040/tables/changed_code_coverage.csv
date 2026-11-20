@@ -1,0 +1,13 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,5590,1216,1215,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1345,1325,98.5,98.5,6868,1337,1317,98.5
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,38,9,6,66.7
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,322,310,96.3,96.3,102,38,38,100
+src/main/java/org/apache/commons/lang3/ClassUtils.java,299,285,95.3,95.3,24,10,10,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,42,11,11,100
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,371,364,98.1,98.1,166,77,76,98.7
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,2,1,1,100
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,130,124,95.4,95.4,62,23,23,100
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,252,239,94.8,94.8,85,46,46,100
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,186,151,81.2,81.2,52,25,23,92
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,78,67,85.9,85.9,19,4,4,100

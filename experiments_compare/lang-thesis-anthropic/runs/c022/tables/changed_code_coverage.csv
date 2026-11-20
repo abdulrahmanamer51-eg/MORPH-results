@@ -1,0 +1,10 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,4625,1006,1005,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,7100,1361,1340,98.5
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,31,8,4,50
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,322,310,96.3,96.3,2,0,0,
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,53,17,17,100
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,380,373,98.2,98.2,168,70,69,98.6
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,234,214,91.5,91.5,49,16,15,93.8
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,2,1,1,100
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,250,230,92,92,28,9,9,100

@@ -1,0 +1,3 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,5508,1199,1198,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,7101,1361,1340,98.5

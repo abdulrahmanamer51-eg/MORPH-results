@@ -1,0 +1,5 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,6987,1353,1332,98.4
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,748,739,98.8,98.8,2,2,2,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,114,37,37,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,15,6,6,100

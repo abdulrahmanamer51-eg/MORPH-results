@@ -1,0 +1,10 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,7096,1361,1340,98.5
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,52,20,16,80
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,322,310,96.3,96.3,108,52,52,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,86,36,36,100
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,380,373,98.2,98.2,58,26,26,100
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,234,214,91.5,91.5,59,30,30,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,3,3,3,100
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,259,246,95,95,82,37,37,100
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,186,151,81.2,81.2,14,9,9,100

@@ -1,0 +1,109 @@
+path,language,status,loc_after,smells_before,smells_fixed,smells_remaining,complexity_before,complexity_after,debt_before_min,debt_saved_min,llm_model,optimizer_decision,note
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,Java,REFACTORED,5823,65,1,64,599,598,1476,0,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 32/65 fixes,"Kept change (last modified in round 1): heuristic smells 5 -> 5, branch complexity 599 -> 598 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/StringUtils.java,Java,REFACTORED,7368,68,8,60,633,632,1005,75,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 12/62 fixes,"Kept change (last modified in round 3): heuristic smells 25 -> 21, branch complexity 633 -> 632 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,Java,SKIPPED,2982,27,0,27,350,350,283,0,,OPTUNA_MOTPE approved 13/27 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/SystemUtils.java,Java,SKIPPED,1461,3,0,3,17,17,20,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,Java,REFACTORED,1105,19,4,15,49,47,310,35,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 12/19 fixes,"Kept change (last modified in round 2): heuristic smells 4 -> 2, branch complexity 49 -> 47 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Java,REFACTORED,1899,23,2,21,159,161,302,0,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 11/22 fixes,"Kept change (last modified in round 3): heuristic smells 8 -> 8, branch complexity 159 -> 161 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/ClassUtils.java,Java,REFACTORED,1128,21,3,18,94,93,394,0,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 14/21 fixes,"Kept change (last modified in round 2): heuristic smells 5 -> 5, branch complexity 94 -> 93 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java,Java,SKIPPED,2281,5,0,5,213,213,111,0,,OPTUNA_MOTPE approved 3/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/reflect/MethodUtils.java,Java,SKIPPED,522,2,0,2,4,4,45,0,,OPTUNA_MOTPE approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/Validate.java,Java,SKIPPED,1081,26,0,26,57,57,265,0,,OPTUNA_MOTPE approved 13/26 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/Conversion.java,Java,REFACTORED,1567,35,12,23,212,134,612,175,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 13/28 fixes,"Kept change (last modified in round 3): heuristic smells 28 -> 18, branch complexity 212 -> 134 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,Java,SKIPPED,1437,10,0,10,192,192,246,0,,OPTUNA_MOTPE approved 5/10 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,Java,SKIPPED,1262,12,0,12,124,124,175,0,,OPTUNA_MOTPE approved 6/12 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,Java,SKIPPED,924,21,0,21,59,59,186,0,,OPTUNA_MOTPE approved 15/21 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,Java,SKIPPED,1009,14,0,14,82,82,186,0,,OPTUNA_MOTPE approved 7/14 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,Java,SKIPPED,698,14,0,14,66,66,136,0,,OPTUNA_MOTPE approved 9/14 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,Java,REFACTORED,776,16,2,15,63,62,268,-15,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 13/16 fixes,"Kept change (last modified in round 2): heuristic smells 5 -> 5, branch complexity 63 -> 62 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/RandomStringUtils.java,Java,SKIPPED,336,4,0,4,12,12,63,0,,OPTUNA_MOTPE approved 2/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,Java,REFACTORED,1094,20,1,19,117,117,353,0,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 12/20 fixes,"Kept change (last modified in round 1): heuristic smells 5 -> 5, branch complexity 117 -> 117 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,Java,REFACTORED,800,11,4,7,70,76,231,20,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 9/11 fixes,"Kept change (last modified in round 3): heuristic smells 3 -> 2, branch complexity 70 -> 76 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,Java,SKIPPED,946,23,0,23,103,103,190,0,,OPTUNA_MOTPE approved 12/23 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,Java,SKIPPED,1022,11,0,11,112,112,134,0,,OPTUNA_MOTPE approved 6/11 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Java,SKIPPED,961,15,0,15,108,108,171,0,,OPTUNA_MOTPE approved 11/15 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,Java,SKIPPED,1115,13,0,13,78,78,234,0,,OPTUNA_MOTPE approved 7/13 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java,Java,SKIPPED,1081,1,0,1,63,63,30,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java,Java,SKIPPED,963,6,0,6,61,61,116,0,,OPTUNA_MOTPE approved 4/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/StringEscapeUtils.java,Java,SKIPPED,664,3,0,3,21,21,35,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,Java,REFACTORED,678,16,1,15,39,34,243,15,Anthropic (claude-sonnet-5-5),OPTUNA_MOTPE approved 11/16 fixes,"Kept change (last modified in round 3): heuristic smells 3 -> 2, branch complexity 39 -> 34 (vs. the original code)"
+src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java,Java,SKIPPED,692,4,0,4,38,38,67,0,,OPTUNA_MOTPE approved 1/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,Java,SKIPPED,498,10,0,10,44,44,79,0,,OPTUNA_MOTPE approved 7/10 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,Java,SKIPPED,426,14,0,14,14,14,105,0,,OPTUNA_MOTPE approved 10/14 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/time/FastDateFormat.java,Java,SKIPPED,591,3,0,3,36,36,50,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/time/StopWatch.java,Java,SKIPPED,383,1,0,1,28,28,20,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/Range.java,Java,SKIPPED,496,4,0,4,42,42,120,0,,OPTUNA_MOTPE approved 2/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/EnumUtils.java,Java,SKIPPED,312,4,0,4,23,23,30,0,,OPTUNA_MOTPE approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/CharUtils.java,Java,SKIPPED,540,5,0,5,37,37,55,0,,OPTUNA_MOTPE approved 2/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/reflect/ConstructorUtils.java,Java,SKIPPED,284,3,0,3,4,4,15,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,Java,SKIPPED,536,12,0,12,59,59,151,0,,OPTUNA_MOTPE approved 7/12 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/concurrent/TimedSemaphore.java,Java,SKIPPED,423,2,0,2,22,22,25,0,,OPTUNA_MOTPE approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,Java,SKIPPED,325,9,0,9,38,38,72,0,,OPTUNA_MOTPE approved 5/9 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,Java,SKIPPED,219,7,0,7,19,19,75,0,,OPTUNA_MOTPE approved 3/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/BitField.java,Java,SKIPPED,284,4,0,4,17,17,36,0,,OPTUNA_MOTPE approved 3/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java,Java,SKIPPED,353,2,0,2,17,17,35,0,,OPTUNA_MOTPE approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/concurrent/BasicThreadFactory.java,Java,CLEAN_PRESERVED,384,0,0,0,19,19,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/concurrent/BackgroundInitializer.java,Java,SKIPPED,336,1,0,1,17,17,2,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/time/DateFormatUtils.java,Java,SKIPPED,324,3,0,3,16,16,50,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,Java,SKIPPED,372,7,0,7,58,58,90,0,,OPTUNA_MOTPE approved 4/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/StrMatcher.java,Java,SKIPPED,437,1,0,1,28,28,5,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/concurrent/ConcurrentUtils.java,Java,CLEAN_PRESERVED,392,0,0,0,22,22,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java,Java,SKIPPED,186,6,0,6,20,20,62,0,,OPTUNA_MOTPE approved 5/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/event/EventListenerSupport.java,Java,CLEAN_PRESERVED,319,1,0,1,18,18,5,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/lang3/builder/StandardToStringStyle.java,Java,SKIPPED,561,1,0,1,40,40,30,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,Java,SKIPPED,326,11,0,11,24,24,175,0,,OPTUNA_MOTPE approved 7/11 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/CharRange.java,Java,SKIPPED,361,3,0,3,32,32,25,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/mutable/MutableDouble.java,Java,SKIPPED,316,3,0,3,20,20,40,0,,OPTUNA_MOTPE approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/mutable/MutableFloat.java,Java,SKIPPED,317,3,0,3,20,20,40,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/mutable/MutableShort.java,Java,SKIPPED,287,2,0,2,20,20,35,0,,OPTUNA_MOTPE approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/mutable/MutableByte.java,Java,SKIPPED,287,2,0,2,20,20,35,0,,OPTUNA_MOTPE approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/mutable/MutableLong.java,Java,SKIPPED,277,2,0,2,19,19,35,0,,OPTUNA_MOTPE approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/mutable/MutableInt.java,Java,SKIPPED,277,2,0,2,19,19,35,0,,OPTUNA_MOTPE approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/JavaVersion.java,Java,SKIPPED,211,2,0,2,22,22,35,0,,OPTUNA_MOTPE approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/CharSet.java,Java,SKIPPED,279,1,0,1,18,18,5,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/CharSetUtils.java,Java,SKIPPED,251,2,0,2,25,25,6,0,,OPTUNA_MOTPE approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/exception/ContextedRuntimeException.java,Java,CLEAN_PRESERVED,255,0,0,0,9,9,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/tuple/Pair.java,Java,CLEAN_PRESERVED,180,0,0,0,12,12,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/exception/ContextedException.java,Java,CLEAN_PRESERVED,254,0,0,0,9,9,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/math/IEEE754rUtils.java,Java,SKIPPED,266,1,0,1,32,32,5,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/tuple/Triple.java,Java,CLEAN_PRESERVED,161,0,0,0,11,11,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/FormattableUtils.java,Java,SKIPPED,152,1,0,1,1,1,5,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/event/EventUtils.java,Java,SKIPPED,132,1,0,1,8,8,5,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/concurrent/AtomicSafeInitializer.java,Java,CLEAN_PRESERVED,98,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/concurrent/AtomicInitializer.java,Java,CLEAN_PRESERVED,108,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/concurrent/LazyInitializer.java,Java,SKIPPED,121,1,0,1,4,4,20,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/tuple/ImmutablePair.java,Java,CLEAN_PRESERVED,105,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/StrLookup.java,Java,SKIPPED,173,2,0,2,6,6,25,0,,OPTUNA_MOTPE approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,Java,SKIPPED,140,10,0,10,12,12,89,0,,OPTUNA_MOTPE approved 3/10 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/translate/CharSequenceTranslator.java,Java,CLEAN_PRESERVED,126,0,0,0,13,13,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/time/DatePrinter.java,Java,SKIPPED,126,1,0,1,0,0,15,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/mutable/MutableBoolean.java,Java,SKIPPED,197,3,0,3,12,12,15,0,,OPTUNA_MOTPE approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/tuple/MutablePair.java,Java,SKIPPED,125,3,0,3,6,6,90,0,,OPTUNA_MOTPE approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/tuple/ImmutableTriple.java,Java,CLEAN_PRESERVED,105,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java,Java,SKIPPED,140,2,0,2,13,13,35,0,,OPTUNA_MOTPE approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/concurrent/CallableBackgroundInitializer.java,Java,CLEAN_PRESERVED,127,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/tuple/MutableTriple.java,Java,CLEAN_PRESERVED,134,0,0,0,7,7,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/CharEncoding.java,Java,SKIPPED,106,1,0,1,3,3,5,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/exception/DefaultExceptionContext.java,Java,SKIPPED,166,1,0,1,20,20,15,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/time/DateParser.java,Java,CLEAN_PRESERVED,100,1,0,1,0,0,15,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/lang3/concurrent/ConstantInitializer.java,Java,CLEAN_PRESERVED,130,0,0,0,7,7,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityEscaper.java,Java,CLEAN_PRESERVED,120,0,0,0,8,8,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/translate/JavaUnicodeEscaper.java,Java,CLEAN_PRESERVED,115,0,0,0,5,5,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/CompositeFormat.java,Java,CLEAN_PRESERVED,117,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/exception/ExceptionContext.java,Java,CLEAN_PRESERVED,104,0,0,0,7,7,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/mutable/MutableObject.java,Java,SKIPPED,130,1,0,1,8,8,30,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/text/translate/LookupTranslator.java,Java,CLEAN_PRESERVED,86,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/translate/UnicodeUnescaper.java,Java,CLEAN_PRESERVED,67,0,0,0,6,6,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/translate/OctalUnescaper.java,Java,CLEAN_PRESERVED,61,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/concurrent/ConcurrentException.java,Java,CLEAN_PRESERVED,71,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/builder/Builder.java,Java,CLEAN_PRESERVED,90,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/concurrent/ConcurrentRuntimeException.java,Java,CLEAN_PRESERVED,73,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/translate/AggregateTranslator.java,Java,CLEAN_PRESERVED,61,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/SerializationException.java,Java,CLEAN_PRESERVED,79,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/translate/CodePointTranslator.java,Java,CLEAN_PRESERVED,57,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/builder/IDKey.java,Java,SKIPPED,75,1,0,1,4,4,2,0,,OPTUNA_MOTPE approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/lang3/concurrent/ConcurrentInitializer.java,Java,CLEAN_PRESERVED,55,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/mutable/Mutable.java,Java,CLEAN_PRESERVED,55,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/exception/CloneFailedException.java,Java,CLEAN_PRESERVED,63,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/text/FormatFactory.java,Java,CLEAN_PRESERVED,43,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/lang3/time/FormatCache.java,Java,SKIPPED,268,5,0,5,23,23,52,0,,OPTUNA_MOTPE approved 4/5 fixes,Not sent to the LLM: run-type limit of 5 files

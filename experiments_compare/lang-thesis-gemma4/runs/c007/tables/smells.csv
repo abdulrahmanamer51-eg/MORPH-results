@@ -1,0 +1,677 @@
+path,smell,category,rule,node,line_start,line_end,severity,debt_min,fixed_by_name
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toMap,236,236,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,321,321,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,337,337,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,353,353,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,369,369,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,385,385,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,401,401,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,417,417,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,433,433,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,clone,449,449,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,848,848,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,891,891,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,930,930,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,969,969,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,1008,1008,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,1047,1047,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,1086,1086,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,1125,1125,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,subarray,1164,1164,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1196,1196,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1214,1214,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1232,1232,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1250,1250,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1268,1268,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1286,1286,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1304,1304,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1322,1322,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1126,SonarQube,java:S1126,isSameLength,1340,1340,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1872,SonarQube,java:S1872,isSameType,1389,1389,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,indexOf,1636,1657,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,lastIndexOf,1687,1710,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2693,2693,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2715,2715,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,2737,2737,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2761,2761,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2783,2783,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,2805,2805,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2829,2829,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2851,2851,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,2873,2873,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2897,2897,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2919,2919,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,2941,2941,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2965,2965,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,2987,2987,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,3009,3009,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,3033,3033,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,3055,3055,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,3077,3077,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,3101,3101,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,3123,3123,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,3145,3145,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,3169,3169,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toPrimitive,3191,3191,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1168,SonarQube,java:S1168,toObject,3213,3213,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S2259,SonarQube,java:S2259,remove,4932,4932,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,removeAll,5747,5787,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,removeAll,5747,5787,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S3776,SonarQube,java:S3776,removeAll,5747,5747,CRITICAL,8,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S2259,SonarQube,java:S2259,removeAll,5768,5768,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S2259,SonarQube,java:S2259,removeAll,5772,5772,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S125,SonarQube,java:S125,removeAll,5802,5802,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S2259,SonarQube,java:S2259,removeAll,5807,5807,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ArrayUtils,44,5827,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,SonarQube: S1118,SonarQube,java:S1118,ArrayUtils,137,137,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isBlank,261,261,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S2259,SonarQube,java:S2259,stripToNull,426,426,MAJOR,10,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,indexOfAny,1433,1433,CRITICAL,9,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,containsAny,1515,1543,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,containsAny,1515,1515,CRITICAL,14,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,indexOfAnyBut,1606,1606,CRITICAL,11,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1119,SonarQube,java:S1119,indexOfAnyBut,1614,1614,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S135,SonarQube,java:S135,indexOfAnyBut,1617,1617,MINOR,20,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,containsNone,1771,1799,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,containsNone,1771,1771,CRITICAL,14,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S135,SonarQube,java:S135,indexOfAny,1870,1870,MINOR,20,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,substring,2015,2046,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,substring,2015,2046,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,substringsBetween,2415,2415,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S135,SonarQube,java:S135,substringsBetween,2425,2425,MINOR,20,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,substringsBetween,2439,2439,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,splitWorker,2843,2875,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,splitWorker,2843,2875,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,splitWorker,2847,2847,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1659,SonarQube,java:S1659,splitWorker,2854,2854,MINOR,2,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,splitWorker,2968,3051,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,splitWorker,2968,3051,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,splitWorker,2968,2968,CRITICAL,43,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,splitWorker,2974,2974,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1659,SonarQube,java:S1659,splitWorker,2982,2982,MINOR,2,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,splitByCharacterType,3118,3148,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,splitByCharacterType,3120,3120,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,join,3973,4003,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,join,3973,4003,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3358,SonarQube,java:S3358,replace,4421,4421,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,overlay,4830,4860,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,overlay,4830,4860,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,repeat,5012,5049,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,repeat,5012,5049,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,rightPad,5191,5220,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,leftPad,5303,5332,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAlpha,5745,5745,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAlphaSpace,5780,5780,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAlphanumeric,5815,5815,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAlphanumericSpace,5850,5850,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAsciiPrintable,5889,5889,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isNumeric,5932,5932,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isNumericSpace,5969,5969,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isWhitespace,6002,6002,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAllLowerCase,6034,6034,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAllUpperCase,6066,6066,MINOR,5,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,abbreviate,6286,6313,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,indexOfDifference,6485,6541,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,indexOfDifference,6485,6541,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,indexOfDifference,6485,6485,CRITICAL,10,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getLevenshteinDistance,6634,6709,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getLevenshteinDistance,6634,6709,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1197,SonarQube,java:S1197,getLevenshteinDistance,6674,6674,MINOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1197,SonarQube,java:S1197,getLevenshteinDistance,6675,6675,MINOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1197,SonarQube,java:S1197,getLevenshteinDistance,6676,6676,MINOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S117,SonarQube,java:S117,getLevenshteinDistance,6682,6682,MINOR,2,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getLevenshteinDistance,6743,6870,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getLevenshteinDistance,6743,6870,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,getLevenshteinDistance,6743,6743,CRITICAL,13,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1197,SonarQube,java:S1197,getLevenshteinDistance,6814,6814,MINOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1197,SonarQube,java:S1197,getLevenshteinDistance,6815,6815,MINOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1197,SonarQube,java:S1197,getLevenshteinDistance,6816,6816,MINOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,StringUtils,114,7357,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1118,SonarQube,java:S1118,StringUtils,191,191,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,StringUtils,2700,2700,CRITICAL,17,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,StringUtils,2703,2703,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S3776,SonarQube,java:S3776,StringUtils,4577,4577,CRITICAL,32,true
+src/main/java/org/apache/commons/lang3/StringUtils.java,SonarQube: S1854,SonarQube,java:S1854,StringUtils,4670,4670,MAJOR,1,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1161,SonarQube,java:S1161,isEmpty,277,277,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,toCharArray,360,360,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,toCharArray,381,381,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,getChars,411,411,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,insert,1516,1516,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,insert,1542,1542,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S127,SonarQube,java:S127,deleteAll,1701,1701,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S127,SonarQube,java:S127,deleteAll,1708,1708,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,replaceImpl,1806,1816,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,indexOf,2331,2358,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1119,SonarQube,java:S1119,indexOf,2348,2348,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,lastIndexOf,2454,2479,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S3776,SonarQube,java:S3776,lastIndexOf,2454,2454,CRITICAL,8,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1119,SonarQube,java:S1119,lastIndexOf,2465,2465,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,equalsIgnoreCase,2653,2653,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,equalsIgnoreCase,2654,2654,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,equals,2679,2679,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,equals,2680,2680,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,hashCode,2711,2711,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,StrBuilder,75,2982,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1135,SonarQube,java:S1135,StrBuilder,90,90,INFO,,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1135,SonarQube,java:S1135,StrBuilder,92,92,INFO,,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S127,SonarQube,java:S127,StrBuilder,1999,1999,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S125,SonarQube,java:S125,StrBuilder,2620,2620,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1125,SonarQube,java:S1125,StrBuilder,2860,2860,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S1197,SonarQube,java:S1197,StrBuilder,2868,2868,MINOR,5,true
+src/main/java/org/apache/commons/lang3/text/StrBuilder.java,SonarQube: S2184,SonarQube,java:S2184,StrBuilder,2891,2891,MINOR,5,false
+src/main/java/org/apache/commons/lang3/SystemUtils.java,SonarQube: S106,SonarQube,java:S106,getSystemProperty,1324,1324,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/SystemUtils.java,SonarQube: S1125,SonarQube,java:S1125,isJavaAwtHeadless,1369,1369,MINOR,5,false
+src/main/java/org/apache/commons/lang3/SystemUtils.java,SonarQube: S1118,SonarQube,java:S1118,SystemUtils,1456,1456,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,isAssignable,112,168,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,isAssignable,112,168,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S3776,SonarQube,java:S3776,isAssignable,112,112,CRITICAL,6,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S6213,SonarQube,java:S6213,unrollVariableAssignments,237,237,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S135,SonarQube,java:S135,unrollVariableAssignments,239,239,MINOR,20,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getClosestParentType,797,835,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getClosestParentType,797,835,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S1118,SonarQube,java:S1118,TypeUtils,50,50,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S2259,SonarQube,java:S2259,TypeUtils,219,219,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S6213,SonarQube,java:S6213,TypeUtils,219,219,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S3776,SonarQube,java:S3776,TypeUtils,260,260,CRITICAL,9,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S125,SonarQube,java:S125,TypeUtils,319,319,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S3776,SonarQube,java:S3776,TypeUtils,336,336,CRITICAL,18,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S3776,SonarQube,java:S3776,TypeUtils,545,545,CRITICAL,7,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S1168,SonarQube,java:S1168,TypeUtils,570,570,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S1168,SonarQube,java:S1168,TypeUtils,582,582,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S1168,SonarQube,java:S1168,TypeUtils,604,604,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S1168,SonarQube,java:S1168,TypeUtils,654,654,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,SonarQube: S1168,SonarQube,java:S1168,TypeUtils,716,716,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S1172,SonarQube,java:S1172,parseDateStrictly,331,331,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,modify,956,1092,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,modify,956,1092,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S3776,SonarQube,java:S3776,modify,956,956,CRITICAL,56,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S131,SonarQube,java:S131,modify,1047,1047,CRITICAL,5,true
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S1301,SonarQube,java:S1301,modify,1047,1047,MINOR,5,true
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,iterator,1152,1222,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,iterator,1152,1222,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S131,SonarQube,java:S131,iterator,1182,1182,CRITICAL,5,true
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getFragment,1682,1722,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getFragment,1682,1722,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S1301,SonarQube,java:S1301,getFragment,1690,1690,MINOR,5,true
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S131,SonarQube,java:S131,getFragment,1690,1690,CRITICAL,5,true
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getMillisPerUnit,1807,1829,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S1854,SonarQube,java:S1854,getMillisPerUnit,1808,1808,MAJOR,1,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,DateUtils,46,1889,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S1118,SonarQube,java:S1118,DateUtils,136,136,MAJOR,5,true
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S6353,SonarQube,java:S6353,DateUtils,382,382,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S6353,SonarQube,java:S6353,DateUtils,382,382,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S6353,SonarQube,java:S6353,DateUtils,382,382,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S6353,SonarQube,java:S6353,DateUtils,382,382,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S1452,SonarQube,java:S1452,DateUtils,1240,1240,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,SonarQube: S2143,SonarQube,java:S2143,DateUtils,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getShortClassName,186,217,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1168,SonarQube,java:S1168,convertClassesToClassNames,418,418,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAssignable,506,506,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAssignable,516,516,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,isAssignable,616,687,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,isAssignable,616,687,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S3776,SonarQube,java:S3776,isAssignable,616,616,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1125,SonarQube,java:S1125,isAssignable,643,643,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S135,SonarQube,java:S135,getPublicMethod,924,924,MINOR,20,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getCanonicalName,1099,1130,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S3776,SonarQube,java:S3776,getCanonicalName,1099,1099,CRITICAL,12,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S7158,SonarQube,java:S7158,getCanonicalName,1119,1119,MINOR,2,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ClassUtils,43,1133,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S2864,SonarQube,java:S2864,ClassUtils,86,86,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1118,SonarQube,java:S1118,ClassUtils,137,137,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1168,SonarQube,java:S1168,ClassUtils,320,320,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1168,SonarQube,java:S1168,ClassUtils,346,346,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1168,SonarQube,java:S1168,ClassUtils,391,391,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1168,SonarQube,java:S1168,ClassUtils,721,721,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1168,SonarQube,java:S1168,ClassUtils,771,771,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/ClassUtils.java,SonarQube: S1168,SonarQube,java:S1168,ClassUtils,983,983,MAJOR,30,true
+src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java,SonarQube: S1125,SonarQube,java:S1125,appendEnd,395,395,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,appendInternal,470,567,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,appendInternal,470,567,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java,SonarQube: S3776,SonarQube,java:S3776,appendInternal,470,470,CRITICAL,41,false
+src/main/java/org/apache/commons/lang3/builder/ToStringStyle.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ToStringStyle,66,2281,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/MethodUtils.java,SonarQube: S1118,SonarQube,java:S1118,MethodUtils,57,57,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/MethodUtils.java,SonarQube: S135,SonarQube,java:S135,MethodUtils,443,443,MINOR,40,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isTrue,105,105,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isTrue,130,130,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isTrue,154,154,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isTrue,179,179,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,validState,803,803,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,validState,825,825,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,matchesPattern,849,849,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,matchesPattern,850,850,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,matchesPattern,873,873,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,matchesPattern,874,874,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,inclusiveBetween,898,898,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,inclusiveBetween,922,927,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,inclusiveBetween,923,923,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,exclusiveBetween,948,948,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,exclusiveBetween,972,977,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,exclusiveBetween,973,973,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,isInstanceOf,999,999,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isInstanceOf,1000,1000,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,isInstanceOf,1024,1024,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isInstanceOf,1025,1025,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,isAssignableFrom,1050,1050,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isAssignableFrom,1051,1051,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1135,SonarQube,java:S1135,isAssignableFrom,1075,1075,INFO,,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1125,SonarQube,java:S1125,isAssignableFrom,1076,1076,MINOR,5,true
+src/main/java/org/apache/commons/lang3/Validate.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,Validate,47,1081,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/Validate.java,SonarQube: S1118,SonarQube,java:S1118,Validate,78,78,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,hexDigitMsb0ToInt,100,145,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,hexDigitMsb0ToInt,100,145,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,hexDigitToBinary,160,205,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,hexDigitToBinary,160,205,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,hexDigitMsb0ToBinary,220,265,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,hexDigitMsb0ToBinary,220,265,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,binaryToHexDigit,300,365,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,binaryToHexDigit,300,365,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/Conversion.java,SonarQube: S3776,SonarQube,java:S3776,binaryToHexDigit,300,300,CRITICAL,62,true
+src/main/java/org/apache/commons/lang3/Conversion.java,SonarQube: S100,SonarQube,java:S100,binaryToHexDigitMsb0_4bits,382,382,MINOR,5,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,binaryToHexDigitMsb0_4bits,403,474,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,binaryToHexDigitMsb0_4bits,403,474,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/Conversion.java,SonarQube: S3776,SonarQube,java:S3776,binaryToHexDigitMsb0_4bits,403,403,CRITICAL,56,true
+src/main/java/org/apache/commons/lang3/Conversion.java,SonarQube: S100,SonarQube,java:S100,binaryToHexDigitMsb0_4bits,403,403,MINOR,5,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,binaryBeMsb0ToHexDigit,511,582,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,binaryBeMsb0ToHexDigit,511,582,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/Conversion.java,SonarQube: S3776,SonarQube,java:S3776,binaryBeMsb0ToHexDigit,511,511,CRITICAL,69,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,intToHexDigitMsb0,628,665,MAJOR,15,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,intToHexDigitMsb0,628,665,CRITICAL,20,true
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,intArrayToLong,684,701,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,byteArrayToInt,831,848,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,hexToLong,902,919,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,hexToInt,936,953,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,hexToShort,970,987,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,hexToByte,1004,1021,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,binaryToInt,1077,1094,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,longToIntArray,1186,1200,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,intToByteArray,1321,1335,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,longToHex,1387,1409,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,intToHex,1427,1449,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,shortToHex,1467,1489,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,byteToHex,1507,1529,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/Conversion.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,Conversion,65,1718,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/Conversion.java,SonarQube: S1118,SonarQube,java:S1118,Conversion,65,65,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/Conversion.java,SonarQube: S4274,SonarQube,java:S4274,Conversion,1626,1626,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,createNumber,450,623,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,createNumber,450,623,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,SonarQube: S3776,SonarQube,java:S3776,createNumber,450,450,CRITICAL,84,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,SonarQube: S117,SonarQube,java:S117,createNumber,458,458,MINOR,2,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,SonarQube: S7158,SonarQube,java:S7158,isAllZeros,642,642,MINOR,2,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,isNumber,1334,1434,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,isNumber,1334,1434,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,SonarQube: S3776,SonarQube,java:S3776,isNumber,1334,1334,CRITICAL,53,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,NumberUtils,31,1437,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,SonarQube: S1118,SonarQube,java:S1118,NumberUtils,77,77,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,parsePattern,167,288,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,parsePattern,167,288,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,SonarQube: S3776,SonarQube,java:S3776,parsePattern,167,167,CRITICAL,24,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,SonarQube: S117,SonarQube,java:S117,parsePattern,171,171,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,SonarQube: S117,SonarQube,java:S117,parsePattern,176,176,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,SonarQube: S127,SonarQube,java:S127,parsePattern,184,184,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,parseToken,297,347,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,parseToken,297,347,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,SonarQube: S3776,SonarQube,java:S3776,parseToken,297,297,CRITICAL,17,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,SonarQube: S1125,SonarQube,java:S1125,equals,519,519,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,FastDatePrinter,68,1262,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,SonarQube: S2143,SonarQube,java:S2143,FastDatePrinter,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S1125,SonarQube,java:S1125,notEqual,183,183,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,clone,586,622,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,clone,586,622,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S3776,SonarQube,java:S3776,clone,586,586,CRITICAL,11,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ObjectUtils,46,924,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S1118,SonarQube,java:S1118,ObjectUtils,73,73,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S2062,SonarQube,java:S2062,ObjectUtils,680,680,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S125,SonarQube,java:S125,ObjectUtils,691,691,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,723,723,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,741,741,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,762,762,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,785,785,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,803,803,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,824,824,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,848,848,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,866,866,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,884,884,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,902,902,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,SonarQube: S100,SonarQube,java:S100,ObjectUtils,921,921,MINOR,5,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,CONST,723,923,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/ObjectUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,CONST,723,923,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,replace,166,168,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,StrSubstitutor,246,248,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S1125,SonarQube,java:S1125,replace,305,305,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S1125,SonarQube,java:S1125,replace,328,328,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S1125,SonarQube,java:S1125,replaceIn,545,545,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S1125,SonarQube,java:S1125,replaceIn,588,588,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,substitute,660,766,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,substitute,660,766,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S3776,SonarQube,java:S3776,substitute,660,660,CRITICAL,46,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S1117,SonarQube,java:S1117,substitute,661,661,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S1117,SonarQube,java:S1117,substitute,662,662,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S135,SonarQube,java:S135,substitute,691,691,MINOR,20,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,SonarQube: S1125,SonarQube,java:S1125,checkCyclicSubstitution,775,775,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrSubstitutor.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,StrSubstitutor,103,1009,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S2147,SonarQube,java:S2147,getCauseUsingMethodName,198,198,MINOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S2147,SonarQube,java:S2147,getCauseUsingMethodName,207,207,MINOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S2147,SonarQube,java:S2147,getCauseUsingMethodName,209,209,MINOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S1125,SonarQube,java:S1125,getThrowableList,282,282,MINOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,indexOf,386,411,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S3776,SonarQube,java:S3776,indexOf,386,386,CRITICAL,6,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S106,SonarQube,java:S106,printRootCauseStackTrace,433,433,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S1197,SonarQube,java:S1197,printRootCauseStackTrace,462,462,MINOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S1197,SonarQube,java:S1197,printRootCauseStackTrace,495,495,MINOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S1197,SonarQube,java:S1197,getRootCauseStackTrace,520,520,MINOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ExceptionUtils,40,698,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S1135,SonarQube,java:S1135,ExceptionUtils,53,53,INFO,,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S1118,SonarQube,java:S1118,ExceptionUtils,75,75,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/exception/ExceptionUtils.java,SonarQube: S1135,SonarQube,java:S1135,ExceptionUtils,191,191,INFO,,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,init,108,146,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S127,SonarQube,java:S127,parse,282,282,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,escapeRegex,299,335,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,escapeRegex,299,335,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S3776,SonarQube,java:S3776,escapeRegex,299,299,CRITICAL,6,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S1301,SonarQube,java:S1301,escapeRegex,303,303,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S131,SonarQube,java:S131,escapeRegex,303,303,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S127,SonarQube,java:S127,escapeRegex,306,306,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S127,SonarQube,java:S127,escapeRegex,313,313,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S3398,SonarQube,java:S3398,getDisplayNames,345,345,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S1124,SonarQube,java:S1124,FastDateParser,381,381,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S5843,SonarQube,java:S5843,FastDateParser,418,418,MAJOR,110,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S4524,SonarQube,java:S4524,FastDateParser,433,433,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getStrategy,426,473,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getStrategy,426,473,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,SonarQube: S2143,SonarQube,java:S2143,FastDateParser,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/RandomStringUtils.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,random,162,164,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/RandomStringUtils.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,random,186,188,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/RandomStringUtils.java,SonarQube: S1118,SonarQube,java:S1118,RandomStringUtils,53,53,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/RandomStringUtils.java,SonarQube: S3776,SonarQube,java:S3776,RandomStringUtils,223,223,CRITICAL,38,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,negate,65,65,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,240,240,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,332,332,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,toBooleanObject,356,376,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,365,365,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,372,372,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,toBooleanObject,545,631,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,toBooleanObject,545,631,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S3776,SonarQube,java:S3776,toBooleanObject,545,545,CRITICAL,43,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S4973,SonarQube,java:S4973,toBooleanObject,552,552,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,556,556,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S131,SonarQube,java:S131,toBooleanObject,558,558,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,630,630,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,toBooleanObject,652,672,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,661,661,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S2447,SonarQube,java:S2447,toBooleanObject,668,668,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S4973,SonarQube,java:S4973,toBoolean,724,724,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S4973,SonarQube,java:S4973,toBoolean,726,726,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,BooleanUtils,32,1094,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,SonarQube: S1118,SonarQube,java:S1118,BooleanUtils,41,41,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getField,79,134,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getField,79,134,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S3776,SonarQube,java:S3776,getField,79,79,CRITICAL,6,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S3011,SonarQube,java:S3011,getField,107,107,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S3011,SonarQube,java:S3011,getDeclaredField,178,178,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S3012,SonarQube,java:S3012,getAllFieldsList,220,220,MINOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S3011,SonarQube,java:S3011,readField,386,386,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S3011,SonarQube,java:S3011,writeField,657,657,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S3011,SonarQube,java:S3011,writeField,661,661,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,FieldUtils,36,762,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,SonarQube: S1118,SonarQube,java:S1118,FieldUtils,43,43,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,appendSuper,430,430,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,append,447,489,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,append,447,489,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,448,448,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,503,503,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,518,518,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,533,533,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,548,548,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,563,563,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,584,584,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,604,604,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,618,618,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,636,636,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,667,667,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,698,698,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,729,729,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,760,760,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,791,791,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,822,822,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,853,853,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,884,884,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,EqualsBuilder,83,946,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,SonarQube: S3011,SonarQube,java:S3011,EqualsBuilder,399,399,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,append,398,451,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,append,398,451,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S3776,SonarQube,java:S3776,append,398,398,CRITICAL,9,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S3358,SonarQube,java:S3358,append,466,466,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S3358,SonarQube,java:S3358,append,482,482,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S3358,SonarQube,java:S3358,append,498,498,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S3358,SonarQube,java:S3358,append,514,514,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S3358,SonarQube,java:S3358,append,530,530,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S1125,SonarQube,java:S1125,append,591,591,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,CompareToBuilder,88,1022,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/builder/CompareToBuilder.java,SonarQube: S3011,SonarQube,java:S3011,CompareToBuilder,314,314,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getFraction,249,299,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S1659,SonarQube,java:S1659,getFraction,271,271,MINOR,2,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S125,SonarQube,java:S125,getFraction,274,274,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S125,SonarQube,java:S125,getFraction,284,284,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S125,SonarQube,java:S125,getFraction,293,293,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getFraction,319,354,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,greatestCommonDivisor,576,625,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,greatestCommonDivisor,576,625,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S3776,SonarQube,java:S3776,greatestCommonDivisor,576,576,CRITICAL,9,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S125,SonarQube,java:S125,greatestCommonDivisor,608,608,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S125,SonarQube,java:S125,mulPosAndCheck,658,658,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,addSub,740,784,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,addSub,740,784,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,SonarQube: S1125,SonarQube,java:S1125,equals,848,848,MINOR,5,false
+src/main/java/org/apache/commons/lang3/math/Fraction.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,Fraction,35,961,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S3012,SonarQube,java:S3012,getTokenList,446,446,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S1117,SonarQube,java:S1117,tokenize,640,640,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,readNextToken,685,719,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,readNextToken,685,719,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,isQuote,831,838,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S2975,SonarQube,java:S2975,clone,1075,1075,BLOCKER,30,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S1182,SonarQube,java:S1182,clone,1075,1075,MINOR,20,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S2225,SonarQube,java:S2225,clone,1079,1079,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,StrTokenizer,88,1115,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S1197,SonarQube,java:S1197,StrTokenizer,111,111,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S1197,SonarQube,java:S1197,StrTokenizer,113,113,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S3776,SonarQube,java:S3776,StrTokenizer,735,735,CRITICAL,14,false
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,SonarQube: S135,SonarQube,java:S135,StrTokenizer,744,744,MINOR,80,false
+src/main/java/org/apache/commons/lang3/builder/ToStringBuilder.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ToStringBuilder,89,1081,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,append,821,854,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,append,821,854,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java,SonarQube: S3776,SonarQube,java:S3776,append,821,821,CRITICAL,6,false
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java,SonarQube: S1206,SonarQube,java:S1206,hashCode,958,958,MINOR,15,false
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,HashCodeBuilder,100,963,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/builder/HashCodeBuilder.java,SonarQube: S3011,SonarQube,java:S3011,HashCodeBuilder,179,179,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/StringEscapeUtils.java,SonarQube: S1135,SonarQube,java:S1135,StringEscapeUtils,163,163,INFO,,false
+src/main/java/org/apache/commons/lang3/StringEscapeUtils.java,SonarQube: S1135,SonarQube,java:S1135,StringEscapeUtils,203,203,INFO,,false
+src/main/java/org/apache/commons/lang3/StringEscapeUtils.java,SonarQube: S1118,SonarQube,java:S1118,StringEscapeUtils,345,345,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,formatDuration,122,153,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,lexx,483,553,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,lexx,483,553,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S3776,SonarQube,java:S3776,lexx,483,483,CRITICAL,10,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S2259,SonarQube,java:S2259,lexx,496,496,MAJOR,10,true
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S1135,SonarQube,java:S1135,lexx,501,501,INFO,,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S1118,SonarQube,java:S1118,DurationFormatUtils,52,52,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S3776,SonarQube,java:S3776,DurationFormatUtils,166,166,CRITICAL,12,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S7158,SonarQube,java:S7158,DurationFormatUtils,191,191,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S3776,SonarQube,java:S3776,DurationFormatUtils,269,269,CRITICAL,27,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S1135,SonarQube,java:S1135,DurationFormatUtils,275,275,INFO,,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S3776,SonarQube,java:S3776,DurationFormatUtils,414,414,CRITICAL,42,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S107,SonarQube,java:S107,DurationFormatUtils,414,414,MAJOR,20,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S1845,SonarQube,java:S1845,DurationFormatUtils,473,473,BLOCKER,10,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S1845,SonarQube,java:S1845,DurationFormatUtils,475,475,BLOCKER,10,false
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,SonarQube: S2143,SonarQube,java:S2143,DurationFormatUtils,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java,SonarQube: S1126,SonarQube,java:S1126,accept,487,487,MINOR,2,false
+src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java,SonarQube: S3011,SonarQube,java:S3011,appendFieldsIn,514,514,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java,SonarQube: S1125,SonarQube,java:S1125,setUpToClass,663,663,MINOR,5,false
+src/main/java/org/apache/commons/lang3/builder/ReflectionToStringBuilder.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ReflectionToStringBuilder,88,692,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,wrap,88,141,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,wrap,88,141,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S3776,SonarQube,java:S3776,wrap,88,88,CRITICAL,8,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S5669,SonarQube,java:S5669,capitalize,168,168,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S5669,SonarQube,java:S5669,capitalizeFully,240,240,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S5669,SonarQube,java:S5669,uncapitalize,297,297,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S1871,SonarQube,java:S1871,swapCase,380,380,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S5669,SonarQube,java:S5669,initials,421,421,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S3626,SonarQube,java:S3626,initials,471,471,MINOR,1,false
+src/main/java/org/apache/commons/lang3/text/WordUtils.java,SonarQube: S1118,SonarQube,java:S1118,WordUtils,42,42,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,ISO8859_1_ESCAPE,34,343,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,ISO8859_1_ESCAPE,34,343,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,ISO8859_1_ESCAPE,34,34,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,ISO8859_1_ESCAPE,138,138,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,ISO8859_1_ESCAPE,147,147,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,HTML40_EXTENDED_UNESCAPE,349,425,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,HTML40_EXTENDED_UNESCAPE,349,349,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,HTML40_EXTENDED_UNESCAPE,358,358,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,HTML40_EXTENDED_UNESCAPE,370,370,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,HTML40_EXTENDED_UNESCAPE,377,377,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,HTML40_EXTENDED_UNESCAPE,386,386,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,HTML40_EXTENDED_UNESCAPE,395,395,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S100,SonarQube,java:S100,HTML40_EXTENDED_UNESCAPE,408,408,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/EntityArrays.java,SonarQube: S1118,SonarQube,java:S1118,EntityArrays,27,27,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/time/FastDateFormat.java,SonarQube: S1125,SonarQube,java:S1125,equals,548,548,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/FastDateFormat.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,FastDateFormat,63,591,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/time/FastDateFormat.java,SonarQube: S2143,SonarQube,java:S2143,FastDateFormat,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/time/StopWatch.java,SonarQube: S112,SonarQube,java:S112,getNanoTime,291,291,MAJOR,20,false
+src/main/java/org/apache/commons/lang3/Range.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,Range,33,496,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/Range.java,SonarQube: S1948,SonarQube,java:S1948,Range,44,44,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/Range.java,SonarQube: S1948,SonarQube,java:S1948,Range,48,48,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/Range.java,SonarQube: S1948,SonarQube,java:S1948,Range,52,52,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/EnumUtils.java,SonarQube: S1319,SonarQube,java:S1319,processBitVector,249,249,MINOR,10,false
+src/main/java/org/apache/commons/lang3/EnumUtils.java,SonarQube: S1319,SonarQube,java:S1319,processBitVectors,267,267,MINOR,10,false
+src/main/java/org/apache/commons/lang3/EnumUtils.java,SonarQube: S1186,SonarQube,java:S1186,EnumUtils,46,46,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/EnumUtils.java,SonarQube: S1118,SonarQube,java:S1118,EnumUtils,46,46,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/CharUtils.java,SonarQube: S1133,SonarQube,java:S1133,toCharacterObject,87,87,INFO,10,false
+src/main/java/org/apache/commons/lang3/CharUtils.java,SonarQube: S1125,SonarQube,java:S1125,toIntValue,218,218,MINOR,5,false
+src/main/java/org/apache/commons/lang3/CharUtils.java,SonarQube: S1125,SonarQube,java:S1125,toIntValue,240,240,MINOR,5,false
+src/main/java/org/apache/commons/lang3/CharUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,CharUtils,30,540,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/CharUtils.java,SonarQube: S1118,SonarQube,java:S1118,CharUtils,66,66,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/ConstructorUtils.java,SonarQube: S1118,SonarQube,java:S1118,ConstructorUtils,56,56,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/ConstructorUtils.java,SonarQube: S1197,SonarQube,java:S1197,ConstructorUtils,84,84,MINOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/ConstructorUtils.java,SonarQube: S1197,SonarQube,java:S1197,ConstructorUtils,148,148,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,applyPattern,145,209,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,applyPattern,145,209,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,SonarQube: S3776,SonarQube,java:S3776,applyPattern,145,145,CRITICAL,13,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,SonarQube: S1126,SonarQube,java:S1126,equals,281,281,MINOR,2,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,readArgumentIndex,330,363,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,SonarQube: S3776,SonarQube,java:S3776,readArgumentIndex,330,330,CRITICAL,6,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,SonarQube: S131,SonarQube,java:S131,parseFormatDescription,378,378,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,insertFormats,404,439,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,insertFormats,404,439,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,SonarQube: S1948,SonarQube,java:S1948,ExtendedMessageFormat,82,82,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,SonarQube: S4635,SonarQube,java:S4635,ExtendedMessageFormat,487,487,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/text/ExtendedMessageFormat.java,SonarQube: S1301,SonarQube,java:S1301,ExtendedMessageFormat,494,494,MINOR,5,false
+src/main/java/org/apache/commons/lang3/concurrent/TimedSemaphore.java,SonarQube: S1452,SonarQube,java:S1452,TimedSemaphore,401,401,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/concurrent/TimedSemaphore.java,SonarQube: S1604,SonarQube,java:S1604,TimedSemaphore,402,402,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,toLocale,88,151,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,toLocale,88,151,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,SonarQube: S3776,SonarQube,java:S3776,toLocale,88,88,CRITICAL,16,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,SonarQube: S7158,SonarQube,java:S7158,localeLookupList,192,192,MINOR,2,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,SonarQube: S7158,SonarQube,java:S7158,localeLookupList,195,195,MINOR,2,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,SonarQube: S1125,SonarQube,java:S1125,localeLookupList,198,198,MINOR,5,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,SonarQube: S7158,SonarQube,java:S7158,countriesByLanguage,297,297,MINOR,2,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,SonarQube: S1118,SonarQube,java:S1118,LocaleUtils,56,56,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/LocaleUtils.java,SonarQube: S1118,SonarQube,java:S1118,LocaleUtils,311,311,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,SonarQube: S125,SonarQube,java:S125,indexOf,96,96,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,SonarQube: S1135,SonarQube,java:S1135,indexOf,97,97,INFO,,false
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,SonarQube: S1135,SonarQube,java:S1135,indexOf,102,102,INFO,,false
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,SonarQube: S125,SonarQube,java:S125,lastIndexOf,146,146,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,SonarQube: S1135,SonarQube,java:S1135,lastIndexOf,147,147,INFO,,false
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,SonarQube: S1135,SonarQube,java:S1135,lastIndexOf,152,152,INFO,,false
+src/main/java/org/apache/commons/lang3/CharSequenceUtils.java,SonarQube: S1118,SonarQube,java:S1118,CharSequenceUtils,36,36,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/BitField.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,BitField,25,284,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/BitField.java,SonarQube: S116,SonarQube,java:S116,BitField,27,27,MINOR,2,false
+src/main/java/org/apache/commons/lang3/BitField.java,SonarQube: S116,SonarQube,java:S116,BitField,28,28,MINOR,2,false
+src/main/java/org/apache/commons/lang3/BitField.java,SonarQube: S117,SonarQube,java:S117,BitField,40,40,MINOR,2,false
+src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,initialize,185,215,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/concurrent/MultiBackgroundInitializer.java,SonarQube: S1452,SonarQube,java:S1452,MultiBackgroundInitializer,263,263,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/concurrent/BackgroundInitializer.java,SonarQube: S1124,SonarQube,java:S1124,getActiveExecutor,248,248,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/DateFormatUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,DateFormatUtils,36,324,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/time/DateFormatUtils.java,SonarQube: S1118,SonarQube,java:S1118,DateFormatUtils,119,119,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/time/DateFormatUtils.java,SonarQube: S2143,SonarQube,java:S2143,DateFormatUtils,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,equals,122,153,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,equals,122,153,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,SonarQube: S2147,SonarQube,java:S2147,equals,149,149,MINOR,5,false
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,arrayMemberEquals,287,316,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,arrayMemberHash,344,370,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,SonarQube: S1118,SonarQube,java:S1118,AnnotationUtils,107,107,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/AnnotationUtils.java,SonarQube: S1186,SonarQube,java:S1186,AnnotationUtils,107,107,CRITICAL,5,false
+src/main/java/org/apache/commons/lang3/text/StrMatcher.java,SonarQube: S1197,SonarQube,java:S1197,StrMatcher,284,284,MINOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java,SonarQube: S3011,SonarQube,java:S3011,setAccessibleWorkaround,62,62,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java,SonarQube: S3358,SonarQube,java:S3358,compareParameterTypes,102,102,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java,SonarQube: S1659,SonarQube,java:S1659,getTotalTransformationCost,115,115,MINOR,2,false
+src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java,SonarQube: S8346,SonarQube,java:S8346,getObjectTransformationCost,146,146,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java,SonarQube: S1118,SonarQube,java:S1118,MemberUtils,33,33,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/reflect/MemberUtils.java,SonarQube: S1135,SonarQube,java:S1135,MemberUtils,34,34,INFO,,false
+src/main/java/org/apache/commons/lang3/event/EventListenerSupport.java,SonarQube: S1117,SonarQube,java:S1117,readObject,250,250,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/builder/StandardToStringStyle.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,StandardToStringStyle,31,561,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,clone,78,112,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,clone,78,112,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S2093,SonarQube,java:S2093,clone,86,86,CRITICAL,15,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S1143,SonarQube,java:S1143,clone,109,109,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S1163,SonarQube,java:S1163,clone,109,109,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S2093,SonarQube,java:S2093,serialize,136,136,CRITICAL,15,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,deserialize,200,227,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S2093,SonarQube,java:S2093,deserialize,205,205,CRITICAL,15,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S2147,SonarQube,java:S2147,deserialize,214,214,MINOR,5,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S2147,SonarQube,java:S2147,deserialize,216,216,MINOR,5,false
+src/main/java/org/apache/commons/lang3/SerializationUtils.java,SonarQube: S1118,SonarQube,java:S1118,SerializationUtils,58,58,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/CharRange.java,SonarQube: S1125,SonarQube,java:S1125,equals,212,212,MINOR,5,false
+src/main/java/org/apache/commons/lang3/CharRange.java,SonarQube: S1125,SonarQube,java:S1125,CharRange,341,341,MINOR,5,false
+src/main/java/org/apache/commons/lang3/CharRange.java,SonarQube: S1135,SonarQube,java:S1135,CharRange,32,32,INFO,,false
+src/main/java/org/apache/commons/lang3/mutable/MutableDouble.java,SonarQube: S8346,SonarQube,java:S8346,increment,137,137,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableDouble.java,SonarQube: S8346,SonarQube,java:S8346,decrement,146,146,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableDouble.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,MutableDouble,28,316,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/mutable/MutableFloat.java,SonarQube: S8346,SonarQube,java:S8346,increment,137,137,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableFloat.java,SonarQube: S8346,SonarQube,java:S8346,decrement,146,146,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableFloat.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,MutableFloat,28,317,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/mutable/MutableShort.java,SonarQube: S3358,SonarQube,java:S3358,compareTo,272,272,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableShort.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,MutableShort,28,287,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/mutable/MutableByte.java,SonarQube: S3358,SonarQube,java:S3358,compareTo,272,272,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableByte.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,MutableByte,28,287,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/mutable/MutableLong.java,SonarQube: S3358,SonarQube,java:S3358,compareTo,262,262,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableLong.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,MutableLong,28,277,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/mutable/MutableInt.java,SonarQube: S3358,SonarQube,java:S3358,compareTo,262,262,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableInt.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,MutableInt,28,277,MAJOR,30,false
+src/main/java/org/apache/commons/lang3/JavaVersion.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,get,141,175,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/JavaVersion.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,get,141,175,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/CharSet.java,SonarQube: S1125,SonarQube,java:S1125,equals,250,250,MINOR,5,false
+src/main/java/org/apache/commons/lang3/CharSetUtils.java,SonarQube: S1854,SonarQube,java:S1854,squeeze,73,73,MAJOR,1,false
+src/main/java/org/apache/commons/lang3/CharSetUtils.java,SonarQube: S1118,SonarQube,java:S1118,CharSetUtils,40,40,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/math/IEEE754rUtils.java,SonarQube: S1118,SonarQube,java:S1118,IEEE754rUtils,27,27,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/FormattableUtils.java,SonarQube: S1118,SonarQube,java:S1118,FormattableUtils,53,53,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/event/EventUtils.java,SonarQube: S1118,SonarQube,java:S1118,EventUtils,36,36,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/concurrent/LazyInitializer.java,SonarQube: S3077,SonarQube,java:S3077,LazyInitializer,81,81,MINOR,20,false
+src/main/java/org/apache/commons/lang3/text/StrLookup.java,SonarQube: S2326,SonarQube,java:S2326,StrLookup,37,37,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/text/StrLookup.java,SonarQube: S1452,SonarQube,java:S1452,StrLookup,67,67,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S1125,SonarQube,java:S1125,isSet,71,71,MINOR,5,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,translate,78,138,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,translate,78,138,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S3776,SonarQube,java:S3776,translate,78,78,CRITICAL,24,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S115,SonarQube,java:S115,NumericEntityUnescaper,35,35,CRITICAL,2,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S115,SonarQube,java:S115,NumericEntityUnescaper,35,35,CRITICAL,2,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S2786,SonarQube,java:S2786,NumericEntityUnescaper,35,35,MINOR,2,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S115,SonarQube,java:S115,NumericEntityUnescaper,35,35,CRITICAL,2,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S1135,SonarQube,java:S1135,NumericEntityUnescaper,37,37,INFO,,false
+src/main/java/org/apache/commons/lang3/text/translate/NumericEntityUnescaper.java,SonarQube: S3878,SonarQube,java:S3878,NumericEntityUnescaper,60,60,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/DatePrinter.java,SonarQube: S2143,SonarQube,java:S2143,Module,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/mutable/MutableBoolean.java,SonarQube: S1125,SonarQube,java:S1125,isTrue,110,110,MINOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableBoolean.java,SonarQube: S1125,SonarQube,java:S1125,isFalse,120,120,MINOR,5,false
+src/main/java/org/apache/commons/lang3/mutable/MutableBoolean.java,SonarQube: S3358,SonarQube,java:S3358,compareTo,182,182,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/tuple/MutablePair.java,SonarQube: S2160,SonarQube,java:S2160,MutablePair,30,30,MINOR,30,false
+src/main/java/org/apache/commons/lang3/tuple/MutablePair.java,SonarQube: S1948,SonarQube,java:S1948,MutablePair,36,36,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/tuple/MutablePair.java,SonarQube: S1948,SonarQube,java:S1948,MutablePair,38,38,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,translate,103,127,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/text/translate/UnicodeEscaper.java,SonarQube: S1135,SonarQube,java:S1135,translate,114,114,INFO,,false
+src/main/java/org/apache/commons/lang3/CharEncoding.java,SonarQube: S1118,SonarQube,java:S1118,CharEncoding,37,37,MAJOR,5,false
+src/main/java/org/apache/commons/lang3/exception/DefaultExceptionContext.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getFormattedExceptionMessage,127,163,MAJOR,15,false
+src/main/java/org/apache/commons/lang3/time/DateParser.java,SonarQube: S2143,SonarQube,java:S2143,Module,0,0,INFO,15,false
+src/main/java/org/apache/commons/lang3/mutable/MutableObject.java,SonarQube: S1948,SonarQube,java:S1948,MutableObject,39,39,CRITICAL,30,false
+src/main/java/org/apache/commons/lang3/builder/IDKey.java,SonarQube: S117,SonarQube,java:S117,IDKey,39,39,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/FormatCache.java,SonarQube: S1124,SonarQube,java:S1124,createInstance,104,104,MINOR,2,false
+src/main/java/org/apache/commons/lang3/time/FormatCache.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getPatternForStyle,191,220,CRITICAL,20,false
+src/main/java/org/apache/commons/lang3/time/FormatCache.java,SonarQube: S2097,SonarQube,java:S2097,FormatCache,242,242,MINOR,5,false
+src/main/java/org/apache/commons/lang3/time/FormatCache.java,SonarQube: S2259,SonarQube,java:S2259,FormatCache,246,246,MAJOR,10,false
+src/main/java/org/apache/commons/lang3/time/FormatCache.java,SonarQube: S1135,SonarQube,java:S1135,FormatCache,34,34,INFO,,false

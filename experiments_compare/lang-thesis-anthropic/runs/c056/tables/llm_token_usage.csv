@@ -1,0 +1,2 @@
+model,trained_context,max_usable_context,calls,retries,prompt_tokens,output_tokens,max_prompt_tokens,max_num_ctx,graph_context_lines_dropped,prompts_not_fitting,not_fitting_detail
+anthropic:claude-sonnet-5-5,,0,26,4,86661,31901,5585,0,0,0,

@@ -1,0 +1,13 @@
+metric,before,after,delta
+bugs,18,18,0
+code_smells,472,466,-6
+cognitive_complexity,5349,5347,-2
+complexity,6416,6423,7
+duplicated_lines_density,2.2,2.2,0
+ncloc,21819,21800,-19
+reliability_rating,4,4,0
+security_rating,1,1,0
+sqale_debt_ratio,0.9,0.9,0
+sqale_index,5773,5690,-83
+sqale_rating,1,1,0
+vulnerabilities,0,0,0

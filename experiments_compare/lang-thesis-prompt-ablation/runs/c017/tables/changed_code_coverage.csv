@@ -1,0 +1,8 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,23,10,9,90
+src/main/java/org/apache/commons/lang3/Validate.java,116,110,94.8,94.8,2,2,2,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,62,22,22,100
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,234,214,91.5,91.5,57,31,30,96.8
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,93,38,38,100
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,143,136,95.1,95.1,8,3,3,100
+src/main/java/org/apache/commons/lang3/math/Fraction.java,282,276,97.9,97.9,55,5,5,100

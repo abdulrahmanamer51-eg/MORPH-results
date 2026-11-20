@@ -1,0 +1,11 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,5594,1217,1216,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,7108,1361,1340,98.5
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,49,14,9,64.3
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,322,310,96.3,96.3,56,29,28,96.6
+src/main/java/org/apache/commons/lang3/ClassUtils.java,299,285,95.3,95.3,1,1,1,100
+src/main/java/org/apache/commons/lang3/Validate.java,116,110,94.8,94.8,2,2,2,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,80,26,26,100
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,380,373,98.2,98.2,1,1,1,100
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,234,214,91.5,91.5,32,18,18,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,6,2,2,100

@@ -1,0 +1,5 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,7103,1361,1340,98.5
+src/main/java/org/apache/commons/lang3/Validate.java,116,110,94.8,94.8,2,2,2,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,7,3,3,100
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,250,230,92,92,38,21,20,95.2

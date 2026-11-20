@@ -1,0 +1,2 @@
+model,trained_context,max_usable_context,calls,retries,prompt_tokens,output_tokens,max_prompt_tokens,max_num_ctx,graph_context_lines_dropped,prompts_not_fitting,not_fitting_detail
+qwen2.5-coder:7b,32768,32768,34,2,52983,9148,4906,16384,0,0,

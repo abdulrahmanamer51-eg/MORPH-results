@@ -1,0 +1,9 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,5588,1215,1214,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,6976,1353,1332,98.4
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,20,9,8,88.9
+src/main/java/org/apache/commons/lang3/ClassUtils.java,299,285,95.3,95.3,4,4,4,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,111,38,38,100
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,380,373,98.2,98.2,65,33,33,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,6,1,1,100
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,143,136,95.1,95.1,19,10,10,100
