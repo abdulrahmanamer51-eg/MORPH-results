@@ -1,0 +1,256 @@
+{
+  "records": 17638,
+  "droppedSharedBlame": 0,
+  "features": [
+    "analyzerRisk",
+    "fanInNorm",
+    "complexityNorm",
+    "severityOrdinal",
+    "isSonar",
+    "isClassLevel",
+    "debtMinutesLog"
+  ],
+  "targets": {
+    "broke": {
+      "target": "broke",
+      "n": 17638,
+      "positives": 1607,
+      "positiveRate": 0.0911101031863023,
+      "predictedRisk": {
+        "spearmanRho": 0.05072072337026781,
+        "spearmanP": 1.5840274245862066e-11,
+        "auc": 0.546967416933363,
+        "brier": 0.11376360572501293,
+        "reliability": [
+          {
+            "low": 0,
+            "high": 0.2,
+            "n": 2193,
+            "meanPredicted": 0.1883333333333333,
+            "observedRate": 0.06520747834017328
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "n": 13150,
+            "meanPredicted": 0.2259702154626109,
+            "observedRate": 0.09619771863117871
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "n": 2295,
+            "meanPredicted": 0.44648656499636896,
+            "observedRate": 0.08671023965141612
+          }
+        ],
+        "ece": 0.158873455040254
+      },
+      "model": {
+        "target": "broke",
+        "features": [
+          "analyzerRisk",
+          "fanInNorm",
+          "complexityNorm",
+          "severityOrdinal",
+          "isSonar",
+          "isClassLevel",
+          "debtMinutesLog"
+        ],
+        "mean": [
+          0.4386495067467384,
+          0,
+          0.1532940242657621,
+          2.0183694296405488,
+          0.6670824356503005,
+          0.16776278489624674,
+          2.616791144642872
+        ],
+        "std": [
+          0.0802403943052132,
+          1,
+          0.2356813131897961,
+          0.7838823249111977,
+          0.47125731792423337,
+          0.37365550029421224,
+          0.7612423760347214
+        ],
+        "coef": [
+          0.3412686973904174,
+          0,
+          -0.13840357354781493,
+          -0.3309893120896492,
+          -0.16811433043524124,
+          -0.1355214308767122,
+          -0.16213896211819637
+        ],
+        "intercept": -2.3792016200973407,
+        "nSamples": 17638,
+        "nPositive": 1607,
+        "l2": 1,
+        "cvFolds": 5,
+        "cvAuc": 0.6186507729637238,
+        "cvBrier": 0.08166873142740007,
+        "oddsRatioPerSd": {
+          "analyzerRisk": 1.406731175080689,
+          "fanInNorm": 1,
+          "complexityNorm": 0.8707472102853541,
+          "severityOrdinal": 0.7182128451940514,
+          "isSonar": 0.8452571905375954,
+          "isClassLevel": 0.8732604479909427,
+          "debtMinutesLog": 0.850323033639878
+        },
+        "fittedAt": "2026-11-07"
+      }
+    },
+    "failed": {
+      "target": "failed",
+      "n": 17638,
+      "positives": 15125,
+      "positiveRate": 0.8575235287447557,
+      "predictedRisk": {
+        "spearmanRho": 0.14300130907773068,
+        "spearmanP": 3.142721574143e-81,
+        "auc": 0.6090173346531919,
+        "brier": 0.49657231419536096,
+        "reliability": [
+          {
+            "low": 0,
+            "high": 0.2,
+            "n": 2193,
+            "meanPredicted": 0.1883333333333333,
+            "observedRate": 0.7729138166894665
+          },
+          {
+            "low": 0.2,
+            "high": 0.4,
+            "n": 13150,
+            "meanPredicted": 0.2259702154626109,
+            "observedRate": 0.8733079847908746
+          },
+          {
+            "low": 0.4,
+            "high": 0.6000000000000001,
+            "n": 2295,
+            "meanPredicted": 0.44648656499636896,
+            "observedRate": 0.8479302832244009
+          }
+        ],
+        "ece": 0.6075399705181994
+      },
+      "model": {
+        "target": "failed",
+        "features": [
+          "analyzerRisk",
+          "fanInNorm",
+          "complexityNorm",
+          "severityOrdinal",
+          "isSonar",
+          "isClassLevel",
+          "debtMinutesLog"
+        ],
+        "mean": [
+          0.4386495067467384,
+          0,
+          0.1532940242657621,
+          2.0183694296405488,
+          0.6670824356503005,
+          0.16776278489624674,
+          2.616791144642872
+        ],
+        "std": [
+          0.0802403943052132,
+          1,
+          0.2356813131897961,
+          0.7838823249111977,
+          0.47125731792423337,
+          0.37365550029421224,
+          0.7612423760347214
+        ],
+        "coef": [
+          1.4153172392081228,
+          0,
+          -1.0797157429546724,
+          -0.46580663778355647,
+          -0.23711057703045116,
+          0.9144828756449908,
+          0.250051092056386
+        ],
+        "intercept": 2.3649184931272518,
+        "nSamples": 17638,
+        "nPositive": 15125,
+        "l2": 1,
+        "cvFolds": 5,
+        "cvAuc": 0.7253116850230044,
+        "cvBrier": 0.11314201998553644,
+        "oddsRatioPerSd": {
+          "analyzerRisk": 4.117792584044951,
+          "fanInNorm": 1,
+          "complexityNorm": 0.3396920717869759,
+          "severityOrdinal": 0.627628631978293,
+          "isSonar": 0.7889040485273596,
+          "isClassLevel": 2.4954844423964264,
+          "debtMinutesLog": 1.2840910218626693
+        },
+        "fittedAt": "2026-11-07"
+      }
+    }
+  },
+  "model": {
+    "target": "broke",
+    "features": [
+      "analyzerRisk",
+      "fanInNorm",
+      "complexityNorm",
+      "severityOrdinal",
+      "isSonar",
+      "isClassLevel",
+      "debtMinutesLog"
+    ],
+    "mean": [
+      0.4386495067467384,
+      0,
+      0.1532940242657621,
+      2.0183694296405488,
+      0.6670824356503005,
+      0.16776278489624674,
+      2.616791144642872
+    ],
+    "std": [
+      0.0802403943052132,
+      1,
+      0.2356813131897961,
+      0.7838823249111977,
+      0.47125731792423337,
+      0.37365550029421224,
+      0.7612423760347214
+    ],
+    "coef": [
+      0.3412686973904174,
+      0,
+      -0.13840357354781493,
+      -0.3309893120896492,
+      -0.16811433043524124,
+      -0.1355214308767122,
+      -0.16213896211819637
+    ],
+    "intercept": -2.3792016200973407,
+    "nSamples": 17638,
+    "nPositive": 1607,
+    "l2": 1,
+    "cvFolds": 5,
+    "cvAuc": 0.6186507729637238,
+    "cvBrier": 0.08166873142740007,
+    "oddsRatioPerSd": {
+      "analyzerRisk": 1.406731175080689,
+      "fanInNorm": 1,
+      "complexityNorm": 0.8707472102853541,
+      "severityOrdinal": 0.7182128451940514,
+      "isSonar": 0.8452571905375954,
+      "isClassLevel": 0.8732604479909427,
+      "debtMinutesLog": 0.850323033639878
+    },
+    "fittedAt": "2026-11-07"
+  },
+  "modelTarget": "broke"
+}

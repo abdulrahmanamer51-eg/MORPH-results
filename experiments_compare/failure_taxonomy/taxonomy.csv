@@ -1,0 +1,64 @@
+model,group,category,count,share
+anthropic:claude-sonnet-5-5,llm_rejections,Invalid / missing JSON or code in the answer,18,0.6428571428571429
+anthropic:claude-sonnet-5-5,llm_rejections,Only class-level smells in a file too large to send whole (not sent),10,0.35714285714285715
+anthropic:claude-sonnet-5-5,region_failures,Invalid / missing JSON or code in the answer,153,0.95625
+anthropic:claude-sonnet-5-5,region_failures,Answer cut at the output/token limit,7,0.04375
+anthropic:claude-sonnet-5-5,revert_reasons,Type / signature error,51,0.9807692307692307
+anthropic:claude-sonnet-5-5,revert_reasons,Java language level (feature not in -source 6/7),1,0.019230769230769232
+anthropic:claude-sonnet-5-5,first_compile_errors,Type / signature error,94,0.8703703703703703
+anthropic:claude-sonnet-5-5,first_compile_errors,Java language level (feature not in -source 6/7),14,0.12962962962962962
+anthropic:claude-sonnet-5-5,totals,sent,900,
+anthropic:claude-sonnet-5-5,totals,applied,872,
+anthropic:claude-sonnet-5-5,totals,compile_reverted,52,
+anthropic:claude-sonnet-5-5,totals,rounds_kept,180,
+gemma4:26b,llm_rejections,Only class-level smells in a file too large to send whole (not sent),5,0.8333333333333334
+gemma4:26b,llm_rejections,Unbalanced braces in the answer (rejected),1,0.16666666666666666
+gemma4:26b,region_failures,Unbalanced braces in the answer (rejected),50,0.5882352941176471
+gemma4:26b,region_failures,Invalid / missing JSON or code in the answer,35,0.4117647058823529
+gemma4:26b,revert_reasons,Type / signature error,149,0.8418079096045198
+gemma4:26b,revert_reasons,Unknown symbol / missing import or member,11,0.062146892655367235
+gemma4:26b,revert_reasons,Syntax error,7,0.03954802259887006
+gemma4:26b,revert_reasons,Other javac error,6,0.03389830508474576
+gemma4:26b,revert_reasons,Java language level (feature not in -source 6/7),2,0.011299435028248588
+gemma4:26b,revert_reasons,Definite assignment / flow error,2,0.011299435028248588
+gemma4:26b,first_compile_errors,Syntax error,115,0.4307116104868914
+gemma4:26b,first_compile_errors,Type / signature error,91,0.3408239700374532
+gemma4:26b,first_compile_errors,Other javac error,23,0.08614232209737828
+gemma4:26b,first_compile_errors,Unknown symbol / missing import or member,23,0.08614232209737828
+gemma4:26b,first_compile_errors,Java language level (feature not in -source 6/7),15,0.056179775280898875
+gemma4:26b,totals,sent,890,
+gemma4:26b,totals,applied,884,
+gemma4:26b,totals,compile_reverted,177,
+gemma4:26b,totals,rounds_kept,175,
+openai:gpt-5.5-2026-04-23,llm_rejections,Only class-level smells in a file too large to send whole (not sent),7,0.875
+openai:gpt-5.5-2026-04-23,llm_rejections,Invalid / missing JSON or code in the answer,1,0.125
+openai:gpt-5.5-2026-04-23,region_failures,Invalid / missing JSON or code in the answer,1,1
+openai:gpt-5.5-2026-04-23,revert_reasons,Type / signature error,86,1
+openai:gpt-5.5-2026-04-23,first_compile_errors,Type / signature error,84,0.7777777777777778
+openai:gpt-5.5-2026-04-23,first_compile_errors,Java language level (feature not in -source 6/7),22,0.2037037037037037
+openai:gpt-5.5-2026-04-23,first_compile_errors,Syntax error,2,0.018518518518518517
+openai:gpt-5.5-2026-04-23,totals,sent,900,
+openai:gpt-5.5-2026-04-23,totals,applied,892,
+openai:gpt-5.5-2026-04-23,totals,compile_reverted,86,
+openai:gpt-5.5-2026-04-23,totals,rounds_kept,180,
+qwen2.5-coder:7b,llm_rejections,Unbalanced braces in the answer (rejected),10,0.38461538461538464
+qwen2.5-coder:7b,llm_rejections,Answer dropped declarations of the original (rejected),10,0.38461538461538464
+qwen2.5-coder:7b,llm_rejections,Only class-level smells in a file too large to send whole (not sent),6,0.23076923076923078
+qwen2.5-coder:7b,region_failures,Unbalanced braces in the answer (rejected),132,0.9850746268656716
+qwen2.5-coder:7b,region_failures,Answer cut at the output/token limit,1,0.007462686567164179
+qwen2.5-coder:7b,region_failures,Invalid / missing JSON or code in the answer,1,0.007462686567164179
+qwen2.5-coder:7b,revert_reasons,Unknown symbol / missing import or member,142,0.2868686868686869
+qwen2.5-coder:7b,revert_reasons,Type / signature error,139,0.2808080808080808
+qwen2.5-coder:7b,revert_reasons,Java language level (feature not in -source 6/7),98,0.19797979797979798
+qwen2.5-coder:7b,revert_reasons,Syntax error,96,0.19393939393939394
+qwen2.5-coder:7b,revert_reasons,Other javac error,18,0.03636363636363636
+qwen2.5-coder:7b,revert_reasons,Definite assignment / flow error,2,0.00404040404040404
+qwen2.5-coder:7b,first_compile_errors,Syntax error,140,0.45161290322580644
+qwen2.5-coder:7b,first_compile_errors,Java language level (feature not in -source 6/7),108,0.34838709677419355
+qwen2.5-coder:7b,first_compile_errors,Type / signature error,28,0.09032258064516129
+qwen2.5-coder:7b,first_compile_errors,Unknown symbol / missing import or member,22,0.07096774193548387
+qwen2.5-coder:7b,first_compile_errors,Other javac error,12,0.03870967741935484
+qwen2.5-coder:7b,totals,sent,845,
+qwen2.5-coder:7b,totals,applied,819,
+qwen2.5-coder:7b,totals,compile_reverted,495,
+qwen2.5-coder:7b,totals,rounds_kept,154,

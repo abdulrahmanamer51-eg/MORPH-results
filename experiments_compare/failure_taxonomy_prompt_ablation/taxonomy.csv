@@ -1,0 +1,18 @@
+model,group,category,count,share
+qwen2.5-coder:7b,region_failures,Unbalanced braces in the answer (rejected),5,0.625
+qwen2.5-coder:7b,region_failures,Answer cut at the output/token limit,3,0.375
+qwen2.5-coder:7b,revert_reasons,Type / signature error,138,0.4981949458483754
+qwen2.5-coder:7b,revert_reasons,Unknown symbol / missing import or member,55,0.19855595667870035
+qwen2.5-coder:7b,revert_reasons,Syntax error,31,0.11191335740072202
+qwen2.5-coder:7b,revert_reasons,Other javac error,28,0.10108303249097472
+qwen2.5-coder:7b,revert_reasons,Java language level (feature not in -source 6/7),21,0.07581227436823104
+qwen2.5-coder:7b,revert_reasons,Definite assignment / flow error,4,0.01444043321299639
+qwen2.5-coder:7b,first_compile_errors,Syntax error,67,0.3471502590673575
+qwen2.5-coder:7b,first_compile_errors,Type / signature error,47,0.24352331606217617
+qwen2.5-coder:7b,first_compile_errors,Other javac error,37,0.19170984455958548
+qwen2.5-coder:7b,first_compile_errors,Java language level (feature not in -source 6/7),25,0.12953367875647667
+qwen2.5-coder:7b,first_compile_errors,Unknown symbol / missing import or member,17,0.08808290155440414
+qwen2.5-coder:7b,totals,sent,515,
+qwen2.5-coder:7b,totals,applied,515,
+qwen2.5-coder:7b,totals,compile_reverted,277,
+qwen2.5-coder:7b,totals,rounds_kept,96,

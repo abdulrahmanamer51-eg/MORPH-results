@@ -1,0 +1,4 @@
+round,strategy,algorithm,candidates,exhausted,approved,files_sent,files_changed,kept,verdict,removed,not_removed,llm_failed,compile_reverted,regression,smells_remaining,sonar_remaining,original_smells_removed,debt_remaining_min,files_changed_total,duration_ms
+1,optimizer,HYBRID_GA_GREEDY,676,0,534,5,5,true,NO_REGRESSIONS,9,149,0,0,0,666,485,11,9746,5,226625
+2,optimizer,HYBRID_GA_GREEDY,596,70,398,5,5,true,NO_REGRESSIONS,12,68,0,0,0,654,474,24,9614,10,222225
+3,optimizer,HYBRID_GA_GREEDY,550,104,375,5,4,true,NO_REGRESSIONS,13,33,0,25,0,644,468,41,9312,13,306618

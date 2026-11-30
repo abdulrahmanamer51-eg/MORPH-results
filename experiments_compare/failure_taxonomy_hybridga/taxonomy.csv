@@ -1,0 +1,9 @@
+model,group,category,count,share
+anthropic:claude-sonnet-5-5,region_failures,Invalid / missing JSON or code in the answer,18,0.8571428571428571
+anthropic:claude-sonnet-5-5,region_failures,Answer cut at the output/token limit,3,0.14285714285714285
+anthropic:claude-sonnet-5-5,revert_reasons,Type / signature error,11,1
+anthropic:claude-sonnet-5-5,first_compile_errors,Type / signature error,13,1
+anthropic:claude-sonnet-5-5,totals,sent,180,
+anthropic:claude-sonnet-5-5,totals,applied,180,
+anthropic:claude-sonnet-5-5,totals,compile_reverted,11,
+anthropic:claude-sonnet-5-5,totals,rounds_kept,36,

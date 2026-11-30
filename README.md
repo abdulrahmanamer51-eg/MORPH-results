@@ -27,8 +27,13 @@ Every number in this repository comes from an executed run; values that were not
 | `experiments_out/lang-thesis-gpu/` | Fix-selection conditions (HQ-CCMO, Optuna MOTPE, all smells, random-k, greedy-k) with qwen2.5-coder:7b, 60 runs | [summary](experiments_out/lang-thesis-gpu/summary/README.md) |
 | `experiments_compare/lang-thesis-gemma4/` | Same 60 runs with gemma4:26b | [summary](experiments_compare/lang-thesis-gemma4/summary/README.md) |
 | `experiments_compare/lang-thesis-anthropic/` | Same 60 runs with Claude Sonnet (claude-sonnet-5-5) | [summary](experiments_compare/lang-thesis-anthropic/summary/README.md) |
+| `experiments_compare/lang-thesis-openai/` | Same 60 runs with GPT-5.5 (gpt-5.5-2026-04-23) | [summary](experiments_compare/lang-thesis-openai/summary/README.md) |
 | `experiments_compare/lang-thesis-prompt-ablation/` | Prompt ablation: with vs without Graph RAG context, and a Java 6 language-level rule (qwen2.5-coder:7b, 36 runs) | [summary](experiments_compare/lang-thesis-prompt-ablation/summary/README.md) |
-| `experiments_compare/model_comparison/` | Cross-model comparison (qwen2.5-coder:7b vs gemma4:26b vs Claude) from identical start states, incl. efficiency (time, tokens) | [README](experiments_compare/model_comparison/README.md) |
+| `experiments_compare/lang-thesis-anthropic-hybridga/` | Optimizer with the best offline hypervolume (Hybrid GA + Graph) in the closed loop with Claude Sonnet, 12 runs (compared with the Claude runs) | [summary](experiments_compare/lang-thesis-anthropic-hybridga/summary/README.md) |
+| `experiments_compare/model_comparison/` | Cross-model comparison (qwen2.5-coder:7b vs gemma4:26b vs Claude Sonnet vs GPT-5.5) from identical start states, incl. efficiency (time, tokens) | [README](experiments_compare/model_comparison/README.md) |
+| `experiments_compare/failure_taxonomy/` | Why LLM refactorings fail (rejected answers, failed regions, first-compile javac errors, reverted files), four LLMs | [README](experiments_compare/failure_taxonomy/README.md) |
+| `experiments_compare/failure_taxonomy_prompt_ablation/` | Failure taxonomy of the prompt ablation | [README](experiments_compare/failure_taxonomy_prompt_ablation/README.md) |
+| `experiments_compare/failure_taxonomy_hybridga/` | Failure taxonomy of the Hybrid GA runs | [README](experiments_compare/failure_taxonomy_hybridga/README.md) |
 
 ## Layout
 
@@ -36,11 +41,15 @@ Every number in this repository comes from an executed run; values that were not
 <experiment>/summary/README.md       statistics per condition (median [Q1, Q3], Holm p, A12) with figures
 <experiment>/summary/cells.csv       one row per run (cell): bug, seed, condition, all metrics
 <experiment>/summary/stats.csv       statistical tests vs the reference condition
+<experiment>/summary/convergence.csv cumulative removed smells per round
+<experiment>/summary/calibration.json predicted risk vs measured breakage (AUC, Spearman, ECE, reliability bins)
 <experiment>/summary/figures/*.svg   box plots / convergence per metric
 <experiment>/runs/cNNN/tables/*.csv  per-run tables: smells, smell outcomes, files, rounds, Defects4J,
-                                     changed-code coverage, SonarQube measures and rules, LLM token usage
+                                     changed-code coverage, SonarQube measures and rules, LLM token usage,
+                                     time-stamped pipeline log (logs.csv)
 <experiment>/runs/cNNN/figures/*.svg per-run figures
 rq1/<bug>/tables/*.csv               optimizer and ablation results (per optimizer and per run)
+rq1/<bug>/results.json               Pareto fronts and convergence curves of every optimizer run
 ```
 
 The mapping from run folder (`cNNN`) to bug, seed and condition is in each experiment's `summary/cells.csv`.
