@@ -1,0 +1,5 @@
+model,attempted,removed,not_removed,llm_failed,compile_reverted,regression
+qwen2.5-coder:7b,17278,618,6383,477,9800,0
+gemma4:26b,18102,1417,13212,45,3169,259
+anthropic:claude-sonnet-5-5,17725,2061,14198,458,1008,0
+openai:gpt-5.5-2026-04-23,17638,2513,13452,66,1607,0

@@ -1,0 +1,8 @@
+{
+ "seed": 20261201,
+ "bootstrap": 1000,
+ "folds": 5,
+ "l2": 1.0,
+ "threshold": "base rate",
+ "tost_margin": "10% of hq-ccmo median (break rate: 0.05)"
+}

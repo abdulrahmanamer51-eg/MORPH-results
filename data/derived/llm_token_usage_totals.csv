@@ -1,0 +1,6 @@
+experiment,runs,calls,retries,prompt_tokens,output_tokens,graph_context_lines_dropped,prompts_not_fitting
+lang-thesis-gpu,60,2809,32,4890180,980562,0,0
+lang-thesis-gemma4,60,2533,14,4808396,1219178,0,0
+lang-thesis-anthropic,60,1703,233,5778721,1841016,0,0
+lang-thesis-openai,60,1943,31,3886728,2765113,0,0
+lang-thesis-prompt-ablation,36,1872,17,2279950,636763,0,0

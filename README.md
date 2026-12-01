@@ -34,6 +34,8 @@ Every number in this repository comes from an executed run; values that were not
 | `experiments_compare/failure_taxonomy/` | Why LLM refactorings fail (rejected answers, failed regions, first-compile javac errors, reverted files), four LLMs | [README](experiments_compare/failure_taxonomy/README.md) |
 | `experiments_compare/failure_taxonomy_prompt_ablation/` | Failure taxonomy of the prompt ablation | [README](experiments_compare/failure_taxonomy_prompt_ablation/README.md) |
 | `experiments_compare/failure_taxonomy_hybridga/` | Failure taxonomy of the Hybrid GA runs | [README](experiments_compare/failure_taxonomy_hybridga/README.md) |
+| `data/derived/` | Aggregates computed from the per-run tables and cited in the article (knee plans, stage timing, fix outcomes by rule and model, SonarQube measure and rule deltas, calibration bins, files, token totals) | CSV files |
+| `data/derived/revision/` | Re-analyses of the existing runs for the revised article: selected vs submitted smells per round, risk calibration with cluster-bootstrap CIs and run-/file-grouped cross-validation, Hodges-Lehmann shifts with CIs and TOST equivalence of random-k vs HQ-CCMO | CSV, JSON, PDF |
 
 ## Layout
 
