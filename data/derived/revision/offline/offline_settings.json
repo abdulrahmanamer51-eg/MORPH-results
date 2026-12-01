@@ -1,0 +1,57 @@
+{
+ "checks": {
+  "Lang-1f": {
+   "recorded_edges_reproduced": true,
+   "uncapped_edges": 52094,
+   "smells_with_edge_uncapped": 674,
+   "risk_consistent_with_zero_fanin": true,
+   "HYBRID_QUANTUM_CIRCULAR_MEMETIC_hv_reproduced_10_seeds": true,
+   "HYBRID_GA_GREEDY_hv_reproduced_10_seeds": true
+  },
+  "Lang-5f": {
+   "recorded_edges_reproduced": true,
+   "uncapped_edges": 55108,
+   "smells_with_edge_uncapped": 682,
+   "risk_consistent_with_zero_fanin": true,
+   "HYBRID_QUANTUM_CIRCULAR_MEMETIC_hv_reproduced_10_seeds": true,
+   "HYBRID_GA_GREEDY_hv_reproduced_10_seeds": true
+  }
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "budget": 3000,
+ "algorithms": [
+  "HYBRID_QUANTUM_CIRCULAR_MEMETIC",
+  "HYBRID_GA_GREEDY"
+ ],
+ "settings": [
+  "default",
+  "w_r/w_d = 0.5",
+  "w_r/w_d = 1.0",
+  "w_r/w_d = 2.0",
+  "gamma = 0",
+  "gamma = 0.1",
+  "gamma = 0.5",
+  "coupling x0.5",
+  "coupling x2",
+  "coupling all 0.5",
+  "edge cap 3000",
+  "edge cap 12000",
+  "no edge cap",
+  "severity flat",
+  "severity wide",
+  "complexity cap 10",
+  "complexity cap 25"
+ ],
+ "note": "fan-in weight and call coupling are not varied: both terms are zero for this subject (no CALLS edges)"
+}

@@ -36,6 +36,7 @@ Every number in this repository comes from an executed run; values that were not
 | `experiments_compare/failure_taxonomy_hybridga/` | Failure taxonomy of the Hybrid GA runs | [README](experiments_compare/failure_taxonomy_hybridga/README.md) |
 | `data/derived/` | Aggregates computed from the per-run tables and cited in the article (knee plans, stage timing, fix outcomes by rule and model, SonarQube measure and rule deltas, calibration bins, files, token totals) | CSV files |
 | `data/derived/revision/` | Re-analyses of the existing runs for the revised article: selected vs submitted smells per round, risk calibration with cluster-bootstrap CIs and run-/file-grouped cross-validation, Hodges-Lehmann shifts with CIs and TOST equivalence of random-k vs HQ-CCMO | CSV, JSON, PDF |
+| `data/derived/revision/offline/` | Offline analyses without LLM calls: run-level regression of smells removed on plan size, Hybrid GA at HQ-CCMO's plan size on the recorded round-1 problems (files and smells that would reach the LLM), and one-at-a-time sensitivity of HQ-CCMO and Hybrid GA to the objective parameters (10 seeds, both bugs) | CSV, JSON |
 
 ## Layout
 

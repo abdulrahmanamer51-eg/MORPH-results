@@ -1,0 +1,12 @@
+model,condition,runs,approved_per_round_median,smells_removed_median
+Claude Sonnet 5.5,random-k,12,300.3333333333333,43.0
+Claude Sonnet 5.5,greedy-k,12,303.5,32.5
+Claude Sonnet 5.5,hq-ccmo,12,308.1666666666667,45.5
+Claude Sonnet 5.5,optuna-motpe,12,349.5,38.0
+Claude Sonnet 5.5,hybrid-ga-graph,12,441.16666666666663,39.0
+Claude Sonnet 5.5,all-smells,12,573.1666666666667,35.5
+GPT-5.5,random-k,12,302.5,51.0
+GPT-5.5,greedy-k,12,305.16666666666663,46.0
+GPT-5.5,hq-ccmo,12,307.0,53.5
+GPT-5.5,optuna-motpe,12,355.5,50.5
+GPT-5.5,all-smells,12,569.6666666666667,45.5
