@@ -1,0 +1,11 @@
+{
+ "R10": {
+  "hq_ccmo_round1_runs": 48,
+  "equal_to_offline_knee": 48,
+  "round1_candidates": [
+   "676",
+   "684"
+  ]
+ },
+ "R11_note": "file-level fan-in = number of other files with a DEPENDS_ON (import) edge to the smell's file (knowledge_graph_before)"
+}
