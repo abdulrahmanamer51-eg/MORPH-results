@@ -1,0 +1,14 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,4625,1006,1005,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1369,1348,98.5,98.5,7096,1361,1340,98.5
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,322,310,96.3,96.3,2,1,1,100
+src/main/java/org/apache/commons/lang3/ClassUtils.java,299,285,95.3,95.3,25,9,9,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,38,10,10,100
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,380,373,98.2,98.2,1,1,1,100
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,234,214,91.5,91.5,25,11,11,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,59,33,33,100
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,143,136,95.1,95.1,21,6,6,100
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,264,224,84.8,84.8,12,10,10,100
+src/main/java/org/apache/commons/lang3/math/Fraction.java,282,276,97.9,97.9,52,28,28,100
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,250,230,92,92,5,2,2,100
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,259,246,95,95,89,49,49,100

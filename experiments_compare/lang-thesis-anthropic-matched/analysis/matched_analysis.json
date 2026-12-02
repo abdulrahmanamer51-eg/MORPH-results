@@ -1,0 +1,306 @@
+{
+  "pairs": 12,
+  "tostMargin": 5.0,
+  "metrics": {
+    "smellsRemoved": {
+      "hqMedian": 43.0,
+      "matchedMedian": 35.5,
+      "hqMean": 43.416666666666664,
+      "matchedMean": 36.75,
+      "medianDiff": -7.0,
+      "hl": -6.75,
+      "hlCI95": [
+        -10.5,
+        -2.5
+      ],
+      "wilcoxonP": 0.001953125,
+      "A12_matched_vs_hq": 0.14583333333333334,
+      "matchedWins": 1,
+      "ties": 0,
+      "hqWins": 11
+    },
+    "debtRemovedMin": {
+      "hqMedian": 220.0,
+      "matchedMedian": 132.5,
+      "hqMean": 208.75,
+      "matchedMean": 142.08333333333334,
+      "medianDiff": -97.5,
+      "hl": -76.25,
+      "hlCI95": [
+        -140.0,
+        5.0
+      ],
+      "wilcoxonP": 0.08154296875,
+      "A12_matched_vs_hq": 0.2222222222222222,
+      "matchedWins": 4,
+      "ties": 0,
+      "hqWins": 8
+    },
+    "filesChanged": {
+      "hqMedian": 10.0,
+      "matchedMedian": 13.0,
+      "hqMean": 10.0,
+      "matchedMean": 12.916666666666666,
+      "medianDiff": 3.0,
+      "hl": 3.0,
+      "hlCI95": [
+        2.5,
+        3.5
+      ],
+      "wilcoxonP": 0.00048828125,
+      "A12_matched_vs_hq": 1.0,
+      "matchedWins": 12,
+      "ties": 0,
+      "hqWins": 0
+    },
+    "attempted": {
+      "hqMedian": 242.5,
+      "matchedMedian": 275.0,
+      "hqMean": 248.25,
+      "matchedMean": 267.9166666666667,
+      "medianDiff": 26.0,
+      "hl": 23.25,
+      "hlCI95": [
+        2.0,
+        36.5
+      ],
+      "wilcoxonP": 0.02783203125,
+      "A12_matched_vs_hq": 0.7881944444444444,
+      "matchedWins": 9,
+      "ties": 0,
+      "hqWins": 3
+    },
+    "removalRate": {
+      "hqMedian": 0.1445573955943814,
+      "matchedMedian": 0.11753902662993572,
+      "hqMean": 0.1448949378959305,
+      "matchedMean": 0.11604108257017036,
+      "medianDiff": -0.032133350947364296,
+      "hl": -0.030796465191101418,
+      "hlCI95": [
+        -0.04208037825059102,
+        -0.016325232217839408
+      ],
+      "wilcoxonP": 0.00244140625,
+      "A12_matched_vs_hq": 0.034722222222222224,
+      "matchedWins": 1,
+      "ties": 0,
+      "hqWins": 11
+    },
+    "breakRate": {
+      "hqMedian": 0.04380479527385853,
+      "matchedMedian": 0.07529691794267766,
+      "hqMean": 0.04718314534375954,
+      "matchedMean": 0.06411258620911042,
+      "medianDiff": 0.0,
+      "hl": 0.0026939774560530514,
+      "hlCI95": [
+        -0.011160394906281297,
+        0.0513396050937187
+      ],
+      "wilcoxonP": 0.42578125,
+      "A12_matched_vs_hq": 0.5868055555555556,
+      "matchedWins": 5,
+      "ties": 3,
+      "hqWins": 4
+    },
+    "verifiedNoRegression": {
+      "hqMedian": 1.0,
+      "matchedMedian": 1.0,
+      "hqMean": 1.0,
+      "matchedMean": 1.0,
+      "medianDiff": 0.0,
+      "hl": 0.0,
+      "hlCI95": [
+        0.0,
+        0.0
+      ],
+      "wilcoxonP": 1.0,
+      "A12_matched_vs_hq": 0.5,
+      "matchedWins": 0,
+      "ties": 12,
+      "hqWins": 0
+    },
+    "sonarSmellsDelta": {
+      "hqMedian": -25.5,
+      "matchedMedian": -19.0,
+      "hqMean": -24.666666666666668,
+      "matchedMean": -19.75,
+      "medianDiff": 5.5,
+      "hl": 5.5,
+      "hlCI95": [
+        2.5,
+        7.5
+      ],
+      "wilcoxonP": 0.0068359375,
+      "A12_matched_vs_hq": 0.8784722222222222,
+      "matchedWins": 10,
+      "ties": 1,
+      "hqWins": 1
+    },
+    "sonarDebtDeltaMin": {
+      "hqMedian": -465.5,
+      "matchedMedian": -333.5,
+      "hqMean": -440.5833333333333,
+      "matchedMean": -315.0833333333333,
+      "medianDiff": 121.0,
+      "hl": 125.0,
+      "hlCI95": [
+        72.5,
+        177.0
+      ],
+      "wilcoxonP": 0.00048828125,
+      "A12_matched_vs_hq": 0.8819444444444444,
+      "matchedWins": 12,
+      "ties": 0,
+      "hqWins": 0
+    },
+    "rounds_run": {
+      "hqMedian": 3.0,
+      "matchedMedian": 3.0,
+      "hqMean": 3.0,
+      "matchedMean": 3.0,
+      "medianDiff": 0.0,
+      "hl": 0.0,
+      "hlCI95": [
+        0.0,
+        0.0
+      ],
+      "wilcoxonP": 1.0,
+      "A12_matched_vs_hq": 0.5,
+      "matchedWins": 0,
+      "ties": 12,
+      "hqWins": 0
+    }
+  },
+  "tostSmellsRemovedP": 0.8466796875,
+  "perBug": {
+    "Lang-1f": {
+      "hqMedian": 42.0,
+      "matchedMedian": 34.0,
+      "hq": [
+        42.0,
+        47.0,
+        38.0,
+        42.0,
+        44.0,
+        39.0
+      ],
+      "matched": [
+        31.0,
+        34.0,
+        37.0,
+        34.0,
+        42.0,
+        30.0
+      ]
+    },
+    "Lang-5f": {
+      "hqMedian": 45.5,
+      "matchedMedian": 41.0,
+      "hq": [
+        46.0,
+        45.0,
+        47.0,
+        42.0,
+        49.0,
+        40.0
+      ],
+      "matched": [
+        34.0,
+        42.0,
+        32.0,
+        41.0,
+        43.0,
+        41.0
+      ]
+    }
+  },
+  "newHq_vs_E4hq": {
+    "n": [
+      12,
+      12
+    ],
+    "medians": [
+      43.0,
+      45.5
+    ],
+    "mannWhitneyP": 0.324553856029403,
+    "A12": 0.3784722222222222
+  },
+  "matched_vs_E7kneeHybridGA": {
+    "n": [
+      12,
+      12
+    ],
+    "medians": [
+      35.5,
+      39.0
+    ],
+    "mannWhitneyP": 0.323491850349637,
+    "A12": 0.3784722222222222
+  },
+  "E4hq_vs_E7kneeHybridGA": {
+    "n": [
+      12,
+      12
+    ],
+    "medians": [
+      45.5,
+      39.0
+    ],
+    "mannWhitneyP": 0.00775011334370706,
+    "A12": 0.8229166666666666
+  },
+  "planMatching": {
+    "rounds": 36,
+    "maxAbsDiff": 3,
+    "medianAbsDiff": 1.0,
+    "round1HqKnee": [
+      [
+        "Lang-1f",
+        300
+      ],
+      [
+        "Lang-1f",
+        329
+      ],
+      [
+        "Lang-1f",
+        332
+      ],
+      [
+        "Lang-1f",
+        351
+      ],
+      [
+        "Lang-1f",
+        353
+      ],
+      [
+        "Lang-1f",
+        369
+      ],
+      [
+        "Lang-5f",
+        318
+      ],
+      [
+        "Lang-5f",
+        342
+      ],
+      [
+        "Lang-5f",
+        356
+      ],
+      [
+        "Lang-5f",
+        362
+      ],
+      [
+        "Lang-5f",
+        368
+      ]
+    ]
+  }
+}

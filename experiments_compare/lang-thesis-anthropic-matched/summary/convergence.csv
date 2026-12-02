@@ -1,0 +1,9 @@
+condition,round,median_original_smells_removed
+hq-ccmo,0,0
+hq-ccmo,1,14
+hq-ccmo,2,31
+hq-ccmo,3,42
+hybrid-ga-matched,0,0
+hybrid-ga-matched,1,13
+hybrid-ga-matched,2,25
+hybrid-ga-matched,3,34

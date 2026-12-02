@@ -1,0 +1,15 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,4656,1018,1017,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1345,1325,98.5,98.5,6866,1337,1317,98.5
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,30,9,5,55.6
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,322,310,96.3,96.3,106,42,42,100
+src/main/java/org/apache/commons/lang3/ClassUtils.java,299,285,95.3,95.3,19,11,11,100
+src/main/java/org/apache/commons/lang3/Validate.java,116,110,94.8,94.8,2,2,2,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,64,14,14,100
+src/main/java/org/apache/commons/lang3/math/NumberUtils.java,371,364,98.1,98.1,167,74,73,98.6
+src/main/java/org/apache/commons/lang3/time/FastDateParser.java,234,215,91.9,91.9,31,16,16,100
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,3,2,2,100
+src/main/java/org/apache/commons/lang3/reflect/FieldUtils.java,130,124,95.4,95.4,56,18,18,100
+src/main/java/org/apache/commons/lang3/builder/EqualsBuilder.java,264,224,84.8,84.8,11,9,9,100
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,250,230,92,92,43,16,15,93.8
+src/main/java/org/apache/commons/lang3/time/DurationFormatUtils.java,252,239,94.8,94.8,88,48,48,100
