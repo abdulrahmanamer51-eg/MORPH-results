@@ -1,4 +1,24 @@
 {
+ "workloadPerRound": {
+  "hq": {
+   "rounds": 36,
+   "candidates": 610.5,
+   "approved": 316.0,
+   "files": 66.0,
+   "sent": 5.0,
+   "submitted": 81.0,
+   "share_pct": 25.230508870214752
+  },
+  "mt": {
+   "rounds": 36,
+   "candidates": 611.0,
+   "approved": 309.5,
+   "files": 61.0,
+   "sent": 5.0,
+   "submitted": 87.0,
+   "share_pct": 28.17442038998925
+  }
+ },
  "allRounds": {
   "filesWithApprovedSmells": {
    "hqMedian": 65.5,
