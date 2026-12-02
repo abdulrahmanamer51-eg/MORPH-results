@@ -1,0 +1,11 @@
+# E8 mechanism checks: per (run, round, file) regressions with cluster-robust SEs (12 bug x seed clusters), and method-region coverage
+# scripts: paper_tools/_density.py, paper_tools/_regions.py
+file-rounds 360 median n hq/mt 14.5 15.0 median rate 0.15789473684210525 0.13484848484848483
+rate ~ matched                                matched -0.0177 [-0.0308, -0.0046] p=0.013
+rate ~ matched + log n                        matched -0.0100 [-0.0255, +0.0055] p=0.185 | log n -0.1788 p=0.000
+rate ~ matched + log n + file + round FE      matched -0.0266 [-0.0442, -0.0090] p=0.007 | log n -0.1460 p=0.000
+removed ~ matched + log n + file + round FE   matched -0.4889 [-0.6967, -0.2811] p=0.000 | log n +0.2722 p=0.059
+share of submitted smells inside the refactored regions: hq 0.176 mt 0.157, Wilcoxon p=0.0161, hq higher in 10/12
+smells inside regions per run: hq 43.0 mt 41.5 p=0.2148
+Spearman (diff in-region smells, diff removed): SignificanceResult(statistic=np.float64(-0.19219029141255653), pvalue=np.float64(0.5495643153593515))
+removed per in-region smell: hq 1.023 mt 0.873

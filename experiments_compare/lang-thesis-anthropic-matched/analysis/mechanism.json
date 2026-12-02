@@ -1,0 +1,342 @@
+{
+ "allRounds": {
+  "filesWithApprovedSmells": {
+   "hqMedian": 65.5,
+   "mtMedian": 59.333333333333336,
+   "medianDiff": -6.333333333333332,
+   "wilcoxonP": 0.00048828125,
+   "n": 12
+  },
+  "submittedPerRound": {
+   "hqMedian": 80.83333333333334,
+   "mtMedian": 91.66666666666667,
+   "medianDiff": 8.666666666666671,
+   "wilcoxonP": 0.02587890625,
+   "n": 12
+  },
+  "submittedPerSentFile": {
+   "hqMedian": 16.166666666666668,
+   "mtMedian": 18.333333333333332,
+   "medianDiff": 1.7333333333333343,
+   "wilcoxonP": 0.0263671875,
+   "n": 12
+  },
+  "maxSubmittedInOneFile": {
+   "hqMedian": 27.5,
+   "mtMedian": 30.166666666666664,
+   "medianDiff": 2.0,
+   "wilcoxonP": 0.1455078125,
+   "n": 12
+  },
+  "removedPerRound": {
+   "hqMedian": 11.833333333333332,
+   "mtMedian": 10.0,
+   "medianDiff": -1.833333333333334,
+   "wilcoxonP": 0.00927734375,
+   "n": 12
+  },
+  "removalRatePerSubmitted": {
+   "hqMedian": 0.1547946913530503,
+   "mtMedian": 0.13367102495237915,
+   "medianDiff": -0.019132682379020938,
+   "wilcoxonP": 0.0068359375,
+   "n": 12
+  },
+  "llmFailedShare": {
+   "hqMedian": 0.0,
+   "mtMedian": 0.0,
+   "medianDiff": 0.0,
+   "wilcoxonP": 1.0,
+   "n": 12
+  }
+ },
+ "round1": {
+  "filesWithApprovedSmells": {
+   "hqMedian": 65.0,
+   "mtMedian": 57.0,
+   "medianDiff": -9.0,
+   "wilcoxonP": 0.00244140625,
+   "n": 12
+  },
+  "submittedPerRound": {
+   "hqMedian": 108.0,
+   "mtMedian": 116.0,
+   "medianDiff": 8.0,
+   "wilcoxonP": 0.2919921875,
+   "n": 12
+  },
+  "submittedPerSentFile": {
+   "hqMedian": 21.6,
+   "mtMedian": 23.200000000000003,
+   "medianDiff": 1.5999999999999996,
+   "wilcoxonP": 0.30126953125,
+   "n": 12
+  },
+  "maxSubmittedInOneFile": {
+   "hqMedian": 39.5,
+   "mtMedian": 45.0,
+   "medianDiff": 9.0,
+   "wilcoxonP": 0.0498046875,
+   "n": 12
+  },
+  "removedPerRound": {
+   "hqMedian": 12.0,
+   "mtMedian": 10.5,
+   "medianDiff": -2.0,
+   "wilcoxonP": 0.0283203125,
+   "n": 12
+  },
+  "removalRatePerSubmitted": {
+   "hqMedian": 0.10959132610508757,
+   "mtMedian": 0.08917864624720076,
+   "medianDiff": -0.017747760679206172,
+   "wilcoxonP": 0.00341796875,
+   "n": 12
+  },
+  "llmFailedShare": {
+   "hqMedian": 0.0,
+   "mtMedian": 0.0,
+   "medianDiff": 0.0,
+   "wilcoxonP": 1.0,
+   "n": 12
+  }
+ },
+ "ruleMix": {
+  "hqObservedRate": 0.14467942262504196,
+  "mtObservedRate": 0.11570762052877138,
+  "mtExpectedRateAtHqRuleRates": 0.16537755757135217,
+  "shareOfGapExplainedByRuleMix": -0.7144234548314338,
+  "mtRulesUnseenInHq": 7
+ },
+ "withinSameFileAndRule": {
+  "cells": 147,
+  "hqSubmitted": 2849,
+  "mtSubmitted": 3077,
+  "hqRate": 0.13689013689013688,
+  "mtRate": 0.11309717257068573,
+  "mtShareOfSubmissionsInSharedCells": 0.9570762052877139
+ },
+ "filesSent": {
+  "hq": [
+   [
+    "StringUtils.java",
+    35
+   ],
+   [
+    "Conversion.java",
+    32
+   ],
+   [
+    "ArrayUtils.java",
+    15
+   ],
+   [
+    "ClassUtils.java",
+    13
+   ],
+   [
+    "DateUtils.java",
+    13
+   ],
+   [
+    "BooleanUtils.java",
+    12
+   ],
+   [
+    "TypeUtils.java",
+    10
+   ],
+   [
+    "FastDateParser.java",
+    9
+   ],
+   [
+    "StrTokenizer.java",
+    9
+   ],
+   [
+    "StrBuilder.java",
+    9
+   ],
+   [
+    "FieldUtils.java",
+    7
+   ],
+   [
+    "Validate.java",
+    6
+   ]
+  ],
+  "mt": [
+   [
+    "Conversion.java",
+    19
+   ],
+   [
+    "StringUtils.java",
+    17
+   ],
+   [
+    "ClassUtils.java",
+    13
+   ],
+   [
+    "BooleanUtils.java",
+    13
+   ],
+   [
+    "ArrayUtils.java",
+    12
+   ],
+   [
+    "FastDateParser.java",
+    12
+   ],
+   [
+    "DurationFormatUtils.java",
+    12
+   ],
+   [
+    "StrTokenizer.java",
+    11
+   ],
+   [
+    "FieldUtils.java",
+    11
+   ],
+   [
+    "NumberUtils.java",
+    11
+   ],
+   [
+    "TypeUtils.java",
+    11
+   ],
+   [
+    "DateUtils.java",
+    10
+   ]
+  ]
+ },
+ "distinctFilesSent": {
+  "hq": 16,
+  "mt": 19
+ },
+ "perFile": [
+  {
+   "file": "StringUtils.java",
+   "hqSub": 976,
+   "hqRate": 0.0932377049180328,
+   "mtSub": 634,
+   "mtRate": 0.061514195583596214
+  },
+  {
+   "file": "Conversion.java",
+   "hqSub": 531,
+   "hqRate": 0.1544256120527307,
+   "mtSub": 287,
+   "mtRate": 0.1289198606271777
+  },
+  {
+   "file": "ArrayUtils.java",
+   "hqSub": 315,
+   "hqRate": 0.06984126984126984,
+   "mtSub": 387,
+   "mtRate": 0.05167958656330749
+  },
+  {
+   "file": "ClassUtils.java",
+   "hqSub": 154,
+   "hqRate": 0.22077922077922077,
+   "mtSub": 212,
+   "mtRate": 0.11320754716981132
+  },
+  {
+   "file": "StrBuilder.java",
+   "hqSub": 158,
+   "hqRate": 0.0379746835443038,
+   "mtSub": 184,
+   "mtRate": 0.0
+  },
+  {
+   "file": "BooleanUtils.java",
+   "hqSub": 148,
+   "hqRate": 0.16216216216216217,
+   "mtSub": 184,
+   "mtRate": 0.13043478260869565
+  },
+  {
+   "file": "DateUtils.java",
+   "hqSub": 178,
+   "hqRate": 0.19662921348314608,
+   "mtSub": 150,
+   "mtRate": 0.16666666666666666
+  },
+  {
+   "file": "TypeUtils.java",
+   "hqSub": 129,
+   "hqRate": 0.1937984496124031,
+   "mtSub": 184,
+   "mtRate": 0.1358695652173913
+  },
+  {
+   "file": "Validate.java",
+   "hqSub": 90,
+   "hqRate": 0.14444444444444443,
+   "mtSub": 206,
+   "mtRate": 0.07766990291262135
+  },
+  {
+   "file": "FastDateParser.java",
+   "hqSub": 79,
+   "hqRate": 0.4810126582278481,
+   "mtSub": 162,
+   "mtRate": 0.12962962962962962
+  },
+  {
+   "file": "StrTokenizer.java",
+   "hqSub": 70,
+   "hqRate": 0.2,
+   "mtSub": 127,
+   "mtRate": 0.14960629921259844
+  },
+  {
+   "file": "DurationFormatUtils.java",
+   "hqSub": 37,
+   "hqRate": 0.24324324324324326,
+   "mtSub": 154,
+   "mtRate": 0.24025974025974026
+  },
+  {
+   "file": "FieldUtils.java",
+   "hqSub": 58,
+   "hqRate": 0.41379310344827586,
+   "mtSub": 95,
+   "mtRate": 0.3368421052631579
+  },
+  {
+   "file": "EqualsBuilder.java",
+   "hqSub": 0,
+   "hqRate": null,
+   "mtSub": 108,
+   "mtRate": 0.1388888888888889
+  },
+  {
+   "file": "NumberUtils.java",
+   "hqSub": 19,
+   "hqRate": 0.47368421052631576,
+   "mtSub": 64,
+   "mtRate": 0.40625
+  }
+ ],
+ "categoryShare": {
+  "hq": {
+   "SonarQube": 0.6290701577710641,
+   "Heuristic": 0.3709298422289359
+  },
+  "mt": {
+   "SonarQube": 0.808398133748056,
+   "Heuristic": 0.191601866251944
+  }
+ }
+}

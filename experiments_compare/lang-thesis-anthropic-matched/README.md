@@ -33,5 +33,19 @@ TOST equivalence of smells removed with margin ±5: p = 0.85 (not equivalent). H
 of 12 pairs. The new hq-ccmo runs are consistent with the earlier Claude runs (median 43 vs 45.5,
 Mann–Whitney p = 0.32).
 
-Files: `summary/` (runner summary), `analysis/matched_analysis.json` (all tests), `analysis/paired_runs.csv`,
+## Why the matched plan removed fewer smells (mechanism checks)
+
+- The deficit is already present in round 1 (median 10.5 vs 12 removed, p = 0.028).
+- Not which files were sent: the matched plan approves smells in fewer files per round (59.3 vs 65.5, p < 0.001),
+  and its removal rate is lower in all 13 files sent by both conditions.
+- Not the rule mix: at hq-ccmo's per-rule removal rates its submissions would remove 16.5 %, not 11.6 %.
+- Within the same file and rule: 11.3 % vs 13.7 % removed.
+- Prompt density: more smells per sent file (18.3 vs 16.2, p = 0.026). Per (run, round, file), the condition effect
+  on the removal rate is −0.018 (p = 0.013), −0.010 (p = 0.19) controlling for log(submitted smells), and −0.027
+  (p = 0.007) additionally controlling for file and round: density accounts for part, but not all, of the gap.
+- Method-region coverage (2 regions per file): 15.7 % vs 17.6 % of the submitted smells (p = 0.016), but not
+  related to the run-level gap (Spearman −0.19, n.s.).
+- The mechanism could not be identified from the recorded data.
+
+Files: `summary/` (runner summary), `analysis/mechanism.json` and `analysis/mechanism_regressions.txt` (checks above), `analysis/matched_analysis.json` (all tests), `analysis/paired_runs.csv`,
 `analysis/plan_sizes_per_round.csv` (HQ-CCMO knee and approved plan size per run and round).
