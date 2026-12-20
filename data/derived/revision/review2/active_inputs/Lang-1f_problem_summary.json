@@ -1,0 +1,29 @@
+{
+ "runFolder": "experiments_out/lang-thesis-gpu/runs/c001",
+ "smells": 676,
+ "smellFilesMissingInCheckout": 0,
+ "graph": {
+  "nodes": 4777,
+  "edges": 6043,
+  "CALLS": 1048,
+  "DEPENDS_ON": 312,
+  "CONTAINS": 2213
+ },
+ "asRunGraph": {
+  "edges": 4443,
+  "CALLS": 0
+ },
+ "smellsWithFanIn": 285,
+ "smellsWithComplexityAboveDefault": 383,
+ "smellsWithComplexityAboveDefaultAsRun": 68,
+ "distinctRisk": 128,
+ "distinctRiskAsRun": 13,
+ "couplingEdges": 6000,
+ "edgesByWeight": {
+  "0.8": 1458,
+  "0.6": 872,
+  "0.4": 3670,
+  "0.2": 0
+ },
+ "smellsWithCoupling": 600
+}

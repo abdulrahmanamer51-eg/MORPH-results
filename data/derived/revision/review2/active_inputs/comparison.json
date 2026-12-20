@@ -1,0 +1,136 @@
+{
+ "Lang-1f": {
+  "spearman_rank": 0.6293706293706295,
+  "p": 0.028319671295760004,
+  "best_active": "Hybrid GA + Graph Blast-Radius Decomposition",
+  "hq_rank_active": 11,
+  "hq_knee_pct_active": 47.8,
+  "hq_knee_pct_study": 46.3,
+  "ga_rank_active": 1,
+  "ga_knee_pct_active": 45.1,
+  "ga_knee_pct_study": 83.4,
+  "ablation_active": {
+   "M0": {
+    "variant": "M0: Full HQ-CCMO",
+    "hv_median": "0.9740647411553089",
+    "hv_q1": "0.9707876769356076",
+    "hv_q3": "0.9803241018434875",
+    "delta_hv_pct_vs_m0": "0",
+    "p_holm_vs_m0": "",
+    "a12_vs_m0": ""
+   },
+   "M1": {
+    "variant": "M1: w/o Quantum exploration",
+    "hv_median": "0.9569198322783679",
+    "hv_q1": "0.952633025812868",
+    "hv_q3": "0.9583052785575166",
+    "delta_hv_pct_vs_m0": "-1.7601405894854614",
+    "p_holm_vs_m0": "0.0021981937631328228",
+    "a12_vs_m0": "0.03"
+   },
+   "M2": {
+    "variant": "M2: w/o Circular coordinate descent",
+    "hv_median": "0.9604378042967538",
+    "hv_q1": "0.953045367656062",
+    "hv_q3": "0.9757684337158068",
+    "delta_hv_pct_vs_m0": "-1.3989765035938568",
+    "p_holm_vs_m0": "0.18587673236587576",
+    "a12_vs_m0": "0.32"
+   },
+   "M3": {
+    "variant": "M3: w/o Memetic Pareto local search",
+    "hv_median": "0.9837123972907234",
+    "hv_q1": "0.9753904425053038",
+    "hv_q3": "0.9900616916433332",
+    "delta_hv_pct_vs_m0": "0.99045327561817",
+    "p_holm_vs_m0": "0.11290594136194271",
+    "a12_vs_m0": "0.78"
+   },
+   "M4": {
+    "variant": "M4: w/o Graph blast-radius guidance",
+    "hv_median": "0.9826712060622096",
+    "hv_q1": "0.9752122314868242",
+    "hv_q3": "0.985980317652768",
+    "delta_hv_pct_vs_m0": "0.8835618971992331",
+    "p_holm_vs_m0": "0.12804420256605378",
+    "a12_vs_m0": "0.75"
+   },
+   "M5": {
+    "variant": "M5: w/o Multi-objective search",
+    "hv_median": "0.9606215042713159",
+    "hv_q1": "0.9565836252336122",
+    "hv_q3": "0.9641973272867979",
+    "delta_hv_pct_vs_m0": "-1.3801173901488777",
+    "p_holm_vs_m0": "0.01444205724931841",
+    "a12_vs_m0": "0.11"
+   }
+  }
+ },
+ "Lang-5f": {
+  "spearman_rank": 0.5594405594405596,
+  "p": 0.05858947538856762,
+  "best_active": "Hybrid GA + Graph Blast-Radius Decomposition",
+  "hq_rank_active": 11,
+  "hq_knee_pct_active": 52.3,
+  "hq_knee_pct_study": 47.8,
+  "ga_rank_active": 1,
+  "ga_knee_pct_active": 39.9,
+  "ga_knee_pct_study": 85.4,
+  "ablation_active": {
+   "M0": {
+    "variant": "M0: Full HQ-CCMO",
+    "hv_median": "0.9562949223160105",
+    "hv_q1": "0.9541176051953143",
+    "hv_q3": "0.9656295600198799",
+    "delta_hv_pct_vs_m0": "0",
+    "p_holm_vs_m0": "",
+    "a12_vs_m0": ""
+   },
+   "M1": {
+    "variant": "M1: w/o Quantum exploration",
+    "hv_median": "0.9292048798520887",
+    "hv_q1": "0.9271067168727771",
+    "hv_q3": "0.933376840860267",
+    "delta_hv_pct_vs_m0": "-2.832812538449294",
+    "p_holm_vs_m0": "0.0016491926038899676",
+    "a12_vs_m0": "0.02"
+   },
+   "M2": {
+    "variant": "M2: w/o Circular coordinate descent",
+    "hv_median": "0.9557034739267387",
+    "hv_q1": "0.9445432879163443",
+    "hv_q3": "0.9637775036309931",
+    "delta_hv_pct_vs_m0": "-0.06184790648468857",
+    "p_holm_vs_m0": "1",
+    "a12_vs_m0": "0.44"
+   },
+   "M3": {
+    "variant": "M3: w/o Memetic Pareto local search",
+    "hv_median": "0.965184438947345",
+    "hv_q1": "0.9605241069445734",
+    "hv_q3": "0.9707258874283596",
+    "delta_hv_pct_vs_m0": "0.9295789848810729",
+    "p_holm_vs_m0": "0.36367350903874984",
+    "a12_vs_m0": "0.71"
+   },
+   "M4": {
+    "variant": "M4: w/o Graph blast-radius guidance",
+    "hv_median": "0.9782269682321714",
+    "hv_q1": "0.9754989433117152",
+    "hv_q3": "0.9827842124883431",
+    "delta_hv_pct_vs_m0": "2.2934395450981295",
+    "p_holm_vs_m0": "0.01130908836446723",
+    "a12_vs_m0": "0.9"
+   },
+   "M5": {
+    "variant": "M5: w/o Multi-objective search",
+    "hv_median": "0.9608764918324721",
+    "hv_q1": "0.9569415169496348",
+    "hv_q3": "0.9625548202686708",
+    "delta_hv_pct_vs_m0": "0.4790958740391188",
+    "p_holm_vs_m0": "1",
+    "a12_vs_m0": "0.54"
+   }
+  }
+ }
+}

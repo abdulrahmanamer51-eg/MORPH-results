@@ -1,0 +1,5 @@
+experiment,model,runs,bugs_before_median,bugs_delta_median,bugs_delta_q1,bugs_delta_q3,runs_bugs_up_pct,runs_bugs_down_pct,vuln_delta_median,runs_vuln_up
+E2,qwen2.5-coder:7b,58,18.0,0.0,0.0,0.0,19.0,24.1,0.0,0
+E3,gemma4:26b,60,18.5,0.0,-1.0,1.0,35.0,36.7,0.0,0
+E4,Claude Sonnet 5.5,60,18.5,1.0,-1.0,2.0,60.0,26.7,0.0,0
+E5,GPT-5.5,60,18.5,2.0,1.75,3.0,80.0,11.7,0.0,0

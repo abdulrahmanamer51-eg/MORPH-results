@@ -1,0 +1,4 @@
+condition,first_compile_errors,language_level,language_level_share_pct,syntax_share_pct,type_share_pct,symbol_share_pct,pairs,median_diff_level_errors_vs_ref,runs_fewer,runs_more,wilcoxon_p_vs_ref
+hq-ccmo,64,6,9.4,45.3,21.9,10.9,,,,,
+hq-ccmo-no-graphrag,61,15,24.6,9.8,24.6,4.9,12,0.5,2,6,0.125
+hq-ccmo-java6,68,4,5.9,47.1,26.5,10.3,12,0.0,4,3,0.765625

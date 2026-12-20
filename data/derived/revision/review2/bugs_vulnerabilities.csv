@@ -1,0 +1,27 @@
+experiment,model,condition,runs,bugs_delta_median,runs_bugs_up_pct,runs_bugs_down_pct,vuln_delta_median,runs_vuln_up,wilcoxon_p_bugs_vs_hq
+E2,qwen2.5-coder:7b,hq-ccmo,12,0.0,8.3,33.3,0.0,0,nan
+E2,qwen2.5-coder:7b,optuna-motpe,11,0.0,18.2,27.3,0.0,0,0.34375
+E2,qwen2.5-coder:7b,all-smells,12,0.0,8.3,33.3,0.0,0,0.8828125
+E2,qwen2.5-coder:7b,random-k,11,0.0,18.2,9.1,0.0,0,0.515625
+E2,qwen2.5-coder:7b,greedy-k,12,0.0,41.7,16.7,0.0,0,0.33203125
+E3,gemma4:26b,hq-ccmo,12,0.0,41.7,25.0,0.0,0,nan
+E3,gemma4:26b,optuna-motpe,12,-1.0,25.0,58.3,0.0,0,0.2158203125
+E3,gemma4:26b,all-smells,12,0.0,8.3,41.7,0.0,0,0.0625
+E3,gemma4:26b,random-k,12,0.0,33.3,41.7,0.0,0,0.34375
+E3,gemma4:26b,greedy-k,12,1.0,66.7,16.7,0.0,0,1.0
+E4,Claude Sonnet 5.5,hq-ccmo,12,1.5,66.7,33.3,0.0,0,nan
+E4,Claude Sonnet 5.5,optuna-motpe,12,0.5,50.0,41.7,0.0,0,0.419921875
+E4,Claude Sonnet 5.5,all-smells,12,1.0,83.3,8.3,0.0,0,0.830078125
+E4,Claude Sonnet 5.5,random-k,12,0.0,50.0,50.0,0.0,0,0.51318359375
+E4,Claude Sonnet 5.5,greedy-k,12,0.5,50.0,0.0,0.0,0,0.6591796875
+E5,GPT-5.5,hq-ccmo,12,3.0,83.3,8.3,0.0,0,nan
+E5,GPT-5.5,optuna-motpe,12,3.0,66.7,25.0,0.0,0,0.587890625
+E5,GPT-5.5,all-smells,12,2.0,91.7,0.0,0.0,0,0.33984375
+E5,GPT-5.5,random-k,12,2.5,66.7,25.0,0.0,0,0.2470703125
+E5,GPT-5.5,greedy-k,12,2.0,91.7,0.0,0.0,0,0.28125
+E6,qwen2.5-coder:7b,hq-ccmo,12,0.0,25.0,41.7,0.0,0,nan
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,11,0.0,18.2,18.2,0.0,0,0.84375
+E6,qwen2.5-coder:7b,hq-ccmo-java6,12,0.0,25.0,41.7,0.0,0,0.7890625
+E7,Claude Sonnet 5.5,hybrid-ga-graph,12,1.0,91.7,8.3,0.0,0,nan
+E8,Claude Sonnet 5.5,hq-ccmo,12,-1.0,25.0,66.7,0.0,0,nan
+E8,Claude Sonnet 5.5,hybrid-ga-matched,12,1.0,58.3,33.3,0.0,0,0.3046875

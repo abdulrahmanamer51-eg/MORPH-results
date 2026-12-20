@@ -1,0 +1,7 @@
+model,variant,runs,hv_median,hv_q1,hv_q3,delta_hv_pct_vs_m0,p_holm_vs_m0,a12_vs_m0,verdict
+M0,M0: Full HQ-CCMO,10,0.9740647411553089,0.9707876769356076,0.9803241018434875,0,,,Reference configuration
+M1,M1: w/o Quantum exploration,10,0.9569198322783679,0.952633025812868,0.9583052785575166,-1.7601405894854614,0.0021981937631328228,0.03,Removing this component significantly LOWERS HV
+M2,M2: w/o Circular coordinate descent,10,0.9604378042967538,0.953045367656062,0.9757684337158068,-1.3989765035938568,0.18587673236587576,0.32,No significant HV difference vs M0 (component contribution not demonstrated)
+M3,M3: w/o Memetic Pareto local search,10,0.9837123972907234,0.9753904425053038,0.9900616916433332,0.99045327561817,0.11290594136194271,0.78,No significant HV difference vs M0 (component contribution not demonstrated)
+M4,M4: w/o Graph blast-radius guidance,10,0.9826712060622096,0.9752122314868242,0.985980317652768,0.8835618971992331,0.12804420256605378,0.75,No significant HV difference vs M0 (component contribution not demonstrated)
+M5,M5: w/o Multi-objective search,10,0.9606215042713159,0.9565836252336122,0.9641973272867979,-1.3801173901488777,0.01444205724931841,0.11,Removing this component significantly LOWERS HV

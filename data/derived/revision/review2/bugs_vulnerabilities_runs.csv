@@ -1,0 +1,313 @@
+experiment,model,condition,bug,seed,bugs_before,bugs_delta,vuln_delta,smells_delta
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-1f,1,18.0,0.0,0.0,9.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-1f,1,18.0,0.0,0.0,-4.0
+E2,qwen2.5-coder:7b,all-smells,Lang-1f,1,18.0,0.0,0.0,-3.0
+E2,qwen2.5-coder:7b,random-k,Lang-1f,1,18.0,0.0,0.0,-3.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-1f,1,18.0,1.0,0.0,-4.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-1f,2,18.0,-1.0,0.0,-7.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-1f,2,18.0,0.0,0.0,-3.0
+E2,qwen2.5-coder:7b,all-smells,Lang-1f,2,18.0,0.0,0.0,-6.0
+E2,qwen2.5-coder:7b,random-k,Lang-1f,2,18.0,0.0,0.0,13.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-1f,2,18.0,1.0,0.0,-9.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-1f,3,18.0,0.0,0.0,-3.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-1f,3,18.0,2.0,0.0,-2.0
+E2,qwen2.5-coder:7b,all-smells,Lang-1f,3,18.0,2.0,0.0,-2.0
+E2,qwen2.5-coder:7b,random-k,Lang-1f,3,18.0,1.0,0.0,-11.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-1f,3,18.0,1.0,0.0,3.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-1f,4,18.0,0.0,0.0,-4.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-1f,4,18.0,0.0,0.0,-5.0
+E2,qwen2.5-coder:7b,all-smells,Lang-1f,4,18.0,-1.0,0.0,-4.0
+E2,qwen2.5-coder:7b,random-k,Lang-1f,4,18.0,0.0,0.0,-5.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-1f,4,18.0,0.0,0.0,-2.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-1f,5,18.0,2.0,0.0,-4.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-1f,5,18.0,2.0,0.0,-5.0
+E2,qwen2.5-coder:7b,all-smells,Lang-1f,5,18.0,0.0,0.0,-1.0
+E2,qwen2.5-coder:7b,random-k,Lang-1f,5,18.0,0.0,0.0,3.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-1f,5,18.0,0.0,0.0,-3.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-1f,6,18.0,0.0,0.0,-6.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-1f,6,18.0,0.0,0.0,-6.0
+E2,qwen2.5-coder:7b,all-smells,Lang-1f,6,18.0,0.0,0.0,-6.0
+E2,qwen2.5-coder:7b,random-k,Lang-1f,6,18.0,0.0,0.0,-11.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-1f,6,18.0,0.0,0.0,-2.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-5f,1,19.0,0.0,0.0,-2.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-5f,1,nan,nan,nan,nan
+E2,qwen2.5-coder:7b,all-smells,Lang-5f,1,19.0,0.0,0.0,-6.0
+E2,qwen2.5-coder:7b,random-k,Lang-5f,1,nan,nan,nan,nan
+E2,qwen2.5-coder:7b,greedy-k,Lang-5f,1,19.0,-1.0,0.0,-5.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-5f,2,19.0,-1.0,0.0,-11.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-5f,2,19.0,0.0,0.0,-4.0
+E2,qwen2.5-coder:7b,all-smells,Lang-5f,2,19.0,-1.0,0.0,-5.0
+E2,qwen2.5-coder:7b,random-k,Lang-5f,2,19.0,0.0,0.0,-5.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-5f,2,19.0,0.0,0.0,-5.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-5f,3,19.0,0.0,0.0,-8.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-5f,3,19.0,-1.0,0.0,-4.0
+E2,qwen2.5-coder:7b,all-smells,Lang-5f,3,19.0,-1.0,0.0,-11.0
+E2,qwen2.5-coder:7b,random-k,Lang-5f,3,19.0,-1.0,0.0,-16.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-5f,3,19.0,-1.0,0.0,-6.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-5f,4,19.0,-1.0,0.0,-6.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-5f,4,19.0,-1.0,0.0,-9.0
+E2,qwen2.5-coder:7b,all-smells,Lang-5f,4,19.0,0.0,0.0,-4.0
+E2,qwen2.5-coder:7b,random-k,Lang-5f,4,19.0,0.0,0.0,3.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-5f,4,19.0,1.0,0.0,-9.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-5f,5,19.0,0.0,0.0,-11.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-5f,5,19.0,-1.0,0.0,-9.0
+E2,qwen2.5-coder:7b,all-smells,Lang-5f,5,19.0,-1.0,0.0,-8.0
+E2,qwen2.5-coder:7b,random-k,Lang-5f,5,19.0,0.0,0.0,-1.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-5f,5,19.0,0.0,0.0,-5.0
+E2,qwen2.5-coder:7b,hq-ccmo,Lang-5f,6,19.0,-2.0,0.0,-4.0
+E2,qwen2.5-coder:7b,optuna-motpe,Lang-5f,6,19.0,0.0,0.0,-1.0
+E2,qwen2.5-coder:7b,all-smells,Lang-5f,6,19.0,0.0,0.0,-8.0
+E2,qwen2.5-coder:7b,random-k,Lang-5f,6,19.0,2.0,0.0,0.0
+E2,qwen2.5-coder:7b,greedy-k,Lang-5f,6,19.0,1.0,0.0,-7.0
+E3,gemma4:26b,hq-ccmo,Lang-1f,1,18.0,2.0,0.0,-7.0
+E3,gemma4:26b,optuna-motpe,Lang-1f,1,18.0,4.0,0.0,-7.0
+E3,gemma4:26b,all-smells,Lang-1f,1,18.0,0.0,0.0,-12.0
+E3,gemma4:26b,random-k,Lang-1f,1,18.0,-1.0,0.0,-12.0
+E3,gemma4:26b,greedy-k,Lang-1f,1,18.0,2.0,0.0,-13.0
+E3,gemma4:26b,hq-ccmo,Lang-1f,2,18.0,-1.0,0.0,-4.0
+E3,gemma4:26b,optuna-motpe,Lang-1f,2,18.0,-1.0,0.0,-5.0
+E3,gemma4:26b,all-smells,Lang-1f,2,18.0,0.0,0.0,-2.0
+E3,gemma4:26b,random-k,Lang-1f,2,18.0,0.0,0.0,-5.0
+E3,gemma4:26b,greedy-k,Lang-1f,2,18.0,0.0,0.0,-11.0
+E3,gemma4:26b,hq-ccmo,Lang-1f,3,18.0,1.0,0.0,-8.0
+E3,gemma4:26b,optuna-motpe,Lang-1f,3,18.0,-1.0,0.0,-8.0
+E3,gemma4:26b,all-smells,Lang-1f,3,18.0,-2.0,0.0,-12.0
+E3,gemma4:26b,random-k,Lang-1f,3,18.0,1.0,0.0,-11.0
+E3,gemma4:26b,greedy-k,Lang-1f,3,18.0,-1.0,0.0,-10.0
+E3,gemma4:26b,hq-ccmo,Lang-1f,4,18.0,-1.0,0.0,-13.0
+E3,gemma4:26b,optuna-motpe,Lang-1f,4,18.0,1.0,0.0,3.0
+E3,gemma4:26b,all-smells,Lang-1f,4,18.0,-2.0,0.0,-12.0
+E3,gemma4:26b,random-k,Lang-1f,4,18.0,3.0,0.0,-9.0
+E3,gemma4:26b,greedy-k,Lang-1f,4,18.0,2.0,0.0,-13.0
+E3,gemma4:26b,hq-ccmo,Lang-1f,5,18.0,0.0,0.0,-15.0
+E3,gemma4:26b,optuna-motpe,Lang-1f,5,18.0,-1.0,0.0,-7.0
+E3,gemma4:26b,all-smells,Lang-1f,5,18.0,0.0,0.0,-12.0
+E3,gemma4:26b,random-k,Lang-1f,5,18.0,-1.0,0.0,-6.0
+E3,gemma4:26b,greedy-k,Lang-1f,5,18.0,0.0,0.0,-8.0
+E3,gemma4:26b,hq-ccmo,Lang-1f,6,18.0,-2.0,0.0,-15.0
+E3,gemma4:26b,optuna-motpe,Lang-1f,6,18.0,1.0,0.0,-7.0
+E3,gemma4:26b,all-smells,Lang-1f,6,18.0,0.0,0.0,-13.0
+E3,gemma4:26b,random-k,Lang-1f,6,18.0,-2.0,0.0,0.0
+E3,gemma4:26b,greedy-k,Lang-1f,6,18.0,1.0,0.0,-12.0
+E3,gemma4:26b,hq-ccmo,Lang-5f,1,19.0,4.0,0.0,-19.0
+E3,gemma4:26b,optuna-motpe,Lang-5f,1,19.0,0.0,0.0,-12.0
+E3,gemma4:26b,all-smells,Lang-5f,1,19.0,-3.0,0.0,-12.0
+E3,gemma4:26b,random-k,Lang-5f,1,19.0,2.0,0.0,-10.0
+E3,gemma4:26b,greedy-k,Lang-5f,1,19.0,2.0,0.0,-13.0
+E3,gemma4:26b,hq-ccmo,Lang-5f,2,19.0,0.0,0.0,-8.0
+E3,gemma4:26b,optuna-motpe,Lang-5f,2,19.0,-1.0,0.0,-16.0
+E3,gemma4:26b,all-smells,Lang-5f,2,19.0,0.0,0.0,-7.0
+E3,gemma4:26b,random-k,Lang-5f,2,19.0,1.0,0.0,-13.0
+E3,gemma4:26b,greedy-k,Lang-5f,2,19.0,-1.0,0.0,-6.0
+E3,gemma4:26b,hq-ccmo,Lang-5f,3,19.0,0.0,0.0,6.0
+E3,gemma4:26b,optuna-motpe,Lang-5f,3,19.0,-1.0,0.0,-17.0
+E3,gemma4:26b,all-smells,Lang-5f,3,19.0,-2.0,0.0,-10.0
+E3,gemma4:26b,random-k,Lang-5f,3,19.0,0.0,0.0,-12.0
+E3,gemma4:26b,greedy-k,Lang-5f,3,19.0,1.0,0.0,-14.0
+E3,gemma4:26b,hq-ccmo,Lang-5f,4,19.0,4.0,0.0,-2.0
+E3,gemma4:26b,optuna-motpe,Lang-5f,4,19.0,0.0,0.0,-10.0
+E3,gemma4:26b,all-smells,Lang-5f,4,19.0,-2.0,0.0,-12.0
+E3,gemma4:26b,random-k,Lang-5f,4,19.0,-2.0,0.0,-16.0
+E3,gemma4:26b,greedy-k,Lang-5f,4,19.0,1.0,0.0,-15.0
+E3,gemma4:26b,hq-ccmo,Lang-5f,5,19.0,3.0,0.0,-3.0
+E3,gemma4:26b,optuna-motpe,Lang-5f,5,19.0,-1.0,0.0,-12.0
+E3,gemma4:26b,all-smells,Lang-5f,5,19.0,1.0,0.0,-8.0
+E3,gemma4:26b,random-k,Lang-5f,5,19.0,-1.0,0.0,-8.0
+E3,gemma4:26b,greedy-k,Lang-5f,5,19.0,1.0,0.0,-18.0
+E3,gemma4:26b,hq-ccmo,Lang-5f,6,19.0,0.0,0.0,-15.0
+E3,gemma4:26b,optuna-motpe,Lang-5f,6,19.0,-2.0,0.0,-13.0
+E3,gemma4:26b,all-smells,Lang-5f,6,19.0,0.0,0.0,-11.0
+E3,gemma4:26b,random-k,Lang-5f,6,19.0,0.0,0.0,-13.0
+E3,gemma4:26b,greedy-k,Lang-5f,6,19.0,2.0,0.0,-17.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-1f,1,18.0,-2.0,0.0,-25.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-1f,1,18.0,1.0,0.0,-18.0
+E4,Claude Sonnet 5.5,all-smells,Lang-1f,1,18.0,-1.0,0.0,-15.0
+E4,Claude Sonnet 5.5,random-k,Lang-1f,1,18.0,1.0,0.0,-28.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-1f,1,18.0,0.0,0.0,-15.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-1f,2,18.0,-1.0,0.0,-27.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-1f,2,18.0,-1.0,0.0,-18.0
+E4,Claude Sonnet 5.5,all-smells,Lang-1f,2,18.0,0.0,0.0,-15.0
+E4,Claude Sonnet 5.5,random-k,Lang-1f,2,18.0,2.0,0.0,-34.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-1f,2,18.0,0.0,0.0,-15.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-1f,3,18.0,-1.0,0.0,-27.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-1f,3,18.0,-1.0,0.0,-20.0
+E4,Claude Sonnet 5.5,all-smells,Lang-1f,3,18.0,2.0,0.0,-21.0
+E4,Claude Sonnet 5.5,random-k,Lang-1f,3,18.0,3.0,0.0,-24.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-1f,3,18.0,2.0,0.0,-17.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-1f,4,18.0,2.0,0.0,-28.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-1f,4,18.0,-1.0,0.0,-23.0
+E4,Claude Sonnet 5.5,all-smells,Lang-1f,4,18.0,1.0,0.0,-13.0
+E4,Claude Sonnet 5.5,random-k,Lang-1f,4,18.0,-1.0,0.0,-23.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-1f,4,18.0,1.0,0.0,-15.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-1f,5,18.0,3.0,0.0,-27.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-1f,5,18.0,2.0,0.0,-15.0
+E4,Claude Sonnet 5.5,all-smells,Lang-1f,5,18.0,2.0,0.0,-20.0
+E4,Claude Sonnet 5.5,random-k,Lang-1f,5,18.0,1.0,0.0,-17.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-1f,5,18.0,1.0,0.0,-17.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-1f,6,18.0,2.0,0.0,-27.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-1f,6,18.0,0.0,0.0,-19.0
+E4,Claude Sonnet 5.5,all-smells,Lang-1f,6,18.0,1.0,0.0,-17.0
+E4,Claude Sonnet 5.5,random-k,Lang-1f,6,18.0,-2.0,0.0,-17.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-1f,6,18.0,0.0,0.0,-16.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-5f,1,19.0,-1.0,0.0,-29.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-5f,1,19.0,2.0,0.0,-21.0
+E4,Claude Sonnet 5.5,all-smells,Lang-5f,1,19.0,1.0,0.0,-20.0
+E4,Claude Sonnet 5.5,random-k,Lang-5f,1,19.0,2.0,0.0,-24.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-5f,1,19.0,0.0,0.0,-15.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-5f,2,19.0,1.0,0.0,-27.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-5f,2,19.0,-3.0,0.0,-18.0
+E4,Claude Sonnet 5.5,all-smells,Lang-5f,2,19.0,1.0,0.0,-19.0
+E4,Claude Sonnet 5.5,random-k,Lang-5f,2,19.0,-2.0,0.0,-27.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-5f,2,19.0,0.0,0.0,-18.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-5f,3,19.0,1.0,0.0,-23.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-5f,3,19.0,2.0,0.0,-22.0
+E4,Claude Sonnet 5.5,all-smells,Lang-5f,3,19.0,1.0,0.0,-20.0
+E4,Claude Sonnet 5.5,random-k,Lang-5f,3,19.0,-1.0,0.0,-22.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-5f,3,19.0,2.0,0.0,-23.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-5f,4,19.0,2.0,0.0,-29.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-5f,4,19.0,3.0,0.0,-21.0
+E4,Claude Sonnet 5.5,all-smells,Lang-5f,4,19.0,1.0,0.0,-16.0
+E4,Claude Sonnet 5.5,random-k,Lang-5f,4,19.0,-1.0,0.0,-29.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-5f,4,19.0,1.0,0.0,-17.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-5f,5,19.0,3.0,0.0,-24.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-5f,5,19.0,-2.0,0.0,-25.0
+E4,Claude Sonnet 5.5,all-smells,Lang-5f,5,19.0,1.0,0.0,-21.0
+E4,Claude Sonnet 5.5,random-k,Lang-5f,5,19.0,2.0,0.0,-29.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-5f,5,19.0,2.0,0.0,-12.0
+E4,Claude Sonnet 5.5,hq-ccmo,Lang-5f,6,19.0,3.0,0.0,-28.0
+E4,Claude Sonnet 5.5,optuna-motpe,Lang-5f,6,19.0,2.0,0.0,-29.0
+E4,Claude Sonnet 5.5,all-smells,Lang-5f,6,19.0,1.0,0.0,-14.0
+E4,Claude Sonnet 5.5,random-k,Lang-5f,6,19.0,-2.0,0.0,-21.0
+E4,Claude Sonnet 5.5,greedy-k,Lang-5f,6,19.0,0.0,0.0,-17.0
+E5,GPT-5.5,hq-ccmo,Lang-1f,1,18.0,3.0,0.0,-25.0
+E5,GPT-5.5,optuna-motpe,Lang-1f,1,18.0,0.0,0.0,-25.0
+E5,GPT-5.5,all-smells,Lang-1f,1,18.0,2.0,0.0,-25.0
+E5,GPT-5.5,random-k,Lang-1f,1,18.0,2.0,0.0,-22.0
+E5,GPT-5.5,greedy-k,Lang-1f,1,18.0,2.0,0.0,-16.0
+E5,GPT-5.5,hq-ccmo,Lang-1f,2,18.0,4.0,0.0,-29.0
+E5,GPT-5.5,optuna-motpe,Lang-1f,2,18.0,3.0,0.0,-20.0
+E5,GPT-5.5,all-smells,Lang-1f,2,18.0,2.0,0.0,-24.0
+E5,GPT-5.5,random-k,Lang-1f,2,18.0,3.0,0.0,-30.0
+E5,GPT-5.5,greedy-k,Lang-1f,2,18.0,2.0,0.0,-22.0
+E5,GPT-5.5,hq-ccmo,Lang-1f,3,18.0,-3.0,0.0,-28.0
+E5,GPT-5.5,optuna-motpe,Lang-1f,3,18.0,3.0,0.0,-29.0
+E5,GPT-5.5,all-smells,Lang-1f,3,18.0,2.0,0.0,-24.0
+E5,GPT-5.5,random-k,Lang-1f,3,18.0,3.0,0.0,-34.0
+E5,GPT-5.5,greedy-k,Lang-1f,3,18.0,4.0,0.0,-14.0
+E5,GPT-5.5,hq-ccmo,Lang-1f,4,18.0,0.0,0.0,-34.0
+E5,GPT-5.5,optuna-motpe,Lang-1f,4,18.0,3.0,0.0,-30.0
+E5,GPT-5.5,all-smells,Lang-1f,4,18.0,2.0,0.0,-24.0
+E5,GPT-5.5,random-k,Lang-1f,4,18.0,3.0,0.0,-28.0
+E5,GPT-5.5,greedy-k,Lang-1f,4,18.0,2.0,0.0,-23.0
+E5,GPT-5.5,hq-ccmo,Lang-1f,5,18.0,3.0,0.0,-33.0
+E5,GPT-5.5,optuna-motpe,Lang-1f,5,18.0,3.0,0.0,-25.0
+E5,GPT-5.5,all-smells,Lang-1f,5,18.0,2.0,0.0,-23.0
+E5,GPT-5.5,random-k,Lang-1f,5,18.0,-1.0,0.0,-21.0
+E5,GPT-5.5,greedy-k,Lang-1f,5,18.0,2.0,0.0,-20.0
+E5,GPT-5.5,hq-ccmo,Lang-1f,6,18.0,4.0,0.0,-32.0
+E5,GPT-5.5,optuna-motpe,Lang-1f,6,18.0,-1.0,0.0,-20.0
+E5,GPT-5.5,all-smells,Lang-1f,6,18.0,2.0,0.0,-25.0
+E5,GPT-5.5,random-k,Lang-1f,6,18.0,3.0,0.0,-27.0
+E5,GPT-5.5,greedy-k,Lang-1f,6,18.0,1.0,0.0,-20.0
+E5,GPT-5.5,hq-ccmo,Lang-5f,1,19.0,3.0,0.0,-26.0
+E5,GPT-5.5,optuna-motpe,Lang-5f,1,19.0,3.0,0.0,-25.0
+E5,GPT-5.5,all-smells,Lang-5f,1,19.0,0.0,0.0,-24.0
+E5,GPT-5.5,random-k,Lang-5f,1,19.0,3.0,0.0,-33.0
+E5,GPT-5.5,greedy-k,Lang-5f,1,19.0,2.0,0.0,-19.0
+E5,GPT-5.5,hq-ccmo,Lang-5f,2,19.0,2.0,0.0,-33.0
+E5,GPT-5.5,optuna-motpe,Lang-5f,2,19.0,4.0,0.0,-20.0
+E5,GPT-5.5,all-smells,Lang-5f,2,19.0,2.0,0.0,-25.0
+E5,GPT-5.5,random-k,Lang-5f,2,19.0,-1.0,0.0,-23.0
+E5,GPT-5.5,greedy-k,Lang-5f,2,19.0,2.0,0.0,-19.0
+E5,GPT-5.5,hq-ccmo,Lang-5f,3,19.0,2.0,0.0,-30.0
+E5,GPT-5.5,optuna-motpe,Lang-5f,3,19.0,-1.0,0.0,-31.0
+E5,GPT-5.5,all-smells,Lang-5f,3,19.0,2.0,0.0,-26.0
+E5,GPT-5.5,random-k,Lang-5f,3,19.0,-2.0,0.0,-23.0
+E5,GPT-5.5,greedy-k,Lang-5f,3,19.0,1.0,0.0,-14.0
+E5,GPT-5.5,hq-ccmo,Lang-5f,4,19.0,2.0,0.0,-27.0
+E5,GPT-5.5,optuna-motpe,Lang-5f,4,19.0,3.0,0.0,-25.0
+E5,GPT-5.5,all-smells,Lang-5f,4,19.0,2.0,0.0,-24.0
+E5,GPT-5.5,random-k,Lang-5f,4,19.0,3.0,0.0,-29.0
+E5,GPT-5.5,greedy-k,Lang-5f,4,19.0,2.0,0.0,-17.0
+E5,GPT-5.5,hq-ccmo,Lang-5f,5,19.0,3.0,0.0,-28.0
+E5,GPT-5.5,optuna-motpe,Lang-5f,5,19.0,2.0,0.0,-31.0
+E5,GPT-5.5,all-smells,Lang-5f,5,19.0,2.0,0.0,-26.0
+E5,GPT-5.5,random-k,Lang-5f,5,19.0,1.0,0.0,-25.0
+E5,GPT-5.5,greedy-k,Lang-5f,5,19.0,2.0,0.0,-25.0
+E5,GPT-5.5,hq-ccmo,Lang-5f,6,19.0,4.0,0.0,-35.0
+E5,GPT-5.5,optuna-motpe,Lang-5f,6,19.0,-1.0,0.0,-23.0
+E5,GPT-5.5,all-smells,Lang-5f,6,19.0,2.0,0.0,-24.0
+E5,GPT-5.5,random-k,Lang-5f,6,19.0,0.0,0.0,-19.0
+E5,GPT-5.5,greedy-k,Lang-5f,6,19.0,0.0,0.0,-13.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-1f,1,18.0,-1.0,0.0,-1.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-1f,1,18.0,0.0,0.0,-3.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-1f,1,18.0,0.0,0.0,23.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-1f,2,18.0,1.0,0.0,-2.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-1f,2,18.0,-1.0,0.0,0.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-1f,2,18.0,0.0,0.0,-5.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-1f,3,18.0,0.0,0.0,-2.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-1f,3,18.0,0.0,0.0,-5.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-1f,3,18.0,0.0,0.0,-3.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-1f,4,18.0,-1.0,0.0,0.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-1f,4,18.0,0.0,0.0,-3.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-1f,4,18.0,-1.0,0.0,4.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-1f,5,18.0,2.0,0.0,21.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-1f,5,18.0,2.0,0.0,-6.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-1f,5,18.0,2.0,0.0,-6.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-1f,6,18.0,-1.0,0.0,-2.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-1f,6,18.0,2.0,0.0,11.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-1f,6,18.0,-2.0,0.0,0.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-5f,1,19.0,-1.0,0.0,-7.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-5f,1,19.0,-1.0,0.0,-3.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-5f,1,19.0,2.0,0.0,2.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-5f,2,19.0,0.0,0.0,1.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-5f,2,nan,nan,nan,nan
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-5f,2,19.0,0.0,0.0,-4.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-5f,3,19.0,2.0,0.0,-10.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-5f,3,19.0,0.0,0.0,-3.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-5f,3,19.0,-1.0,0.0,20.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-5f,4,19.0,0.0,0.0,-7.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-5f,4,19.0,0.0,0.0,-4.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-5f,4,19.0,1.0,0.0,-5.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-5f,5,19.0,0.0,0.0,-11.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-5f,5,19.0,0.0,0.0,-1.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-5f,5,19.0,-1.0,0.0,-11.0
+E6,qwen2.5-coder:7b,hq-ccmo,Lang-5f,6,19.0,-1.0,0.0,-5.0
+E6,qwen2.5-coder:7b,hq-ccmo-no-graphrag,Lang-5f,6,19.0,0.0,0.0,-3.0
+E6,qwen2.5-coder:7b,hq-ccmo-java6,Lang-5f,6,19.0,-2.0,0.0,-1.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-1f,1,18.0,1.0,0.0,-23.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-1f,2,18.0,1.0,0.0,-23.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-1f,3,18.0,1.0,0.0,-14.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-1f,4,18.0,1.0,0.0,-21.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-1f,5,18.0,1.0,0.0,-20.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-1f,6,18.0,1.0,0.0,-23.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-5f,1,19.0,1.0,0.0,-21.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-5f,2,19.0,2.0,0.0,-23.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-5f,3,19.0,1.0,0.0,-24.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-5f,4,19.0,1.0,0.0,-24.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-5f,5,19.0,-2.0,0.0,-29.0
+E7,Claude Sonnet 5.5,hybrid-ga-graph,Lang-5f,6,19.0,1.0,0.0,-27.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-1f,1,19.0,-3.0,0.0,-20.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-1f,1,19.0,-3.0,0.0,-16.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-1f,2,19.0,0.0,0.0,-30.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-1f,2,19.0,-1.0,0.0,-20.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-1f,3,19.0,-1.0,0.0,-27.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-1f,3,19.0,1.0,0.0,-17.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-1f,4,19.0,-2.0,0.0,-26.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-1f,4,19.0,2.0,0.0,-18.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-1f,5,19.0,-1.0,0.0,-26.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-1f,5,19.0,0.0,0.0,-19.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-1f,6,19.0,2.0,0.0,-22.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-1f,6,19.0,1.0,0.0,-16.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-5f,1,20.0,-1.0,0.0,-21.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-5f,1,20.0,-2.0,0.0,-19.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-5f,2,20.0,-3.0,0.0,-25.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-5f,2,20.0,1.0,0.0,-25.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-5f,3,20.0,2.0,0.0,-26.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-5f,3,20.0,2.0,0.0,-19.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-5f,4,20.0,-1.0,0.0,-19.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-5f,4,20.0,-2.0,0.0,-24.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-5f,5,20.0,-1.0,0.0,-29.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-5f,5,20.0,1.0,0.0,-24.0
+E8,Claude Sonnet 5.5,hq-ccmo,Lang-5f,6,20.0,2.0,0.0,-25.0
+E8,Claude Sonnet 5.5,hybrid-ga-matched,Lang-5f,6,20.0,1.0,0.0,-20.0

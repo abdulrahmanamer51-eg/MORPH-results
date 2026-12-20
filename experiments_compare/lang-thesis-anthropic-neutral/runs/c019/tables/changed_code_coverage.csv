@@ -1,0 +1,12 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/lang3/ArrayUtils.java,1244,1243,99.9,99.9,5423,1185,1184,99.9
+src/main/java/org/apache/commons/lang3/StringUtils.java,1345,1325,98.5,98.5,6871,1337,1317,98.5
+src/main/java/org/apache/commons/lang3/reflect/TypeUtils.java,299,218,72.9,72.9,28,4,1,25
+src/main/java/org/apache/commons/lang3/time/DateUtils.java,322,310,96.3,96.3,103,46,46,100
+src/main/java/org/apache/commons/lang3/ClassUtils.java,299,285,95.3,95.3,15,9,9,100
+src/main/java/org/apache/commons/lang3/Validate.java,116,110,94.8,94.8,2,2,2,100
+src/main/java/org/apache/commons/lang3/Conversion.java,521,489,93.9,93.9,93,36,36,100
+src/main/java/org/apache/commons/lang3/time/FastDatePrinter.java,341,316,92.7,92.7,144,82,81,98.8
+src/main/java/org/apache/commons/lang3/BooleanUtils.java,190,190,100,100,2,1,1,100
+src/main/java/org/apache/commons/lang3/math/Fraction.java,282,276,97.9,97.9,27,13,13,100
+src/main/java/org/apache/commons/lang3/text/StrTokenizer.java,250,230,92,92,28,9,9,100
