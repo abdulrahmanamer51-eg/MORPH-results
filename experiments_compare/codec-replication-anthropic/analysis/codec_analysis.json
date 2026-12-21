@@ -452,6 +452,93 @@
     "wilcoxonP": 0.0009765625,
     "condWins": 11
    }
+  },
+  "file_share": {
+   "hq-ccmo": {
+    "Caverphone1+2": 0.1645021645021645,
+    "top3": [
+     [
+      "UnixCrypt.java",
+      0.22510822510822512
+     ],
+     [
+      "Caverphone1.java",
+      0.1645021645021645
+     ],
+     [
+      "DigestUtils.java",
+      0.12987012987012986
+     ]
+    ]
+   },
+   "all-smells": {
+    "Caverphone1+2": 0.11854103343465046,
+    "top3": [
+     [
+      "UnixCrypt.java",
+      0.22340425531914893
+     ],
+     [
+      "DoubleMetaphone.java",
+      0.13069908814589665
+     ],
+     [
+      "PureJavaCrc32C.java",
+      0.1276595744680851
+     ]
+    ]
+   },
+   "greedy-k": {
+    "Caverphone1+2": 0.6309880239520959,
+    "top3": [
+     [
+      "Caverphone1.java",
+      0.33532934131736525
+     ],
+     [
+      "Caverphone2.java",
+      0.29565868263473055
+     ],
+     [
+      "UnixCrypt.java",
+      0.07559880239520958
+     ]
+    ]
+   },
+   "random-k": {
+    "Caverphone1+2": 0.09565217391304348,
+    "top3": [
+     [
+      "UnixCrypt.java",
+      0.24347826086956523
+     ],
+     [
+      "DoubleMetaphone.java",
+      0.14782608695652175
+     ],
+     [
+      "DigestUtils.java",
+      0.11739130434782609
+     ]
+    ]
+   },
+   "hybrid-ga-matched": {
+    "Caverphone1+2": 0.629570747217806,
+    "top3": [
+     [
+      "Caverphone1.java",
+      0.36486486486486486
+     ],
+     [
+      "Caverphone2.java",
+      0.2647058823529412
+     ],
+     [
+      "UnixCrypt.java",
+      0.07154213036565978
+     ]
+    ]
+   }
   }
  }
 }
