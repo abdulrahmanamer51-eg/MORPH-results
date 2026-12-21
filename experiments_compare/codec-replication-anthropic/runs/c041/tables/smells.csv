@@ -1,0 +1,364 @@
+path,smell,category,rule,node,line_start,line_end,severity,debt_min,fixed_by_name
+src/main/java/org/apache/commons/codec/binary/Base64.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,Base64,54,786,MAJOR,30,false
+src/main/java/org/apache/commons/codec/binary/Base64.java,SonarQube: S8491,SonarQube,java:S8491,Base64,131,131,MAJOR,5,false
+src/main/java/org/apache/commons/codec/binary/Base64.java,SonarQube: S1170,SonarQube,java:S1170,Base64,145,145,MINOR,2,false
+src/main/java/org/apache/commons/codec/binary/Base64.java,SonarQube: S1135,SonarQube,java:S1135,Base64,278,278,INFO,,false
+src/main/java/org/apache/commons/codec/binary/Base64.java,SonarQube: S3776,SonarQube,java:S3776,Base64,333,333,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/binary/Base64.java,SonarQube: S3776,SonarQube,java:S3776,Base64,430,430,CRITICAL,9,false
+src/main/java/org/apache/commons/codec/binary/Base64.java,SonarQube: S1135,SonarQube,java:S1135,Base64,470,470,INFO,,false
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,getShaDigest,263,263,INFO,10,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,getShaDigest,264,264,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md2,276,276,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md2,290,290,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md2,302,302,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md2Hex,314,314,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md2Hex,328,328,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md2Hex,340,340,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md5,351,351,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md5,365,365,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md5,376,376,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md5Hex,387,387,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md5Hex,401,401,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,md5Hex,412,412,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,sha,424,424,INFO,10,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha,425,425,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,sha,440,440,INFO,10,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha,441,441,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,sha,453,453,INFO,10,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha,454,454,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha1,466,466,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha1,480,480,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha1,491,491,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha1Hex,503,503,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha1Hex,517,517,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,sha1Hex,529,529,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,shaHex,823,823,INFO,10,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,shaHex,824,824,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,shaHex,839,839,INFO,10,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,shaHex,840,840,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,shaHex,852,852,INFO,10,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S4790,SonarQube,java:S4790,shaHex,853,853,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S2093,SonarQube,java:S2093,updateDigest,900,900,CRITICAL,15,false
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,DigestUtils,53,1143,MAJOR,30,false
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,SonarQube: S1133,SonarQube,java:S1133,DigestUtils,970,970,INFO,10,true
+src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,SonarQube: S116,SonarQube,java:S116,BaseNCodec,160,160,MINOR,2,false
+src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,SonarQube: S1170,SonarQube,java:S1170,BaseNCodec,160,160,MINOR,2,false
+src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,SonarQube: S1845,SonarQube,java:S1845,BaseNCodec,162,162,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,Context,45,546,MAJOR,30,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S1133,SonarQube,java:S1133,getHmacMd5,109,109,INFO,10,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S1133,SonarQube,java:S1133,getHmacSha1,129,129,INFO,10,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S1133,SonarQube,java:S1133,getHmacSha256,149,149,INFO,10,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S1133,SonarQube,java:S1133,getHmacSha384,169,169,INFO,10,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S1133,SonarQube,java:S1133,getHmacSha512,189,189,INFO,10,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S2147,SonarQube,java:S2147,getInitializedMac,242,242,MINOR,5,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S2093,SonarQube,java:S2093,hmac,1068,1068,CRITICAL,15,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,HmacUtils,57,1089,MAJOR,30,false
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,SonarQube: S1133,SonarQube,java:S1133,HmacUtils,888,888,INFO,10,false
+src/main/java/org/apache/commons/codec/binary/Base32.java,SonarQube: S8491,SonarQube,java:S8491,Base32,128,128,MAJOR,5,false
+src/main/java/org/apache/commons/codec/binary/Base32.java,SonarQube: S3776,SonarQube,java:S3776,Base32,336,336,CRITICAL,9,false
+src/main/java/org/apache/commons/codec/binary/Base32.java,SonarQube: S3776,SonarQube,java:S3776,Base32,431,431,CRITICAL,14,false
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,doubleMetaphone,86,191,MAJOR,15,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,doubleMetaphone,86,191,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S3776,SonarQube,java:S3776,doubleMetaphone,86,86,CRITICAL,18,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,handleC,279,326,MAJOR,15,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,handleC,279,326,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S3776,SonarQube,java:S3776,handleC,279,279,CRITICAL,11,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S1871,SonarQube,java:S1871,handleC,301,301,MAJOR,10,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S1871,SonarQube,java:S1871,handleCH,363,363,MAJOR,10,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S3776,SonarQube,java:S3776,handleGH,466,466,CRITICAL,8,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S1871,SonarQube,java:S1871,handleT,680,680,MAJOR,10,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,handleW,703,734,MAJOR,15,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S1126,SonarQube,java:S1126,conditionCH0,806,806,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S1126,SonarQube,java:S1126,conditionL0,831,831,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S7158,SonarQube,java:S7158,cleanInput,893,893,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,DoubleMetaphone,38,1010,MAJOR,30,false
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S3776,SonarQube,java:S3776,DoubleMetaphone,408,408,CRITICAL,15,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S1871,SonarQube,java:S1871,DoubleMetaphone,435,435,MAJOR,10,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S3776,SonarQube,java:S3776,DoubleMetaphone,514,514,CRITICAL,10,true
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,SonarQube: S3776,SonarQube,java:S3776,DoubleMetaphone,597,597,CRITICAL,15,true
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,update,60,98,MAJOR,15,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,update,60,98,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S1121,SonarQube,java:S1121,update,65,65,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S1121,SonarQube,java:S1121,update,66,66,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S1121,SonarQube,java:S1121,update,67,67,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S128,SonarQube,java:S128,update,85,85,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S128,SonarQube,java:S128,update,86,86,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S128,SonarQube,java:S128,update,87,87,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S128,SonarQube,java:S128,update,88,88,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S128,SonarQube,java:S128,update,89,89,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S128,SonarQube,java:S128,update,90,90,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S1854,SonarQube,java:S1854,update,91,91,MAJOR,1,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S128,SonarQube,java:S128,update,91,91,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S1124,SonarQube,java:S1124,update,101,101,MINOR,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,109,109,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,110,110,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,111,111,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,112,112,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,113,113,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,114,114,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,115,115,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,SonarQube: S115,SonarQube,java:S115,PureJavaCrc32C,116,116,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S100,SonarQube,java:S100,_reset,63,63,MINOR,5,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,update,68,99,MAJOR,15,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,update,68,99,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S128,SonarQube,java:S128,update,86,86,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S128,SonarQube,java:S128,update,87,87,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S128,SonarQube,java:S128,update,88,88,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S128,SonarQube,java:S128,update,89,89,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S128,SonarQube,java:S128,update,90,90,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S128,SonarQube,java:S128,update,91,91,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S128,SonarQube,java:S128,update,92,92,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S1854,SonarQube,java:S1854,update,92,92,MAJOR,1,false
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,SonarQube: S1124,SonarQube,java:S1124,update,102,102,MINOR,2,false
+src/main/java/org/apache/commons/codec/digest/Sha2Crypt.java,SonarQube: S1118,SonarQube,java:S1118,Sha2Crypt,41,41,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/Sha2Crypt.java,SonarQube: S3776,SonarQube,java:S3776,Sha2Crypt,133,133,CRITICAL,16,false
+src/main/java/org/apache/commons/codec/digest/Sha2Crypt.java,SonarQube: S125,SonarQube,java:S125,Sha2Crypt,454,454,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,85,85,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1133,SonarQube,java:S1133,Rule,150,150,INFO,10,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,196,196,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1192,SonarQube,java:S1192,Rule,232,232,CRITICAL,8,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S3776,SonarQube,java:S3776,Rule,408,408,CRITICAL,34,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S7158,SonarQube,java:S7158,Rule,435,435,MINOR,2,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S3776,SonarQube,java:S3776,Rule,508,508,CRITICAL,25,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S7158,SonarQube,java:S7158,Rule,517,517,MINOR,2,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,519,519,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,526,526,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S7158,SonarQube,java:S7158,Rule,532,532,MINOR,2,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,537,537,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,545,545,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,569,569,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,577,577,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1604,SonarQube,java:S1604,Rule,585,585,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,SonarQube: S1871,SonarQube,java:S1871,Rule,723,723,MAJOR,10,false
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,parseRules,408,499,MAJOR,15,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,parseRules,408,499,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,pattern,508,606,MAJOR,15,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,pattern,508,606,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,PhonemeList,176,729,MAJOR,30,false
+src/main/java/org/apache/commons/codec/binary/Hex.java,SonarQube: S127,SonarQube,java:S127,decodeHex,107,107,MAJOR,10,false
+src/main/java/org/apache/commons/codec/binary/Hex.java,SonarQube: S127,SonarQube,java:S127,decodeHex,109,109,MAJOR,10,false
+src/main/java/org/apache/commons/codec/binary/Hex.java,SonarQube: S127,SonarQube,java:S127,encodeHex,193,193,MAJOR,10,false
+src/main/java/org/apache/commons/codec/binary/Hex.java,SonarQube: S127,SonarQube,java:S127,encodeHex,194,194,MAJOR,10,false
+src/main/java/org/apache/commons/codec/binary/Hex.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,Hex,39,492,MAJOR,30,false
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,SonarQube: S3776,SonarQube,java:S3776,PhoneticEngine,106,106,CRITICAL,6,true
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,SonarQube: S1119,SonarQube,java:S1119,PhoneticEngine,109,109,MAJOR,30,false
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,SonarQube: S127,SonarQube,java:S127,PhoneticEngine,356,356,MAJOR,10,true
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,SonarQube: S3776,SonarQube,java:S3776,PhoneticEngine,398,398,CRITICAL,8,true
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,SonarQube: S127,SonarQube,java:S127,PhoneticEngine,472,472,MAJOR,10,true
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,encode,398,482,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,encode,398,482,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,encodeQuotedPrintable,272,336,MAJOR,15,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,encodeQuotedPrintable,272,336,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,SonarQube: S3776,SonarQube,java:S3776,encodeQuotedPrintable,272,272,CRITICAL,18,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,SonarQube: S1168,SonarQube,java:S1168,encodeQuotedPrintable,274,274,MAJOR,30,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,decodeQuotedPrintable,351,376,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,SonarQube: S1168,SonarQube,java:S1168,decodeQuotedPrintable,353,353,MAJOR,30,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,SonarQube: S127,SonarQube,java:S127,decodeQuotedPrintable,361,361,MAJOR,10,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,SonarQube: S127,SonarQube,java:S127,decodeQuotedPrintable,365,365,MAJOR,10,true
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,QuotedPrintableCodec,66,602,MAJOR,30,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,crypt,198,251,MAJOR,15,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,crypt,198,251,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S2245,SonarQube,java:S2245,crypt,200,200,MAJOR,10,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S2119,SonarQube,java:S2119,crypt,200,200,CRITICAL,5,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,crypt,215,215,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,crypt,225,225,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,crypt,226,226,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,crypt,227,227,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,body,281,318,MAJOR,15,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,body,281,281,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,body,298,298,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,body,314,314,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,dEncrypt,325,336,MAJOR,10,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,dEncrypt,325,325,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,desSetKey,338,382,MAJOR,15,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,desSetKey,338,338,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,desSetKey,339,339,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,desSetKey,342,342,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,fourBytesToInt,384,384,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1854,SonarQube,java:S1854,fourBytesToInt,388,388,MAJOR,1,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,intToFourBytes,398,398,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1854,SonarQube,java:S1854,intToFourBytes,402,402,MAJOR,1,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Heuristic: Too Many Parameters,Heuristic,MR:TOO_MANY_PARAMS,permOp,405,411,MAJOR,10,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,permOp,405,405,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1118,SonarQube,java:S1118,UnixCrypt,40,40,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,UnixCrypt,42,42,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,UnixCrypt,48,48,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,UnixCrypt,52,52,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,UnixCrypt,55,55,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,UnixCrypt,58,58,MINOR,5,true
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,SonarQube: S1197,SonarQube,java:S1197,UnixCrypt,117,117,MINOR,5,true
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S1125,SonarQube,java:S1125,DaitchMokotoffSoundex,186,186,MINOR,5,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S1604,SonarQube,java:S1604,DaitchMokotoffSoundex,244,244,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S3776,SonarQube,java:S3776,DaitchMokotoffSoundex,253,253,CRITICAL,30,true
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S135,SonarQube,java:S135,DaitchMokotoffSoundex,258,258,MINOR,20,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S7158,SonarQube,java:S7158,DaitchMokotoffSoundex,282,282,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S3776,SonarQube,java:S3776,DaitchMokotoffSoundex,486,486,CRITICAL,38,true
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S1168,SonarQube,java:S1168,DaitchMokotoffSoundex,488,488,MAJOR,30,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S135,SonarQube,java:S135,DaitchMokotoffSoundex,497,497,MINOR,20,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S1596,SonarQube,java:S1596,DaitchMokotoffSoundex,513,513,MINOR,2,true
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,SonarQube: S127,SonarQube,java:S127,DaitchMokotoffSoundex,545,545,MAJOR,10,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,soundex,486,561,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,soundex,486,561,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,getBytes,95,95,MAJOR,30,false
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,SonarQube: S100,SonarQube,java:S100,getBytesIso8859_1,149,149,MINOR,5,false
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,SonarQube: S1168,SonarQube,java:S1168,getBytesUnchecked,175,175,MAJOR,30,false
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,SonarQube: S100,SonarQube,java:S100,newStringIso8859_1,337,337,MINOR,5,false
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,StringUtils,39,422,MAJOR,30,false
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,SonarQube: S1118,SonarQube,java:S1118,StringUtils,39,39,MAJOR,5,false
+src/main/java/org/apache/commons/codec/net/URLCodec.java,SonarQube: S1168,SonarQube,java:S1168,encodeUrl,131,131,MAJOR,30,false
+src/main/java/org/apache/commons/codec/net/URLCodec.java,SonarQube: S1168,SonarQube,java:S1168,decodeUrl,171,171,MAJOR,30,false
+src/main/java/org/apache/commons/codec/net/URLCodec.java,SonarQube: S127,SonarQube,java:S127,decodeUrl,180,180,MAJOR,10,false
+src/main/java/org/apache/commons/codec/net/URLCodec.java,SonarQube: S127,SonarQube,java:S127,decodeUrl,181,181,MAJOR,10,false
+src/main/java/org/apache/commons/codec/net/URLCodec.java,SonarQube: S1135,SonarQube,java:S1135,URLCodec,58,58,INFO,,false
+src/main/java/org/apache/commons/codec/net/URLCodec.java,SonarQube: S1133,SonarQube,java:S1133,URLCodec,61,61,INFO,10,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,isEncodeEquals,211,261,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,isEncodeEquals,211,261,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S1659,SonarQube,java:S1659,MatchRatingApproachEncoder,41,41,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S1854,SonarQube,java:S1854,MatchRatingApproachEncoder,300,300,MAJOR,1,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S1854,SonarQube,java:S1854,MatchRatingApproachEncoder,301,301,MAJOR,1,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S1854,SonarQube,java:S1854,MatchRatingApproachEncoder,303,303,MAJOR,1,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S1854,SonarQube,java:S1854,MatchRatingApproachEncoder,304,304,MAJOR,1,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S5361,SonarQube,java:S5361,MatchRatingApproachEncoder,409,409,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S5361,SonarQube,java:S5361,MatchRatingApproachEncoder,410,410,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S5361,SonarQube,java:S5361,MatchRatingApproachEncoder,411,411,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S5361,SonarQube,java:S5361,MatchRatingApproachEncoder,412,412,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S5361,SonarQube,java:S5361,MatchRatingApproachEncoder,413,413,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,SonarQube: S125,SonarQube,java:S125,MatchRatingApproachEncoder,417,417,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,md5Crypt,179,301,MAJOR,15,false
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,md5Crypt,179,301,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,SonarQube: S3776,SonarQube,java:S3776,md5Crypt,179,179,CRITICAL,12,false
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,SonarQube: S125,SonarQube,java:S125,md5Crypt,282,282,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,SonarQube: S1118,SonarQube,java:S1118,Md5Crypt,48,48,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/Metaphone.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,metaphone,92,336,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/Metaphone.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,metaphone,92,336,CRITICAL,20,true
+src/main/java/org/apache/commons/codec/language/Metaphone.java,SonarQube: S3776,SonarQube,java:S3776,metaphone,92,92,CRITICAL,142,true
+src/main/java/org/apache/commons/codec/language/ColognePhonetic.java,SonarQube: S3776,SonarQube,java:S3776,ColognePhonetic,319,319,CRITICAL,40,false
+src/main/java/org/apache/commons/codec/language/ColognePhonetic.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,colognePhonetic,319,402,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/ColognePhonetic.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,colognePhonetic,319,402,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,SonarQube: S117,SonarQube,java:S117,fromAscii,176,176,MINOR,2,false
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,SonarQube: S117,SonarQube,java:S117,fromAscii,203,203,MINOR,2,false
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,SonarQube: S117,SonarQube,java:S117,toAsciiBytes,243,243,MINOR,2,false
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,SonarQube: S117,SonarQube,java:S117,toAsciiChars,273,273,MINOR,2,false
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,SonarQube: S1135,SonarQube,java:S1135,BinaryCodec,30,30,INFO,,false
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,SonarQube: S1135,SonarQube,java:S1135,BinaryCodec,31,31,INFO,,false
+src/main/java/org/apache/commons/codec/language/Soundex.java,SonarQube: S7158,SonarQube,java:S7158,soundex,233,233,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/Soundex.java,SonarQube: S1197,SonarQube,java:S1197,soundex,236,236,MINOR,5,false
+src/main/java/org/apache/commons/codec/language/Soundex.java,SonarQube: S1659,SonarQube,java:S1659,soundex,237,237,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/Soundex.java,SonarQube: S1659,SonarQube,java:S1659,soundex,238,238,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/Nysiis.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,transcodeRemaining,118,167,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/Nysiis.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,transcodeRemaining,118,167,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/language/Nysiis.java,SonarQube: S3776,SonarQube,java:S3776,transcodeRemaining,118,118,CRITICAL,8,false
+src/main/java/org/apache/commons/codec/language/Nysiis.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,nysiis,246,316,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/Nysiis.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,nysiis,246,316,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/language/Nysiis.java,SonarQube: S3776,SonarQube,java:S3776,nysiis,246,246,CRITICAL,11,false
+src/main/java/org/apache/commons/codec/language/Nysiis.java,SonarQube: S7158,SonarQube,java:S7158,nysiis,254,254,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,SonarQube: S1124,SonarQube,java:S1124,Languages,61,61,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,SonarQube: S7158,SonarQube,java:S7158,Languages,190,190,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,SonarQube: S1845,SonarQube,java:S1845,Languages,206,206,BLOCKER,10,false
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getInstance,169,200,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,SomeLanguages,83,296,MAJOR,30,false
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,SonarQube: S1186,SonarQube,java:S1186,mark,75,75,CRITICAL,5,true
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,read,128,169,MAJOR,15,true
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,read,128,169,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,SonarQube: S3776,SonarQube,java:S3776,read,128,128,CRITICAL,11,true
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,SonarQube: S1197,SonarQube,java:S1197,read,128,128,MINOR,5,true
+src/main/java/org/apache/commons/codec/language/bm/Lang.java,SonarQube: S3776,SonarQube,java:S3776,Lang,129,129,CRITICAL,14,false
+src/main/java/org/apache/commons/codec/language/bm/Lang.java,SonarQube: S7158,SonarQube,java:S7158,Lang,161,161,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/bm/Lang.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,loadFromResource,129,185,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/bm/Lang.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,loadFromResource,129,185,CRITICAL,20,false
+src/main/java/org/apache/commons/codec/net/RFC1522Codec.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,decodeText,124,156,MAJOR,15,false
+src/main/java/org/apache/commons/codec/binary/BaseNCodecOutputStream.java,SonarQube: S1197,SonarQube,java:S1197,write,90,90,MINOR,5,false
+src/main/java/org/apache/commons/codec/binary/BaseNCodecOutputStream.java,SonarQube: S1135,SonarQube,java:S1135,BaseNCodecOutputStream,50,50,INFO,,false
+src/main/java/org/apache/commons/codec/language/RefinedSoundex.java,SonarQube: S7158,SonarQube,java:S7158,soundex,180,180,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/RefinedSoundex.java,SonarQube: S1659,SonarQube,java:S1659,soundex,187,187,MINOR,2,false
+src/main/java/org/apache/commons/codec/digest/Crypt.java,SonarQube: S1118,SonarQube,java:S1118,Crypt,31,31,MAJOR,5,false
+src/main/java/org/apache/commons/codec/Charsets.java,SonarQube: S1118,SonarQube,java:S1118,Charsets,59,59,MAJOR,5,false
+src/main/java/org/apache/commons/codec/cli/Digest.java,SonarQube: S106,SonarQube,java:S106,println,88,88,MAJOR,10,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,encode,45,129,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S7158,SonarQube,java:S7158,encode,47,47,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,73,73,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,74,74,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,75,75,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,76,76,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,77,77,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,78,78,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,79,79,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,80,80,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,81,81,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,82,82,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,83,83,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,84,84,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,85,85,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,86,86,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,87,87,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,88,88,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,89,89,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,92,92,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,95,95,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,96,96,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,97,97,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,98,98,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,106,106,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,107,107,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,109,109,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,111,111,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,112,112,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,114,114,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,115,115,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,117,117,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,120,120,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,SonarQube: S5361,SonarQube,java:S5361,encode,122,122,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,encode,45,125,MAJOR,15,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S7158,SonarQube,java:S7158,encode,47,47,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,69,69,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,70,70,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,71,71,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,72,72,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,73,73,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,74,74,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,75,75,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,76,76,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,77,77,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,78,78,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,79,79,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,80,80,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,81,81,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,82,82,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,83,83,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,84,84,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,85,85,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,89,89,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,90,90,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,91,91,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,99,99,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,100,100,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,101,101,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,102,102,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,103,103,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,105,105,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,106,106,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,107,107,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,108,108,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,109,109,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,110,110,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,111,111,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,112,112,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,113,113,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,114,114,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,117,117,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,SonarQube: S5361,SonarQube,java:S5361,encode,118,118,CRITICAL,2,false
+src/main/java/org/apache/commons/codec/language/SoundexUtils.java,SonarQube: S7158,SonarQube,java:S7158,clean,42,42,MINOR,2,false
+src/main/java/org/apache/commons/codec/language/SoundexUtils.java,SonarQube: S1118,SonarQube,java:S1118,SoundexUtils,31,31,MAJOR,5,false
+src/main/java/org/apache/commons/codec/CharEncoding.java,SonarQube: S1118,SonarQube,java:S1118,CharEncoding,58,58,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/Caverphone.java,SonarQube: S1124,SonarQube,java:S1124,Caverphone,41,41,MINOR,2,false
+src/main/java/org/apache/commons/codec/digest/B64.java,SonarQube: S2245,SonarQube,java:S2245,getRandomSalt,75,75,MAJOR,10,false
+src/main/java/org/apache/commons/codec/digest/B64.java,SonarQube: S2119,SonarQube,java:S2119,getRandomSalt,75,75,CRITICAL,5,false
+src/main/java/org/apache/commons/codec/digest/B64.java,SonarQube: S1118,SonarQube,java:S1118,B64,33,33,MAJOR,5,false
+src/main/java/org/apache/commons/codec/digest/B64.java,SonarQube: S1135,SonarQube,java:S1135,B64,24,24,INFO,,false
+src/main/java/org/apache/commons/codec/StringEncoderComparator.java,SonarQube: S1133,SonarQube,java:S1133,StringEncoderComparator,47,47,INFO,10,false
+src/main/java/org/apache/commons/codec/StringEncoderComparator.java,SonarQube: S1135,SonarQube,java:S1135,StringEncoderComparator,32,32,INFO,,false
+src/main/java/org/apache/commons/codec/language/AbstractCaverphone.java,SonarQube: S1905,SonarQube,java:S1905,encode,60,60,MINOR,5,false
+src/main/java/org/apache/commons/codec/language/AbstractCaverphone.java,SonarQube: S5993,SonarQube,java:S5993,AbstractCaverphone,40,40,MAJOR,2,false
+src/main/java/org/apache/commons/codec/binary/CharSequenceUtils.java,SonarQube: S1118,SonarQube,java:S1118,CharSequenceUtils,30,30,MAJOR,5,false
+src/main/java/org/apache/commons/codec/net/Utils.java,SonarQube: S1118,SonarQube,java:S1118,Utils,30,30,MAJOR,5,false
+src/main/java/org/apache/commons/codec/language/bm/ResourceConstants.java,SonarQube: S1118,SonarQube,java:S1118,ResourceConstants,30,30,MAJOR,5,false

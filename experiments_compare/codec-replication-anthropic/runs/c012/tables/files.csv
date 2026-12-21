@@ -1,0 +1,58 @@
+path,language,status,loc_after,smells_before,smells_fixed,smells_remaining,complexity_before,complexity_after,debt_before_min,debt_saved_min,llm_model,optimizer_decision,note
+src/main/java/org/apache/commons/codec/binary/Base64.java,Java,SKIPPED,776,7,0,7,25,25,100,0,,HYBRID_GA_GREEDY approved 4/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,Java,REFACTORED,827,34,5,29,56,63,855,0,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 6/31 fixes,"Kept change (last modified in round 3): heuristic smells 1 -> 1, branch complexity 56 -> 63 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,Java,SKIPPED,525,4,0,4,38,38,44,0,,HYBRID_GA_GREEDY approved 2/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32.java,Java,SKIPPED,540,3,0,3,1,1,32,0,,HYBRID_GA_GREEDY approved 3/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Java,REFACTORED,1033,19,4,15,144,147,238,0,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 6/17 fixes,"Kept change (last modified in round 3): heuristic smells 6 -> 6, branch complexity 144 -> 147 (vs. the original code)"
+src/main/java/org/apache/commons/codec/digest/Sha2Crypt.java,Java,SKIPPED,546,3,0,3,6,6,27,0,,HYBRID_GA_GREEDY approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Java,REFACTORED,739,22,3,19,77,80,243,35,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 4/22 fixes,"Kept change (last modified in round 3): heuristic smells 5 -> 3, branch complexity 77 -> 80 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/Hex.java,Java,SKIPPED,335,4,0,4,19,19,40,0,,HYBRID_GA_GREEDY approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,Java,SKIPPED,529,7,0,7,49,49,99,0,,HYBRID_GA_GREEDY approved 4/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,Java,REFACTORED,433,4,3,1,34,34,80,0,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 4/4 fixes,"Kept change (last modified in round 2): heuristic smells 0 -> 0, branch complexity 34 -> 34 (vs. the original code)"
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Java,REFACTORED,436,31,5,28,24,28,207,50,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 6/31 fixes,"Kept change (last modified in round 2): heuristic smells 6 -> 3, branch complexity 24 -> 28 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,Java,CLEAN_PRESERVED,387,6,0,6,25,25,105,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/codec/net/URLCodec.java,Java,REFACTORED,371,6,4,2,35,35,105,0,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 4/6 fixes,"Kept change (last modified in round 3): heuristic smells 0 -> 0, branch complexity 35 -> 35 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,Java,REFACTORED,426,13,1,12,13,13,56,20,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 7/13 fixes,"Kept change (last modified in round 3): heuristic smells 2 -> 1, branch complexity 13 -> 13 (vs. the original code)"
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,Java,SKIPPED,303,5,0,5,18,18,58,0,,HYBRID_GA_GREEDY approved 4/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Metaphone.java,Java,REFACTORED,477,3,2,3,88,65,177,-30,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 3/6 fixes,"Kept change (last modified in round 2): heuristic smells 2 -> 3, branch complexity 88 -> 65 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/ColognePhonetic.java,Java,REFACTORED,446,3,1,4,44,48,75,-30,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 2/3 fixes,"Kept change (last modified in round 1): heuristic smells 2 -> 3, branch complexity 44 -> 48 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,Java,SKIPPED,302,6,0,6,33,33,38,0,,HYBRID_GA_GREEDY approved 4/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Soundex.java,Java,SKIPPED,285,4,0,4,19,19,11,0,,HYBRID_GA_GREEDY approved 3/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/QCodec.java,Java,CLEAN_PRESERVED,359,0,0,0,33,33,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/net/BCodec.java,Java,CLEAN_PRESERVED,252,0,0,0,23,23,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/Nysiis.java,Java,SKIPPED,320,7,0,7,28,28,92,0,,HYBRID_GA_GREEDY approved 4/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,Java,SKIPPED,296,5,0,5,46,46,59,0,,HYBRID_GA_GREEDY approved 4/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,Java,SKIPPED,212,5,0,5,27,27,56,0,,HYBRID_GA_GREEDY approved 4/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/BeiderMorseEncoder.java,Java,CLEAN_PRESERVED,182,0,0,0,11,11,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/Lang.java,Java,CLEAN_PRESERVED,232,4,0,4,13,13,51,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/codec/net/RFC1522Codec.java,Java,SKIPPED,187,1,0,1,14,14,15,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/BaseNCodecOutputStream.java,Java,SKIPPED,154,2,0,2,14,14,20,0,,HYBRID_GA_GREEDY approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base64OutputStream.java,Java,CLEAN_PRESERVED,89,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/RefinedSoundex.java,Java,SKIPPED,206,2,0,2,10,10,4,0,,HYBRID_GA_GREEDY approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/Crypt.java,Java,SKIPPED,152,1,0,1,8,8,5,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32OutputStream.java,Java,CLEAN_PRESERVED,86,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/binary/Base64InputStream.java,Java,CLEAN_PRESERVED,89,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/Charsets.java,Java,SKIPPED,157,7,0,7,2,2,65,0,,HYBRID_GA_GREEDY approved 1/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32InputStream.java,Java,CLEAN_PRESERVED,86,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/digest/MessageDigestAlgorithms.java,Java,SKIPPED,72,1,0,1,0,0,15,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,Java,REFACTORED,190,34,34,0,2,9,81,15,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 34/34 fixes,"Kept change (last modified in round 1): heuristic smells 1 -> 0, branch complexity 2 -> 9 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,Java,REFACTORED,182,39,39,0,2,9,91,15,Anthropic (claude-sonnet-5-5),HYBRID_GA_GREEDY approved 39/39 fixes,"Kept change (last modified in round 1): heuristic smells 1 -> 0, branch complexity 2 -> 9 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/SoundexUtils.java,Java,SKIPPED,125,2,0,2,10,10,7,0,,HYBRID_GA_GREEDY approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/CharEncoding.java,Java,SKIPPED,114,1,0,1,0,0,5,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/DecoderException.java,Java,CLEAN_PRESERVED,87,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/Caverphone.java,Java,SKIPPED,106,1,0,1,5,5,2,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/EncoderException.java,Java,CLEAN_PRESERVED,90,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/digest/B64.java,Java,SKIPPED,80,4,0,4,2,2,35,0,,HYBRID_GA_GREEDY approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/StringEncoderComparator.java,Java,SKIPPED,92,2,0,2,4,4,25,0,,HYBRID_GA_GREEDY approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/AbstractCaverphone.java,Java,SKIPPED,80,2,0,2,3,3,7,0,,HYBRID_GA_GREEDY approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/CharSequenceUtils.java,Java,SKIPPED,80,1,0,1,0,0,5,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/Utils.java,Java,SKIPPED,51,1,0,1,2,2,5,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/Decoder.java,Java,CLEAN_PRESERVED,48,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/Encoder.java,Java,CLEAN_PRESERVED,45,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/NameType.java,Java,CLEAN_PRESERVED,54,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/RuleType.java,Java,CLEAN_PRESERVED,51,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/BinaryDecoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/ResourceConstants.java,Java,SKIPPED,38,1,0,1,0,0,5,0,,HYBRID_GA_GREEDY approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/BinaryEncoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/StringDecoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/StringEncoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,

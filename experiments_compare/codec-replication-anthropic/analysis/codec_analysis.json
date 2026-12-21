@@ -1,0 +1,457 @@
+{
+ "n_per_condition": 12,
+ "medians": {
+  "hq-ccmo": {
+   "smellsRemoved": 42.0,
+   "breakRate": 0.0,
+   "filesChanged": 8.5,
+   "attempted": 103.5,
+   "removalRate": 0.34865702479338845,
+   "sonarDebtDeltaMin": -384.5,
+   "sonarBugsDelta": 0.0
+  },
+  "all-smells": {
+   "smellsRemoved": 55.0,
+   "breakRate": 0.10161717016555727,
+   "filesChanged": 10.0,
+   "attempted": 213.0,
+   "removalRate": 0.24494014562507713,
+   "sonarDebtDeltaMin": -463.5,
+   "sonarBugsDelta": 0.0
+  },
+  "greedy-k": {
+   "smellsRemoved": 117.5,
+   "breakRate": 0.0,
+   "filesChanged": 13.0,
+   "attempted": 174.0,
+   "removalRate": 0.640426848128673,
+   "sonarDebtDeltaMin": -592.0,
+   "sonarBugsDelta": -0.5
+  },
+  "random-k": {
+   "smellsRemoved": 44.5,
+   "breakRate": 0.0,
+   "filesChanged": 8.0,
+   "attempted": 113.0,
+   "removalRate": 0.3284804753820034,
+   "sonarDebtDeltaMin": -374.5,
+   "sonarBugsDelta": 0.0
+  },
+  "hybrid-ga-matched": {
+   "smellsRemoved": 114.5,
+   "breakRate": 0.0,
+   "filesChanged": 12.0,
+   "attempted": 153.0,
+   "removalRate": 0.7040075194394599,
+   "sonarDebtDeltaMin": -602.0,
+   "sonarBugsDelta": 0.0
+  }
+ },
+ "comparisons": {
+  "all-smells": {
+   "hypothesis": "H1",
+   "hqMedian": 42.0,
+   "condMedian": 55.0,
+   "hl": 8.5,
+   "hlCI95": [
+    0.0,
+    14.0
+   ],
+   "wilcoxonP": 0.0615234375,
+   "A12_cond_vs_hq": 0.6458333333333334,
+   "hqWins": 2,
+   "condWins": 9,
+   "ties": 1,
+   "pHolm": 0.123046875
+  },
+  "greedy-k": {
+   "hypothesis": "H2",
+   "hqMedian": 42.0,
+   "condMedian": 117.5,
+   "hl": 70.0,
+   "hlCI95": [
+    53.0,
+    83.0
+   ],
+   "wilcoxonP": 0.00048828125,
+   "A12_cond_vs_hq": 1.0,
+   "hqWins": 0,
+   "condWins": 12,
+   "ties": 0,
+   "pHolm": 0.001953125
+  },
+  "random-k": {
+   "hypothesis": "H3",
+   "hqMedian": 42.0,
+   "condMedian": 44.5,
+   "hl": 0.25,
+   "hlCI95": [
+    -19.0,
+    17.5
+   ],
+   "wilcoxonP": 1.0,
+   "A12_cond_vs_hq": 0.5277777777777778,
+   "hqWins": 5,
+   "condWins": 7,
+   "ties": 0,
+   "pHolm": 1.0,
+   "tostMargin": 4.2,
+   "tostP": 0.2294921875
+  },
+  "hybrid-ga-matched": {
+   "hypothesis": "H4",
+   "hqMedian": 42.0,
+   "condMedian": 114.5,
+   "hl": 66.75,
+   "hlCI95": [
+    51.5,
+    80.5
+   ],
+   "wilcoxonP": 0.00048828125,
+   "A12_cond_vs_hq": 1.0,
+   "hqWins": 0,
+   "condWins": 12,
+   "ties": 0,
+   "pHolm": 0.001953125
+  }
+ },
+ "secondary": {
+  "all-smells": {
+   "breakRate": {
+    "hqMedian": 0.0,
+    "condMedian": 0.10161717016555727,
+    "wilcoxonP_unadjusted": 0.1015625,
+    "pairs": 12
+   },
+   "filesChanged": {
+    "hqMedian": 8.5,
+    "condMedian": 10.0,
+    "wilcoxonP_unadjusted": 0.08984375,
+    "pairs": 12
+   },
+   "attempted": {
+    "hqMedian": 103.5,
+    "condMedian": 213.0,
+    "wilcoxonP_unadjusted": 0.00048828125,
+    "pairs": 12
+   },
+   "removalRate": {
+    "hqMedian": 0.34865702479338845,
+    "condMedian": 0.24494014562507713,
+    "wilcoxonP_unadjusted": 0.00341796875,
+    "pairs": 12
+   },
+   "sonarDebtDeltaMin": {
+    "hqMedian": -384.5,
+    "condMedian": -463.5,
+    "wilcoxonP_unadjusted": 0.20361328125,
+    "pairs": 12
+   },
+   "sonarBugsDelta": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 0.390625,
+    "pairs": 12
+   }
+  },
+  "greedy-k": {
+   "breakRate": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 0.25,
+    "pairs": 12
+   },
+   "filesChanged": {
+    "hqMedian": 8.5,
+    "condMedian": 13.0,
+    "wilcoxonP_unadjusted": 0.0009765625,
+    "pairs": 12
+   },
+   "attempted": {
+    "hqMedian": 103.5,
+    "condMedian": 174.0,
+    "wilcoxonP_unadjusted": 0.00048828125,
+    "pairs": 12
+   },
+   "removalRate": {
+    "hqMedian": 0.34865702479338845,
+    "condMedian": 0.640426848128673,
+    "wilcoxonP_unadjusted": 0.00048828125,
+    "pairs": 12
+   },
+   "sonarDebtDeltaMin": {
+    "hqMedian": -384.5,
+    "condMedian": -592.0,
+    "wilcoxonP_unadjusted": 0.00048828125,
+    "pairs": 12
+   },
+   "sonarBugsDelta": {
+    "hqMedian": 0.0,
+    "condMedian": -0.5,
+    "wilcoxonP_unadjusted": 0.11328125,
+    "pairs": 12
+   }
+  },
+  "random-k": {
+   "breakRate": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 0.84375,
+    "pairs": 12
+   },
+   "filesChanged": {
+    "hqMedian": 8.5,
+    "condMedian": 8.0,
+    "wilcoxonP_unadjusted": 0.4296875,
+    "pairs": 12
+   },
+   "attempted": {
+    "hqMedian": 103.5,
+    "condMedian": 113.0,
+    "wilcoxonP_unadjusted": 0.20361328125,
+    "pairs": 12
+   },
+   "removalRate": {
+    "hqMedian": 0.34865702479338845,
+    "condMedian": 0.3284804753820034,
+    "wilcoxonP_unadjusted": 0.67724609375,
+    "pairs": 12
+   },
+   "sonarDebtDeltaMin": {
+    "hqMedian": -384.5,
+    "condMedian": -374.5,
+    "wilcoxonP_unadjusted": 0.19580078125,
+    "pairs": 12
+   },
+   "sonarBugsDelta": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 0.642578125,
+    "pairs": 12
+   }
+  },
+  "hybrid-ga-matched": {
+   "breakRate": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 0.25,
+    "pairs": 12
+   },
+   "filesChanged": {
+    "hqMedian": 8.5,
+    "condMedian": 12.0,
+    "wilcoxonP_unadjusted": 0.00048828125,
+    "pairs": 12
+   },
+   "attempted": {
+    "hqMedian": 103.5,
+    "condMedian": 153.0,
+    "wilcoxonP_unadjusted": 0.00048828125,
+    "pairs": 12
+   },
+   "removalRate": {
+    "hqMedian": 0.34865702479338845,
+    "condMedian": 0.7040075194394599,
+    "wilcoxonP_unadjusted": 0.00048828125,
+    "pairs": 12
+   },
+   "sonarDebtDeltaMin": {
+    "hqMedian": -384.5,
+    "condMedian": -602.0,
+    "wilcoxonP_unadjusted": 0.001953125,
+    "pairs": 12
+   },
+   "sonarBugsDelta": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 0.375,
+    "pairs": 12
+   }
+  }
+ },
+ "offline": {
+  "Codec-14f": {
+   "best": "Hybrid GA + Graph Blast-Radius Decomposition",
+   "bestAlgorithm": "HYBRID_GA_GREEDY",
+   "bestHv": 1.123384335937682,
+   "hqRank": 11,
+   "hqHv": 1.018939169039312,
+   "greedyRank": 5,
+   "greedyHv": 1.0856372968222245,
+   "nOptimizers": 12,
+   "smells": 307,
+   "ranking": [
+    [
+     1,
+     "Hybrid GA + Graph Blast-Radius Decomposition",
+     1.1234
+    ],
+    [
+     2,
+     "PyMoo Classic NSGA-II",
+     1.1163
+    ],
+    [
+     3,
+     "Hybrid Memetic NSGA-II + Local Search",
+     1.115
+    ],
+    [
+     4,
+     "Hybrid Optuna MOTPE + NSGA-III Reference Directions",
+     1.0875
+    ],
+    [
+     5,
+     "Greedy Heuristic Baseline",
+     1.0856
+    ],
+    [
+     6,
+     "Optuna Multi-Objective TPE (MOTPE)",
+     1.082
+    ],
+    [
+     7,
+     "Optuna NSGA-II Sampler",
+     1.0748
+    ],
+    [
+     8,
+     "Optuna CMA-ES (Tchebycheff decomposition)",
+     1.0683
+    ],
+    [
+     9,
+     "Hybrid CMA-ES + Metropolis Simulated Annealing",
+     1.0607
+    ],
+    [
+     10,
+     "Quantum-Inspired Evolutionary Algorithm (QIEA)",
+     1.033
+    ],
+    [
+     11,
+     "Hybrid Quantum-Inspired Circular Memetic (HQ-CCMO)",
+     1.0189
+    ],
+    [
+     12,
+     "Circular Permutation & Cyclic Coordinate (CCMO)",
+     0.9178
+    ]
+   ]
+  },
+  "Codec-18f": {
+   "best": "Hybrid GA + Graph Blast-Radius Decomposition",
+   "bestAlgorithm": "HYBRID_GA_GREEDY",
+   "bestHv": 1.1104499361236133,
+   "hqRank": 11,
+   "hqHv": 0.9843155259849801,
+   "greedyRank": 6,
+   "greedyHv": 1.0557040210918753,
+   "nOptimizers": 12,
+   "smells": 363,
+   "ranking": [
+    [
+     1,
+     "Hybrid GA + Graph Blast-Radius Decomposition",
+     1.1104
+    ],
+    [
+     2,
+     "PyMoo Classic NSGA-II",
+     1.1074
+    ],
+    [
+     3,
+     "Hybrid Memetic NSGA-II + Local Search",
+     1.1055
+    ],
+    [
+     4,
+     "Hybrid Optuna MOTPE + NSGA-III Reference Directions",
+     1.0679
+    ],
+    [
+     5,
+     "Optuna Multi-Objective TPE (MOTPE)",
+     1.0623
+    ],
+    [
+     6,
+     "Greedy Heuristic Baseline",
+     1.0557
+    ],
+    [
+     7,
+     "Optuna NSGA-II Sampler",
+     1.0513
+    ],
+    [
+     8,
+     "Optuna CMA-ES (Tchebycheff decomposition)",
+     1.048
+    ],
+    [
+     9,
+     "Hybrid CMA-ES + Metropolis Simulated Annealing",
+     1.0374
+    ],
+    [
+     10,
+     "Quantum-Inspired Evolutionary Algorithm (QIEA)",
+     0.9942
+    ],
+    [
+     11,
+     "Hybrid Quantum-Inspired Circular Memetic (HQ-CCMO)",
+     0.9843
+    ],
+    [
+     12,
+     "Circular Permutation & Cyclic Coordinate (CCMO)",
+     0.7468
+    ]
+   ]
+  }
+ },
+ "H5_supported": true,
+ "exploratory": {
+  "note": "exploratory, not pre-registered; counts removed smells among attempted ones (smell_outcomes.csv)",
+  "S5361_share": {
+   "hq-ccmo": 0.15584415584415584,
+   "all-smells": 0.11246200607902736,
+   "greedy-k": 0.6197604790419161,
+   "random-k": 0.09130434782608696,
+   "hybrid-ga-matched": 0.5985691573926868
+  },
+  "excl_S5361": {
+   "all-smells": {
+    "hqMedian": 32.5,
+    "condMedian": 48.0,
+    "wilcoxonP": 0.00048828125,
+    "condWins": 12
+   },
+   "greedy-k": {
+    "hqMedian": 32.5,
+    "condMedian": 44.0,
+    "wilcoxonP": 0.015625,
+    "condWins": 8
+   },
+   "random-k": {
+    "hqMedian": 32.5,
+    "condMedian": 34.5,
+    "wilcoxonP": 0.1162109375,
+    "condWins": 9
+   },
+   "hybrid-ga-matched": {
+    "hqMedian": 32.5,
+    "condMedian": 41.0,
+    "wilcoxonP": 0.0009765625,
+    "condWins": 11
+   }
+  }
+ }
+}

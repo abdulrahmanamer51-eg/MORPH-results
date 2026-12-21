@@ -1,0 +1,11 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,64,61,95.3,95.3,7,1,1,100
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,453,446,98.5,98.5,124,76,76,100
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,82,81,98.8,98.8,7,5,5,100
+src/main/java/org/apache/commons/codec/net/URLCodec.java,87,86,98.9,98.9,9,7,7,100
+src/main/java/org/apache/commons/codec/language/Metaphone.java,168,166,98.8,98.8,252,144,142,98.6
+src/main/java/org/apache/commons/codec/language/ColognePhonetic.java,120,115,95.8,95.8,78,44,42,95.5
+src/main/java/org/apache/commons/codec/language/Nysiis.java,86,86,100,100,70,26,26,100
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,77,67,87,87,14,7,7,100
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,64,64,100,100,85,42,42,100
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,61,61,100,100,102,43,43,100

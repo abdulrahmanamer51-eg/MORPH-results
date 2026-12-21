@@ -1,0 +1,8 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,96,78,81.3,81.3,10,1,1,100
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,453,446,98.5,98.5,136,81,81,100
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,35,26,74.3,74.3,40,21,12,57.1
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,249,220,88.4,88.4,90,50,38,76
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,177,165,93.2,93.2,69,36,26,72.2
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,123,119,96.7,96.7,105,38,38,100
+src/main/java/org/apache/commons/codec/language/Metaphone.java,168,166,98.8,98.8,233,130,128,98.5

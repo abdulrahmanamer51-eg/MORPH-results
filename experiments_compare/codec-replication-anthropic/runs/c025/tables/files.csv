@@ -1,0 +1,58 @@
+path,language,status,loc_after,smells_before,smells_fixed,smells_remaining,complexity_before,complexity_after,debt_before_min,debt_saved_min,llm_model,optimizer_decision,note
+src/main/java/org/apache/commons/codec/binary/Base64.java,Java,SKIPPED,776,7,0,7,25,25,100,0,Anthropic (claude-sonnet-5-5),all baseline approved 7/7 fixes,"no method-scoped smell to refactor (7 class-level smells need the whole file: file has 776 lines (> 300), too large to send whole)"
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,Java,REFACTORED,821,34,3,31,56,59,855,0,Anthropic (claude-sonnet-5-5),all baseline approved 34/34 fixes,"Kept change (last modified in round 1): heuristic smells 1 -> 1, branch complexity 56 -> 59 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,Java,SKIPPED,525,4,0,4,38,38,44,0,,all baseline approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32.java,Java,SKIPPED,540,3,0,3,1,1,32,0,,all baseline approved 3/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Java,REFACTORED,1037,19,8,11,144,125,238,70,Anthropic (claude-sonnet-5-5),all baseline approved 11/14 fixes,"Kept change (last modified in round 2): heuristic smells 6 -> 2, branch complexity 144 -> 125 (vs. the original code)"
+src/main/java/org/apache/commons/codec/digest/Sha2Crypt.java,Java,SKIPPED,546,3,0,3,6,6,27,0,,all baseline approved 3/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Java,REFACTORED,757,22,6,17,77,78,243,70,Anthropic (claude-sonnet-5-5),all baseline approved 8/22 fixes,"Kept change (last modified in round 2): heuristic smells 5 -> 1, branch complexity 77 -> 78 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/Hex.java,Java,SKIPPED,335,4,0,4,19,19,40,0,,all baseline approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,Java,REFACTORED,558,7,2,5,49,51,99,0,Anthropic (claude-sonnet-5-5),all baseline approved 7/7 fixes,"Kept change (last modified in round 3): heuristic smells 2 -> 2, branch complexity 49 -> 51 (vs. the original code)"
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,Java,SKIPPED,433,4,0,4,34,34,80,0,,all baseline approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Java,REFACTORED,426,31,13,19,24,28,207,20,Anthropic (claude-sonnet-5-5),all baseline approved 12/21 fixes,"Kept change (last modified in round 3): heuristic smells 6 -> 4, branch complexity 24 -> 28 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,Java,REFACTORED,399,6,3,3,25,26,105,0,Anthropic (claude-sonnet-5-5),all baseline approved 5/5 fixes,"Kept change (last modified in round 3): heuristic smells 1 -> 1, branch complexity 25 -> 26 (vs. the original code)"
+src/main/java/org/apache/commons/codec/net/URLCodec.java,Java,REFACTORED,372,6,4,4,35,35,105,-15,Anthropic (claude-sonnet-5-5),all baseline approved 6/6 fixes,"Kept change (last modified in round 2): heuristic smells 0 -> 1, branch complexity 35 -> 35 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,Java,SKIPPED,427,13,0,13,13,13,56,0,,all baseline approved 13/13 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,Java,SKIPPED,303,5,0,5,18,18,58,0,,all baseline approved 5/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Metaphone.java,Java,REFACTORED,463,3,2,5,88,56,177,-50,Anthropic (claude-sonnet-5-5),all baseline approved 6/6 fixes,"Kept change (last modified in round 3): heuristic smells 2 -> 4, branch complexity 88 -> 56 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/ColognePhonetic.java,Java,SKIPPED,442,3,0,3,44,44,75,0,,all baseline approved 3/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,Java,SKIPPED,302,6,0,6,33,33,38,0,,all baseline approved 6/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Soundex.java,Java,SKIPPED,285,4,0,4,19,19,11,0,,all baseline approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/QCodec.java,Java,CLEAN_PRESERVED,359,0,0,0,33,33,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/net/BCodec.java,Java,CLEAN_PRESERVED,252,0,0,0,23,23,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/Nysiis.java,Java,SKIPPED,320,7,0,7,28,28,92,0,,all baseline approved 7/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,Java,SKIPPED,296,5,0,5,46,46,59,0,,all baseline approved 5/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,Java,SKIPPED,212,5,0,5,27,27,56,0,,all baseline approved 5/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/BeiderMorseEncoder.java,Java,CLEAN_PRESERVED,182,0,0,0,11,11,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/Lang.java,Java,SKIPPED,232,4,0,4,13,13,51,0,,all baseline approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/RFC1522Codec.java,Java,SKIPPED,187,1,0,1,14,14,15,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/BaseNCodecOutputStream.java,Java,SKIPPED,154,2,0,2,14,14,20,0,,all baseline approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base64OutputStream.java,Java,CLEAN_PRESERVED,89,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/RefinedSoundex.java,Java,SKIPPED,206,2,0,2,10,10,4,0,,all baseline approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/Crypt.java,Java,SKIPPED,152,1,0,1,8,8,5,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32OutputStream.java,Java,CLEAN_PRESERVED,86,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/binary/Base64InputStream.java,Java,CLEAN_PRESERVED,89,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/Charsets.java,Java,SKIPPED,157,7,0,7,2,2,65,0,,all baseline approved 7/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32InputStream.java,Java,CLEAN_PRESERVED,86,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/digest/MessageDigestAlgorithms.java,Java,SKIPPED,72,1,0,1,0,0,15,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,Java,SKIPPED,132,34,0,34,2,2,81,0,,all baseline approved 34/34 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,Java,SKIPPED,128,39,0,39,2,2,91,0,,all baseline approved 39/39 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/SoundexUtils.java,Java,SKIPPED,125,2,0,2,10,10,7,0,,all baseline approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/CharEncoding.java,Java,SKIPPED,114,1,0,1,0,0,5,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/DecoderException.java,Java,CLEAN_PRESERVED,87,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/Caverphone.java,Java,SKIPPED,106,1,0,1,5,5,2,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/EncoderException.java,Java,CLEAN_PRESERVED,90,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/digest/B64.java,Java,SKIPPED,80,4,0,4,2,2,35,0,,all baseline approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/StringEncoderComparator.java,Java,SKIPPED,92,2,0,2,4,4,25,0,,all baseline approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/AbstractCaverphone.java,Java,SKIPPED,80,2,0,2,3,3,7,0,,all baseline approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/CharSequenceUtils.java,Java,SKIPPED,80,1,0,1,0,0,5,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/Utils.java,Java,SKIPPED,51,1,0,1,2,2,5,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/Decoder.java,Java,CLEAN_PRESERVED,48,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/Encoder.java,Java,CLEAN_PRESERVED,45,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/NameType.java,Java,CLEAN_PRESERVED,54,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/RuleType.java,Java,CLEAN_PRESERVED,51,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/BinaryDecoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/ResourceConstants.java,Java,SKIPPED,38,1,0,1,0,0,5,0,,all baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/BinaryEncoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/StringDecoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/StringEncoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,

@@ -1,0 +1,64 @@
+path,language,status,loc_after,smells_before,smells_fixed,smells_remaining,complexity_before,complexity_after,debt_before_min,debt_saved_min,llm_model,optimizer_decision,note
+src/main/java/org/apache/commons/codec/binary/Base64.java,Java,SKIPPED,786,7,0,7,25,25,96,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/DigestUtils.java,Java,REFACTORED,1148,35,5,30,75,78,875,0,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 5/32 fixes,"Kept change (last modified in round 3): heuristic smells 1 -> 1, branch complexity 75 -> 78 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/BaseNCodec.java,Java,SKIPPED,546,4,0,4,40,40,44,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/HmacUtils.java,Java,SKIPPED,1089,9,0,9,59,59,110,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 4/9 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32.java,Java,SKIPPED,539,3,0,3,1,1,28,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/DoubleMetaphone.java,Java,REFACTORED,1019,19,6,13,144,116,238,50,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 12/19 fixes,"Kept change (last modified in round 1): heuristic smells 6 -> 3, branch complexity 144 -> 116 (vs. the original code)"
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32C.java,Java,SKIPPED,641,22,0,22,13,13,139,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 9/22 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/PureJavaCrc32.java,Java,SKIPPED,633,12,0,12,14,14,113,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/12 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/Sha2Crypt.java,Java,SKIPPED,546,3,0,3,6,6,26,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/Rule.java,Java,SKIPPED,729,22,0,22,77,77,238,0,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 6/22 fixes,"no method-scoped smell to refactor (6 class-level smells need the whole file: file has 729 lines (> 300), too large to send whole)"
+src/main/java/org/apache/commons/codec/binary/Hex.java,Java,SKIPPED,492,5,0,5,33,33,70,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/PhoneticEngine.java,Java,REFACTORED,559,7,2,5,49,51,99,0,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 6/7 fixes,"Kept change (last modified in round 1): heuristic smells 2 -> 2, branch complexity 49 -> 51 (vs. the original code)"
+src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java,Java,REFACTORED,619,9,3,6,51,41,183,35,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 5/9 fixes,"Kept change (last modified in round 1): heuristic smells 4 -> 2, branch complexity 51 -> 41 (vs. the original code)"
+src/main/java/org/apache/commons/codec/digest/UnixCrypt.java,Java,REFACTORED,440,31,11,21,24,29,207,20,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 9/23 fixes,"Kept change (last modified in round 3): heuristic smells 6 -> 4, branch complexity 24 -> 29 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/DaitchMokotoffSoundex.java,Java,REFACTORED,583,12,3,10,48,45,197,20,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 5/12 fixes,"Kept change (last modified in round 2): heuristic smells 2 -> 1, branch complexity 48 -> 45 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/StringUtils.java,Java,SKIPPED,422,6,0,6,28,28,105,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/URLCodec.java,Java,REFACTORED,378,6,3,3,35,35,105,0,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 4/6 fixes,"Kept change (last modified in round 3): heuristic smells 0 -> 0, branch complexity 35 -> 35 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/MatchRatingApproachEncoder.java,Java,SKIPPED,424,13,0,13,13,13,56,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 8/13 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/Md5Crypt.java,Java,SKIPPED,303,5,0,5,18,18,57,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Metaphone.java,Java,REFACTORED,446,3,1,8,88,90,177,-100,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/3 fixes,"Kept change (last modified in round 2): heuristic smells 2 -> 7, branch complexity 88 -> 90 (vs. the original code)"
+src/main/java/org/apache/commons/codec/language/ColognePhonetic.java,Java,REFACTORED,472,3,2,2,44,52,75,-10,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/4 fixes,"Kept change (last modified in round 3): heuristic smells 2 -> 2, branch complexity 44 -> 52 (vs. the original code)"
+src/main/java/org/apache/commons/codec/binary/BinaryCodec.java,Java,SKIPPED,302,6,0,6,33,33,38,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Soundex.java,Java,SKIPPED,255,4,0,4,15,15,11,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/QCodec.java,Java,CLEAN_PRESERVED,359,0,0,0,33,33,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/net/BCodec.java,Java,CLEAN_PRESERVED,252,0,0,0,23,23,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/Nysiis.java,Java,SKIPPED,319,7,0,7,28,28,91,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/Languages.java,Java,SKIPPED,296,5,0,5,46,46,59,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/BaseNCodecInputStream.java,Java,SKIPPED,212,5,0,5,27,27,56,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/bm/BeiderMorseEncoder.java,Java,CLEAN_PRESERVED,185,0,0,0,11,11,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/Lang.java,Java,SKIPPED,232,4,0,4,13,13,51,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/RFC1522Codec.java,Java,SKIPPED,187,1,0,1,14,14,15,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/BaseNCodecOutputStream.java,Java,SKIPPED,177,2,0,2,15,15,20,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base64OutputStream.java,Java,CLEAN_PRESERVED,93,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/RefinedSoundex.java,Java,SKIPPED,206,2,0,2,10,10,4,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/Crypt.java,Java,SKIPPED,154,1,0,1,8,8,5,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32OutputStream.java,Java,CLEAN_PRESERVED,90,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/binary/Base64InputStream.java,Java,CLEAN_PRESERVED,89,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/Charsets.java,Java,SKIPPED,169,1,0,1,2,2,5,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/Base32InputStream.java,Java,CLEAN_PRESERVED,86,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/digest/MessageDigestAlgorithms.java,Java,CLEAN_PRESERVED,149,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/cli/Digest.java,Java,SKIPPED,151,1,0,1,22,22,10,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Caverphone2.java,Java,SKIPPED,132,34,0,34,2,2,81,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 11/34 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/Caverphone1.java,Java,SKIPPED,128,39,0,39,2,2,91,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 23/39 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/SoundexUtils.java,Java,SKIPPED,125,2,0,2,10,10,7,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/CharEncoding.java,Java,SKIPPED,114,1,0,1,0,0,5,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/digest/HmacAlgorithms.java,Java,CLEAN_PRESERVED,121,0,0,0,2,2,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/DecoderException.java,Java,CLEAN_PRESERVED,87,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/Caverphone.java,Java,SKIPPED,106,1,0,1,5,5,2,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/EncoderException.java,Java,CLEAN_PRESERVED,90,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/digest/B64.java,Java,SKIPPED,80,4,0,4,2,2,35,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/StringEncoderComparator.java,Java,SKIPPED,92,2,0,2,4,4,25,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/language/AbstractCaverphone.java,Java,SKIPPED,81,2,0,2,3,3,7,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/binary/CharSequenceUtils.java,Java,SKIPPED,80,1,0,1,0,0,5,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/net/Utils.java,Java,CLEAN_PRESERVED,51,1,0,1,2,2,5,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/codec/Decoder.java,Java,CLEAN_PRESERVED,48,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/Encoder.java,Java,CLEAN_PRESERVED,45,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/NameType.java,Java,CLEAN_PRESERVED,54,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/RuleType.java,Java,CLEAN_PRESERVED,51,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/BinaryDecoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/language/bm/ResourceConstants.java,Java,SKIPPED,38,1,0,1,0,0,5,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/codec/BinaryEncoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/StringDecoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/codec/StringEncoder.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
