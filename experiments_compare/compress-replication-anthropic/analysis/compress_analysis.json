@@ -1,0 +1,168 @@
+{
+ "medians": {
+  "hq-ccmo": {
+   "smellsRemoved": 59.5,
+   "breakRate": 0.0,
+   "filesChanged": 9.5,
+   "attempted": 194.5,
+   "removalRate": 0.23140825654792135,
+   "sonarDebtDeltaMin": -279.5,
+   "sonarBugsDelta": -6.0
+  },
+  "greedy-k": {
+   "smellsRemoved": 58.5,
+   "breakRate": 0.0,
+   "filesChanged": 12.5,
+   "attempted": 203.0,
+   "removalRate": 0.28958297913681297,
+   "sonarDebtDeltaMin": -247.5,
+   "sonarBugsDelta": -6.0
+  },
+  "random-k": {
+   "smellsRemoved": 56.5,
+   "breakRate": 0.0,
+   "filesChanged": 9.5,
+   "attempted": 218.0,
+   "removalRate": 0.21462839597554623,
+   "sonarDebtDeltaMin": -265.5,
+   "sonarBugsDelta": -6.0
+  }
+ },
+ "comparisons": {
+  "greedy-k": {
+   "hypothesis": "H1",
+   "hqMedian": 59.5,
+   "condMedian": 58.5,
+   "hl": -4.5,
+   "hlCI95": [
+    -12.0,
+    3.5
+   ],
+   "wilcoxonP": 0.4443359375,
+   "A12_cond_vs_hq": 0.3993055555555556,
+   "hqWins": 8,
+   "condWins": 3,
+   "pHolm": 0.5576171875
+  },
+  "random-k": {
+   "hypothesis": "H2",
+   "hqMedian": 59.5,
+   "condMedian": 56.5,
+   "hl": -5.5,
+   "hlCI95": [
+    -11.0,
+    2.5
+   ],
+   "wilcoxonP": 0.27880859375,
+   "A12_cond_vs_hq": 0.3506944444444444,
+   "hqWins": 7,
+   "condWins": 5,
+   "pHolm": 0.5576171875,
+   "tostMargin": 5.95,
+   "tostP": 0.447265625
+  }
+ },
+ "secondary": {
+  "greedy-k": {
+   "breakRate": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 1.0
+   },
+   "filesChanged": {
+    "hqMedian": 9.5,
+    "condMedian": 12.5,
+    "wilcoxonP_unadjusted": 0.0009765625
+   },
+   "attempted": {
+    "hqMedian": 194.5,
+    "condMedian": 203.0,
+    "wilcoxonP_unadjusted": 0.03125
+   },
+   "removalRate": {
+    "hqMedian": 0.23140825654792135,
+    "condMedian": 0.28958297913681297,
+    "wilcoxonP_unadjusted": 0.00927734375
+   },
+   "sonarDebtDeltaMin": {
+    "hqMedian": -279.5,
+    "condMedian": -247.5,
+    "wilcoxonP_unadjusted": 0.06396484375
+   },
+   "sonarBugsDelta": {
+    "hqMedian": -6.0,
+    "condMedian": -6.0,
+    "wilcoxonP_unadjusted": 0.625
+   }
+  },
+  "random-k": {
+   "breakRate": {
+    "hqMedian": 0.0,
+    "condMedian": 0.0,
+    "wilcoxonP_unadjusted": 1.0
+   },
+   "filesChanged": {
+    "hqMedian": 9.5,
+    "condMedian": 9.5,
+    "wilcoxonP_unadjusted": 0.21484375
+   },
+   "attempted": {
+    "hqMedian": 194.5,
+    "condMedian": 218.0,
+    "wilcoxonP_unadjusted": 0.0048828125
+   },
+   "removalRate": {
+    "hqMedian": 0.23140825654792135,
+    "condMedian": 0.21462839597554623,
+    "wilcoxonP_unadjusted": 0.0048828125
+   },
+   "sonarDebtDeltaMin": {
+    "hqMedian": -279.5,
+    "condMedian": -265.5,
+    "wilcoxonP_unadjusted": 0.30126953125
+   },
+   "sonarBugsDelta": {
+    "hqMedian": -6.0,
+    "condMedian": -6.0,
+    "wilcoxonP_unadjusted": 1.0
+   }
+  }
+ },
+ "H3": {
+  "topRuleOfGreedy": "MR:LONG_METHOD",
+  "top2FilesOfGreedy": [
+   "ArArchiveInputStream.java",
+   "CpioArchiveInputStream.java"
+  ],
+  "share": {
+   "hq-ccmo": {
+    "topRule": 0.18035714285714285,
+    "top2Files": 0.3142857142857143,
+    "removedAttempted": 560
+   },
+   "greedy-k": {
+    "topRule": 0.216255442670537,
+    "top2Files": 0.3062409288824383,
+    "removedAttempted": 689
+   },
+   "random-k": {
+    "topRule": 0.1936127744510978,
+    "top2Files": 0.2874251497005988,
+    "removedAttempted": 501
+   }
+  },
+  "withoutTopRule": {
+   "hqMedian": 37.5,
+   "greedyMedian": 44.5,
+   "hl": 7.0,
+   "hlCI95": [
+    0.0,
+    14.0
+   ],
+   "wilcoxonP": 0.0517578125,
+   "greedyWins": 8
+  }
+ },
+ "offline": {},
+ "H4_supported": false
+}

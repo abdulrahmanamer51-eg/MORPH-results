@@ -1,0 +1,13 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,482,374,77.6,77.6,58,25,21,84
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,294,205,69.7,69.7,108,62,59,95.2
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,200,164,82,82,12,1,0,0
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,199,148,74.4,74.4,59,24,14,58.3
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,147,117,79.6,79.6,50,18,15,83.3
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,508,419,82.5,82.5,41,15,12,80
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorInputStream.java,108,88,81.5,81.5,30,15,12,80
+src/main/java/org/apache/commons/compress/archivers/dump/DumpArchiveInputStream.java,202,145,71.8,71.8,9,3,2,66.7
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,201,139,69.2,69.2,58,36,31,86.1
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,143,124,86.7,86.7,74,38,33,86.8
+src/main/java/org/apache/commons/compress/archivers/dump/TapeInputStream.java,111,90,81.1,81.1,41,13,13,100
+src/main/java/org/apache/commons/compress/compressors/pack200/Pack200Utils.java,31,24,77.4,77.4,26,16,14,87.5

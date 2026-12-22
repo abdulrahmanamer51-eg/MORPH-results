@@ -1,0 +1,98 @@
+path,language,status,loc_after,smells_before,smells_fixed,smells_remaining,complexity_before,complexity_after,debt_before_min,debt_saved_min,llm_model,optimizer_decision,note
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,Java,SKIPPED,970,15,0,15,45,45,137,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 8/15 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,Java,SKIPPED,927,14,0,14,64,64,104,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 4/14 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Java,SKIPPED,1496,10,0,10,98,98,150,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/10 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,Java,REFACTORED,846,12,2,10,78,82,156,35,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 7/12 fixes,"Kept change (last modified in round 2): heuristic smells 8 -> 6, branch complexity 78 -> 82 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,Java,REFACTORED,685,11,2,9,69,69,177,0,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 5/11 fixes,"Kept change (last modified in round 3): heuristic smells 3 -> 3, branch complexity 69 -> 69 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/tar/TarUtils.java,Java,SKIPPED,390,5,0,5,25,25,47,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Java,REFACTORED,1923,117,13,104,168,163,1948,30,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 12/106 fixes,"Kept change (last modified in round 3): heuristic smells 17 -> 15, branch complexity 168 -> 163 (vs. the original code)"
+src/main/java/org/apache/commons/compress/compressors/CompressorStreamFactory.java,Java,SKIPPED,218,2,0,2,9,9,35,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,Java,REFACTORED,581,17,4,14,60,62,249,20,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 7/17 fixes,"Kept change (last modified in round 3): heuristic smells 7 -> 6, branch complexity 60 -> 62 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,Java,SKIPPED,454,13,0,13,44,44,141,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/13 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,Java,SKIPPED,891,7,0,7,69,69,100,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Java,REFACTORED,1082,54,9,46,127,135,444,105,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 13/51 fixes,"Kept change (last modified in round 2): heuristic smells 11 -> 5, branch complexity 127 -> 135 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/ArchiveStreamFactory.java,Java,SKIPPED,259,3,0,3,13,13,55,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/dump/DumpArchiveEntry.java,Java,SKIPPED,809,11,0,11,67,67,122,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 5/11 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorInputStream.java,Java,SKIPPED,336,10,0,10,36,36,120,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 7/10 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/dump/DumpArchiveInputStream.java,Java,REFACTORED,570,18,4,15,68,71,247,-10,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 6/15 fixes,"Kept change (last modified in round 3): heuristic smells 8 -> 8, branch complexity 68 -> 71 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Java,REFACTORED,513,17,6,11,63,69,189,35,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 10/17 fixes,"Kept change (last modified in round 2): heuristic smells 8 -> 6, branch complexity 63 -> 69 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,Java,REFACTORED,423,19,12,7,54,52,251,35,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 10/19 fixes,"Kept change (last modified in round 1): heuristic smells 5 -> 3, branch complexity 54 -> 52 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,Java,SKIPPED,509,8,0,8,44,44,50,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/8 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ExtraFieldUtils.java,Java,SKIPPED,307,6,0,6,17,17,104,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipUtil.java,Java,SKIPPED,232,4,0,4,15,15,65,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/pack200/Pack200CompressorInputStream.java,Java,CLEAN_PRESERVED,259,0,0,0,17,17,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/utils/IOUtils.java,Java,CLEAN_PRESERVED,73,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/Zip64ExtendedInformationExtraField.java,Java,SKIPPED,356,6,0,6,26,26,15,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 4/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/dump/TapeInputStream.java,Java,REFACTORED,362,7,2,5,41,43,117,15,Anthropic (claude-sonnet-5-5),HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 5/7 fixes,"Kept change (last modified in round 3): heuristic smells 4 -> 3, branch complexity 41 -> 43 (vs. the original code)"
+src/main/java/org/apache/commons/compress/utils/ArchiveUtils.java,Java,SKIPPED,235,6,0,6,11,11,27,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/AsiExtraField.java,Java,SKIPPED,332,5,0,5,24,24,82,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,Java,SKIPPED,180,5,0,5,17,17,78,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/xz/XZCompressorInputStream.java,Java,CLEAN_PRESERVED,132,0,0,0,9,9,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/tar/TarConstants.java,Java,SKIPPED,299,2,0,2,0,0,25,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/ArchiveException.java,Java,CLEAN_PRESERVED,53,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/ArchiveInputStream.java,Java,SKIPPED,153,3,0,3,9,9,12,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/FileNameUtil.java,Java,SKIPPED,197,3,0,3,9,9,10,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/dump/DumpArchiveSummary.java,Java,SKIPPED,334,4,0,4,37,37,52,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/xz/XZUtils.java,Java,CLEAN_PRESERVED,90,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorOutputStream.java,Java,CLEAN_PRESERVED,67,0,0,0,4,4,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/GeneralPurposeBit.java,Java,SKIPPED,172,1,0,1,14,14,5,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/NioZipEncoding.java,Java,CLEAN_PRESERVED,124,1,0,1,9,9,15,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveOutputStream.java,Java,SKIPPED,239,3,0,3,32,32,36,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveEntry.java,Java,SKIPPED,190,2,0,2,16,16,30,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/ArchiveOutputStream.java,Java,CLEAN_PRESERVED,172,1,0,1,11,11,5,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/archivers/zip/ZipLong.java,Java,SKIPPED,180,4,0,4,11,11,41,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipUtils.java,Java,CLEAN_PRESERVED,101,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/Lister.java,Java,SKIPPED,68,5,0,5,6,6,50,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEightByteInteger.java,Java,SKIPPED,233,2,0,2,14,14,6,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/pack200/Pack200Utils.java,Java,SKIPPED,158,7,0,7,7,7,105,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 5/7 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/AbstractUnicodeExtraField.java,Java,SKIPPED,190,1,0,1,19,19,1,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/xz/XZCompressorOutputStream.java,Java,CLEAN_PRESERVED,99,0,0,0,5,5,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/changes/ChangeSet.java,Java,SKIPPED,164,3,0,3,18,18,26,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2Utils.java,Java,CLEAN_PRESERVED,94,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/ZipShort.java,Java,SKIPPED,147,2,0,2,11,11,35,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/CRC.java,Java,SKIPPED,134,1,0,1,0,0,5,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/UnsupportedZipFeatureException.java,Java,CLEAN_PRESERVED,90,1,0,1,3,3,30,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/archivers/zip/UnrecognizedExtraField.java,Java,CLEAN_PRESERVED,149,0,0,0,11,11,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/dump/DumpArchiveConstants.java,Java,CLEAN_PRESERVED,92,0,0,0,6,6,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEncodingHelper.java,Java,SKIPPED,250,3,0,3,12,12,9,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveInputStream.java,Java,CLEAN_PRESERVED,63,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/pack200/Pack200CompressorOutputStream.java,Java,SKIPPED,141,2,0,2,9,9,20,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioConstants.java,Java,SKIPPED,145,1,0,1,0,0,10,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/dump/DumpArchiveUtil.java,Java,SKIPPED,134,2,0,2,10,10,7,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/pack200/InMemoryCachingStreamBridge.java,Java,CLEAN_PRESERVED,45,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/UnparseableExtraFieldData.java,Java,CLEAN_PRESERVED,115,0,0,0,6,6,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/bzip2/Rand.java,Java,CLEAN_PRESERVED,91,1,0,1,1,1,5,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioUtil.java,Java,SKIPPED,107,4,0,4,5,5,14,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 3/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/JarMarker.java,Java,SKIPPED,116,1,0,1,8,8,15,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEncoding.java,Java,CLEAN_PRESERVED,85,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/changes/ChangeSetResults.java,Java,SKIPPED,94,1,0,1,3,3,2,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/changes/Change.java,Java,CLEAN_PRESERVED,97,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveEntry.java,Java,CLEAN_PRESERVED,79,1,0,1,5,5,30,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/archivers/zip/ZipExtraField.java,Java,CLEAN_PRESERVED,93,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/ArchiveEntry.java,Java,SKIPPED,47,1,0,1,4,4,15,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveSparseEntry.java,Java,CLEAN_PRESERVED,64,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/CompressorInputStream.java,Java,CLEAN_PRESERVED,71,0,0,0,5,5,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/dump/DumpArchiveException.java,Java,CLEAN_PRESERVED,47,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/utils/CountingInputStream.java,Java,CLEAN_PRESERVED,77,0,0,0,8,8,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/CompressorException.java,Java,CLEAN_PRESERVED,52,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/utils/CountingOutputStream.java,Java,CLEAN_PRESERVED,72,0,0,0,6,6,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/UnicodeCommentExtraField.java,Java,CLEAN_PRESERVED,77,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/UnicodePathExtraField.java,Java,CLEAN_PRESERVED,75,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/Zip64RequiredException.java,Java,CLEAN_PRESERVED,50,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveOutputStream.java,Java,CLEAN_PRESERVED,54,0,0,0,2,2,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2Constants.java,Java,SKIPPED,38,1,0,1,0,0,10,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/pack200/Pack200Strategy.java,Java,CLEAN_PRESERVED,46,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/dump/Dirent.java,Java,CLEAN_PRESERVED,85,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/pack200/TempFileCachingStreamBridge.java,Java,SKIPPED,57,3,0,3,1,1,55,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipConstants.java,Java,CLEAN_PRESERVED,62,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/Zip64Mode.java,Java,SKIPPED,48,3,0,3,0,0,6,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/dump/InvalidFormatException.java,Java,SKIPPED,44,1,0,1,1,1,15,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/CompressorOutputStream.java,Java,CLEAN_PRESERVED,26,1,0,1,0,0,15,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/archivers/zip/UnixStat.java,Java,SKIPPED,63,1,0,1,0,0,10,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/dump/UnsupportedCompressionAlgorithmException.java,Java,CLEAN_PRESERVED,39,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/dump/UnrecognizedFormatException.java,Java,CLEAN_PRESERVED,33,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/dump/ShortFileException.java,Java,CLEAN_PRESERVED,33,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/pack200/StreamBridge.java,Java,SKIPPED,76,1,0,1,1,1,2,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/Simple8BitZipEncoding.java,Java,SKIPPED,276,1,0,1,28,28,15,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/FallbackZipEncoding.java,Java,CLEAN_PRESERVED,96,0,0,0,5,5,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,Java,SKIPPED,411,8,0,8,43,43,110,0,,HYBRID_QUANTUM_CIRCULAR_MEMETIC approved 2/8 fixes,Not sent to the LLM: run-type limit of 5 files

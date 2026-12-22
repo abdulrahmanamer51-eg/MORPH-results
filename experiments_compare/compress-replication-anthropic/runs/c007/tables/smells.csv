@@ -1,0 +1,374 @@
+path,smell,category,rule,node,line_start,line_end,severity,debt_min,fixed_by_name
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S1130,SonarQube,java:S1130,ZipFile,255,255,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S2095,SonarQube,java:S2095,ZipFile,262,262,BLOCKER,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S3252,SonarQube,java:S3252,ZipFile,264,264,CRITICAL,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S3252,SonarQube,java:S3252,ZipFile,266,266,CRITICAL,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S1134,SonarQube,java:S1134,ZipFile,343,343,MAJOR,,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S3776,SonarQube,java:S3776,ZipFile,440,440,CRITICAL,13,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S2184,SonarQube,java:S2184,ZipFile,489,489,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S112,SonarQube,java:S112,ZipFile,515,515,MAJOR,20,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S125,SonarQube,java:S125,ZipFile,525,525,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,SonarQube: S1161,SonarQube,java:S1161,ZipFile,588,588,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,populateFromCentralDirectory,305,404,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,positionAtCentralDirectory,440,474,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,positionAtCentralDirectory,440,474,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,resolveLocalFileHeaderData,498,541,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S1858,SonarQube,java:S1858,getName,330,330,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S1858,SonarQube,java:S1858,getLinkName,357,357,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S1858,SonarQube,java:S1858,getUserName,402,402,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S1858,SonarQube,java:S1858,getGroupName,420,420,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S1858,SonarQube,java:S1858,isGNULongNameEntry,536,536,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S1126,SonarQube,java:S1126,isDirectory,553,553,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,writeEntryHeader,586,618,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,parseTarHeader,625,655,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,TarArchiveEntry,84,701,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S3776,SonarQube,java:S3776,TarArchiveEntry,661,661,CRITICAL,9,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,SonarQube: S2143,SonarQube,java:S2143,TarArchiveEntry,0,0,INFO,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,closeArchiveEntry,361,424,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,closeArchiveEntry,361,424,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,putArchiveEntry,428,467,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,putArchiveEntry,428,467,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,write,512,512,CRITICAL,12,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,SonarQube: S1066,SonarQube,java:S1066,write,515,515,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,writeLocalFileHeader,609,706,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,writeLocalFileHeader,609,609,CRITICAL,8,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,writeCentralFileHeader,731,822,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ZipArchiveOutputStream,58,942,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getNextZipEntry,107,185,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getNextZipEntry,107,185,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,SonarQube: S1854,SonarQube,java:S1854,getNextZipEntry,171,171,MAJOR,1,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,read,191,250,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,read,191,250,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,SonarQube: S3776,SonarQube,java:S3776,read,191,191,CRITICAL,26,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,closeEntry,298,330,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,SonarQube: S1659,SonarQube,java:S1659,readFully,342,342,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,SonarQube: S1659,SonarQube,java:S1659,ZipArchiveInputStream,69,69,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S1161,SonarQube,java:S1161,clone,103,103,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S2975,SonarQube,java:S2975,clone,103,103,BLOCKER,30,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S1161,SonarQube,java:S1161,setExtra,280,280,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S1161,SonarQube,java:S1161,getName,332,332,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S1161,SonarQube,java:S1161,isDirectory,340,340,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S1161,SonarQube,java:S1161,hashCode,357,357,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,ZipArchiveEntry,32,422,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S2387,SonarQube,java:S2387,ZipArchiveEntry,44,44,BLOCKER,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S1135,SonarQube,java:S1135,ZipArchiveEntry,96,96,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,SonarQube: S2143,SonarQube,java:S2143,ZipArchiveEntry,0,0,INFO,15,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,parseOctal,48,81,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarUtils.java,SonarQube: S135,SonarQube,java:S135,parseOctal,53,53,MINOR,40,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarUtils.java,SonarQube: S1135,SonarQube,java:S1135,parseOctal,76,76,INFO,,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,writeRun,442,494,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1113,SonarQube,java:S1113,finalize,499,499,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S5738,SonarQube,java:S5738,finalize,499,499,MAJOR,15,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S5738,SonarQube,java:S5738,finalize,501,501,MAJOR,15,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,initBlock,557,557,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,endBlock,571,614,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,sendMTFValues,734,775,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues,739,739,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues,746,746,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3358,SonarQube,java:S3358,sendMTFValues,747,747,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3358,SonarQube,java:S3358,sendMTFValues,748,748,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3358,SonarQube,java:S3358,sendMTFValues,748,748,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,sendMTFValues0,777,810,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues0,798,798,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,sendMTFValues1,812,928,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,sendMTFValues1,812,928,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,sendMTFValues1,812,812,CRITICAL,31,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues1,820,820,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues1,821,821,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues1,822,822,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues1,823,823,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues1,824,824,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues1,825,825,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,sendMTFValues1,899,899,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues1,911,911,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,sendMTFValues1,916,916,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues2,931,931,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues3,964,964,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues3,975,975,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,sendMTFValues4,982,1024,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,sendMTFValues4,982,1024,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,sendMTFValues4,982,982,CRITICAL,13,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues4,1008,1008,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,sendMTFValues5,1026,1061,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues5,1039,1039,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues5,1049,1049,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues5,1055,1055,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,sendMTFValues6,1063,1125,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,sendMTFValues6,1063,1125,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,sendMTFValues6,1063,1063,CRITICAL,12,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues6,1072,1072,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues6,1075,1075,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues6,1087,1087,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues6,1100,1100,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues6,1112,1112,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues6,1118,1118,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,sendMTFValues7,1127,1172,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1172,SonarQube,java:S1172,sendMTFValues7,1127,1127,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues7,1144,1144,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,sendMTFValues7,1145,1145,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,sendMTFValues7,1152,1152,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,sendMTFValues7,1163,1163,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,sendMTFValues7,1166,1166,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3358,SonarQube,java:S3358,med3,1384,1384,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3358,SonarQube,java:S3358,med3,1384,1384,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3358,SonarQube,java:S3358,med3,1384,1384,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3358,SonarQube,java:S3358,med3,1384,1384,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,blockSort,1411,1411,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,mainSort,1521,1684,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,mainSort,1521,1684,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,mainSort,1521,1521,CRITICAL,48,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,mainSort,1583,1583,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,mainSort,1658,1658,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,generateMTFValues,1714,1815,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,generateMTFValues,1714,1815,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,generateMTFValues,1714,1714,CRITICAL,31,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,BZip2CompressorOutputStream,127,1881,MAJOR,30,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,BZip2CompressorOutputStream,165,165,CRITICAL,52,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorOutputStream,181,181,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S135,SonarQube,java:S135,BZip2CompressorOutputStream,212,212,MINOR,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1854,SonarQube,java:S1854,BZip2CompressorOutputStream,238,238,MAJOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S135,SonarQube,java:S135,BZip2CompressorOutputStream,242,242,MINOR,20,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1854,SonarQube,java:S1854,BZip2CompressorOutputStream,279,279,MAJOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorOutputStream,302,302,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1450,SonarQube,java:S1450,BZip2CompressorOutputStream,353,353,MINOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,BZip2CompressorOutputStream,1190,1190,CRITICAL,312,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1119,SonarQube,java:S1119,BZip2CompressorOutputStream,1214,1214,MAJOR,30,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorOutputStream,1220,1220,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S125,SonarQube,java:S125,BZip2CompressorOutputStream,1225,1225,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S135,SonarQube,java:S135,BZip2CompressorOutputStream,1238,1238,MINOR,260,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1119,SonarQube,java:S1119,BZip2CompressorOutputStream,1238,1238,MAJOR,30,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1121,SonarQube,java:S1121,BZip2CompressorOutputStream,1241,1241,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1121,SonarQube,java:S1121,BZip2CompressorOutputStream,1259,1259,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1121,SonarQube,java:S1121,BZip2CompressorOutputStream,1259,1259,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1119,SonarQube,java:S1119,BZip2CompressorOutputStream,1261,1261,MAJOR,30,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S135,SonarQube,java:S135,BZip2CompressorOutputStream,1261,1261,MINOR,320,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1121,SonarQube,java:S1121,BZip2CompressorOutputStream,1272,1272,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1121,SonarQube,java:S1121,BZip2CompressorOutputStream,1275,1275,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3626,SonarQube,java:S3626,BZip2CompressorOutputStream,1279,1279,MINOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3626,SonarQube,java:S3626,BZip2CompressorOutputStream,1326,1326,MINOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3626,SonarQube,java:S3626,BZip2CompressorOutputStream,1332,1332,MINOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3626,SonarQube,java:S3626,BZip2CompressorOutputStream,1337,1337,MINOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3626,SonarQube,java:S3626,BZip2CompressorOutputStream,1342,1342,MINOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3626,SonarQube,java:S3626,BZip2CompressorOutputStream,1347,1347,MINOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3626,SonarQube,java:S3626,BZip2CompressorOutputStream,1352,1352,MINOR,1,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S3776,SonarQube,java:S3776,BZip2CompressorOutputStream,1417,1417,CRITICAL,40,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,BZip2CompressorOutputStream,1419,1419,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,BZip2CompressorOutputStream,1420,1420,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S117,SonarQube,java:S117,BZip2CompressorOutputStream,1421,1421,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorOutputStream,1490,1490,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorOutputStream,1505,1505,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorOutputStream,1510,1510,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorOutputStream,1515,1515,MAJOR,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1826,1826,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1827,1827,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1829,1829,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1831,1831,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1832,1832,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1833,1833,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1835,1835,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1836,1836,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1838,1838,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1839,1839,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1840,1840,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1842,1842,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1843,1843,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorOutputStream,1844,1844,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,SonarQube: S1135,SonarQube,java:S1135,BZip2CompressorOutputStream,123,123,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,SonarQube: S1186,SonarQube,java:S1186,reset,146,146,CRITICAL,5,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getNextTarEntry,162,220,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getNextTarEntry,162,220,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,SonarQube: S3776,SonarQube,java:S3776,getNextTarEntry,162,162,CRITICAL,10,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,SonarQube: S112,SonarQube,java:S112,getNextTarEntry,173,173,MAJOR,20,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,SonarQube: S1871,SonarQube,java:S1871,getNextTarEntry,185,185,MAJOR,10,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,read,239,304,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,read,239,304,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,SonarQube: S1126,SonarQube,java:S1126,matches,337,337,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,putArchiveEntry,167,205,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,putArchiveEntry,167,205,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,SonarQube: S112,SonarQube,java:S112,putArchiveEntry,187,187,MAJOR,20,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,write,258,323,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,write,258,323,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,setMode,671,691,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,CpioArchiveEntry,146,806,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,SonarQube: S1871,SonarQube,java:S1871,CpioArchiveEntry,210,210,MAJOR,10,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,SonarQube: S1117,SonarQube,java:S1117,CpioArchiveEntry,257,257,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,SonarQube: S1135,SonarQube,java:S1135,CpioArchiveEntry,265,265,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,SonarQube: S2143,SonarQube,java:S2143,CpioArchiveEntry,0,0,INFO,15,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,read0,172,209,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,read0,172,209,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,initBlock,244,282,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S125,SonarQube,java:S125,initBlock,276,276,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,recvDecodingTables,420,499,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,recvDecodingTables,420,499,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S3776,SonarQube,java:S3776,recvDecodingTables,420,420,CRITICAL,21,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,recvDecodingTables,488,488,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getAndMoveToFrontDecode,532,719,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getAndMoveToFrontDecode,532,719,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S3776,SonarQube,java:S3776,getAndMoveToFrontDecode,532,532,CRITICAL,78,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,getAndMoveToFrontDecode,567,567,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,getAndMoveToFrontDecode,568,568,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,getAndMoveToFrontDecode,569,569,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,getAndMoveToFrontDecode,570,570,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S125,SonarQube,java:S125,getAndMoveToFrontDecode,599,599,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S3626,SonarQube,java:S3626,getAndMoveToFrontDecode,605,605,MINOR,1,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S3626,SonarQube,java:S3626,getAndMoveToFrontDecode,621,621,MINOR,1,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S127,SonarQube,java:S127,getAndMoveToFrontDecode,660,660,MAJOR,10,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S125,SonarQube,java:S125,getAndMoveToFrontDecode,682,682,MAJOR,5,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S3626,SonarQube,java:S3626,getAndMoveToFrontDecode,688,688,MINOR,1,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S3626,SonarQube,java:S3626,getAndMoveToFrontDecode,704,704,MINOR,1,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getAndMoveToFrontDecode0,721,752,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,getAndMoveToFrontDecode0,725,725,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S3626,SonarQube,java:S3626,getAndMoveToFrontDecode0,739,739,MINOR,1,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,setupBlock,754,790,MAJOR,15,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S127,SonarQube,java:S127,setupBlock,766,766,MAJOR,10,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,setupRandPartA,795,795,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,setupNoRandPartA,820,820,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,setupNoRandPartC,892,892,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,BZip2CompressorInputStream,37,969,MAJOR,30,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S1659,SonarQube,java:S1659,BZip2CompressorInputStream,79,79,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S1450,SonarQube,java:S1450,BZip2CompressorInputStream,80,80,MINOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S1659,SonarQube,java:S1659,BZip2CompressorInputStream,80,80,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,84,84,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,85,85,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,86,86,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,87,87,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,88,88,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,89,89,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,90,90,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,91,91,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,92,92,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorInputStream,388,388,MAJOR,10,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorInputStream,403,403,MAJOR,10,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorInputStream,409,409,MAJOR,10,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorInputStream,410,410,MAJOR,10,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S127,SonarQube,java:S127,BZip2CompressorInputStream,412,412,MAJOR,10,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S117,SonarQube,java:S117,BZip2CompressorInputStream,516,516,MINOR,2,true
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,925,925,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,926,926,MINOR,2,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,SonarQube: S116,SonarQube,java:S116,BZip2CompressorInputStream,928,928,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/ArchiveStreamFactory.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,createArchiveInputStream,145,182,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/ArchiveStreamFactory.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,createArchiveInputStream,145,182,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getNextCPIOEntry,161,200,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getNextCPIOEntry,161,200,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1197,SonarQube,java:S1197,getNextCPIOEntry,166,166,MINOR,5,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S117,SonarQube,java:S117,getNextCPIOEntry,173,173,MINOR,2,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1197,SonarQube,java:S1197,getNextCPIOEntry,173,173,MINOR,5,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1197,SonarQube,java:S1197,getNextCPIOEntry,175,175,MINOR,5,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,read,225,262,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,read,225,262,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1066,SonarQube,java:S1066,read,241,241,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1197,SonarQube,java:S1197,readBinaryLong,283,283,MINOR,5,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1197,SonarQube,java:S1197,readAsciiLong,290,290,MINOR,5,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,readNewEntry,295,328,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1197,SonarQube,java:S1197,readCString,383,383,MINOR,5,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,matches,439,481,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,matches,439,481,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1126,SonarQube,java:S1126,matches,476,476,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,CpioArchiveInputStream,63,483,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,SonarQube: S1197,SonarQube,java:S1197,CpioArchiveInputStream,74,74,MINOR,5,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,getNextArEntry,70,149,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,getNextArEntry,70,149,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S3776,SonarQube,java:S3776,getNextArEntry,70,70,CRITICAL,13,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S1135,SonarQube,java:S1135,getNextArEntry,77,77,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S1066,SonarQube,java:S1066,getNextArEntry,99,99,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S2674,SonarQube,java:S2674,getNextArEntry,116,116,MINOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S2674,SonarQube,java:S2674,getNextArEntry,117,117,MINOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S2674,SonarQube,java:S2674,getNextArEntry,118,118,MINOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S2674,SonarQube,java:S2674,getNextArEntry,119,119,MINOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S2674,SonarQube,java:S2674,getNextArEntry,120,120,MINOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S2674,SonarQube,java:S2674,getNextArEntry,121,121,MINOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S1199,SonarQube,java:S1199,getNextArEntry,123,123,MINOR,10,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S1161,SonarQube,java:S1161,close,178,178,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S1161,SonarQube,java:S1161,read,191,191,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,matches,217,249,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,matches,217,249,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,SonarQube: S1126,SonarQube,java:S1126,matches,244,244,MINOR,2,true
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S131,SonarQube,java:S131,writeHeader,174,174,CRITICAL,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S2184,SonarQube,java:S2184,writeNewEntry,207,207,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S2184,SonarQube,java:S2184,writeOldAsciiEntry,223,223,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S1066,SonarQube,java:S1066,closeArchiveEntry,268,268,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S1197,SonarQube,java:S1197,pad,363,363,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S2184,SonarQube,java:S2184,CpioArchiveOutputStream,238,238,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S1197,SonarQube,java:S1197,CpioArchiveOutputStream,370,370,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,SonarQube: S2184,SonarQube,java:S2184,CpioArchiveOutputStream,387,387,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ExtraFieldUtils.java,SonarQube: S112,SonarQube,java:S112,register,60,60,MAJOR,20,false
+src/main/java/org/apache/commons/compress/archivers/zip/ExtraFieldUtils.java,SonarQube: S112,SonarQube,java:S112,register,62,62,MAJOR,20,false
+src/main/java/org/apache/commons/compress/archivers/zip/ExtraFieldUtils.java,SonarQube: S112,SonarQube,java:S112,register,64,64,MAJOR,20,false
+src/main/java/org/apache/commons/compress/archivers/zip/ExtraFieldUtils.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,parse,107,137,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ExtraFieldUtils.java,SonarQube: S1118,SonarQube,java:S1118,ExtraFieldUtils,31,31,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipUtil.java,SonarQube: S1905,SonarQube,java:S1905,toDosTime,57,57,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipUtil.java,SonarQube: S1118,SonarQube,java:S1118,ZipUtil,29,29,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipUtil.java,SonarQube: S1135,SonarQube,java:S1135,ZipUtil,162,162,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipUtil.java,SonarQube: S2143,SonarQube,java:S2143,ZipUtil,0,0,INFO,15,false
+src/main/java/org/apache/commons/compress/utils/ArchiveUtils.java,SonarQube: S4719,SonarQube,java:S4719,toAsciiBytes,97,97,MINOR,1,false
+src/main/java/org/apache/commons/compress/utils/ArchiveUtils.java,SonarQube: S4719,SonarQube,java:S4719,toAsciiString,111,111,MINOR,1,false
+src/main/java/org/apache/commons/compress/utils/ArchiveUtils.java,SonarQube: S1192,SonarQube,java:S1192,ArchiveUtils,70,70,CRITICAL,8,false
+src/main/java/org/apache/commons/compress/utils/ArchiveUtils.java,SonarQube: S4719,SonarQube,java:S4719,ArchiveUtils,70,70,MINOR,1,false
+src/main/java/org/apache/commons/compress/utils/ArchiveUtils.java,SonarQube: S3776,SonarQube,java:S3776,ArchiveUtils,129,129,CRITICAL,13,false
+src/main/java/org/apache/commons/compress/archivers/zip/AsiExtraField.java,SonarQube: S7158,SonarQube,java:S7158,isLink,219,219,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/zip/AsiExtraField.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,parseFromLocalFileData,262,293,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/AsiExtraField.java,SonarQube: S2975,SonarQube,java:S2975,clone,320,320,BLOCKER,30,false
+src/main/java/org/apache/commons/compress/archivers/zip/AsiExtraField.java,Heuristic: Too Many Methods in Class,Heuristic,MR:TOO_MANY_METHODS,AsiExtraField,53,331,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/zip/AsiExtraField.java,SonarQube: S1186,SonarQube,java:S1186,AsiExtraField,86,86,CRITICAL,5,false
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,perform,67,130,MAJOR,15,false
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,perform,67,130,CRITICAL,20,false
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,SonarQube: S3776,SonarQube,java:S3776,perform,67,67,CRITICAL,21,false
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,SonarQube: S135,SonarQube,java:S135,perform,87,87,MINOR,20,false
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,SonarQube: S1066,SonarQube,java:S1066,perform,100,100,MAJOR,5,false
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,SonarQube: S1066,SonarQube,java:S1066,perform,109,109,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarConstants.java,SonarQube: S1214,SonarQube,java:S1214,Module,26,26,CRITICAL,10,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarConstants.java,SonarQube: S1135,SonarQube,java:S1135,SonarQube: S1214,166,166,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/ArchiveInputStream.java,SonarQube: S116,SonarQube,java:S116,ArchiveInputStream,42,42,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/ArchiveInputStream.java,SonarQube: S125,SonarQube,java:S125,ArchiveInputStream,64,64,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorOutputStream.java,SonarQube: S1161,SonarQube,java:S1161,write,39,39,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorOutputStream.java,SonarQube: S1161,SonarQube,java:S1161,write,43,43,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorOutputStream.java,SonarQube: S1161,SonarQube,java:S1161,close,47,47,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/NioZipEncoding.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,encode,70,111,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveOutputStream.java,SonarQube: S4719,SonarQube,java:S4719,write,108,108,MINOR,1,false
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveOutputStream.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,writeEntryHeader,113,163,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveEntry.java,SonarQube: S1135,SonarQube,java:S1135,ArArchiveEntry,111,111,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveEntry.java,SonarQube: S2143,SonarQube,java:S2143,ArArchiveEntry,0,0,INFO,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipLong.java,SonarQube: S1110,SonarQube,java:S1110,getBytes,99,99,MAJOR,1,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipLong.java,SonarQube: S4201,SonarQube,java:S4201,equals,135,135,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipLong.java,SonarQube: S2975,SonarQube,java:S2975,clone,149,149,BLOCKER,30,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipLong.java,SonarQube: S125,SonarQube,java:S125,ZipLong,28,28,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/AbstractUnicodeExtraField.java,SonarQube: S4719,SonarQube,java:S4719,AbstractUnicodeExtraField,55,55,MINOR,1,false
+src/main/java/org/apache/commons/compress/changes/ChangeSet.java,SonarQube: S3776,SonarQube,java:S3776,addAddition,93,93,CRITICAL,9,false
+src/main/java/org/apache/commons/compress/changes/ChangeSet.java,SonarQube: S3776,SonarQube,java:S3776,addDeletion,128,128,CRITICAL,7,false
+src/main/java/org/apache/commons/compress/changes/ChangeSet.java,SonarQube: S1871,SonarQube,java:S1871,addDeletion,146,146,MAJOR,10,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipShort.java,SonarQube: S4201,SonarQube,java:S4201,equals,115,115,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipShort.java,SonarQube: S2975,SonarQube,java:S2975,clone,129,129,BLOCKER,30,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/CRC.java,SonarQube: S1197,SonarQube,java:S1197,CRC,27,27,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/UnrecognizedExtraField.java,SonarQube: S1168,SonarQube,java:S1168,copy,154,154,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEncodingHelper.java,SonarQube: S1118,SonarQube,java:S1118,ZipEncodingHelper,30,30,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEncodingHelper.java,SonarQube: S117,SonarQube,java:S117,ZipEncodingHelper,70,70,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEncodingHelper.java,SonarQube: S117,SonarQube,java:S117,ZipEncodingHelper,102,102,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioConstants.java,SonarQube: S1214,SonarQube,java:S1214,Module,27,27,CRITICAL,10,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/Rand.java,SonarQube: S1118,SonarQube,java:S1118,Rand,25,25,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioUtil.java,SonarQube: S1197,SonarQube,java:S1197,byteArray2long,45,45,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioUtil.java,SonarQube: S117,SonarQube,java:S117,byteArray2long,45,45,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioUtil.java,SonarQube: S1118,SonarQube,java:S1118,CpioUtil,26,26,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioUtil.java,SonarQube: S117,SonarQube,java:S117,CpioUtil,83,83,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/zip/JarMarker.java,SonarQube: S4144,SonarQube,java:S4144,getCentralDirectoryLength,69,69,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/JarMarker.java,SonarQube: S4144,SonarQube,java:S4144,getCentralDirectoryData,87,87,MAJOR,15,false
+src/main/java/org/apache/commons/compress/changes/ChangeSetResults.java,SonarQube: S1126,SonarQube,java:S1126,ChangeSetResults,88,88,MINOR,2,false
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveEntry.java,SonarQube: S1168,SonarQube,java:S1168,getCertificates,66,66,MAJOR,30,false
+src/main/java/org/apache/commons/compress/archivers/ArchiveEntry.java,SonarQube: S2143,SonarQube,java:S2143,getName,0,0,INFO,15,false
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveOutputStream.java,SonarQube: S1161,SonarQube,java:S1161,putArchiveEntry,45,45,MAJOR,5,false
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2Constants.java,SonarQube: S1214,SonarQube,java:S1214,Module,25,25,CRITICAL,10,false
+src/main/java/org/apache/commons/compress/compressors/CompressorOutputStream.java,SonarQube: S1135,SonarQube,java:S1135,CompressorOutputStream,24,24,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/zip/UnixStat.java,SonarQube: S1214,SonarQube,java:S1214,Module,24,24,CRITICAL,10,false
+src/main/java/org/apache/commons/compress/archivers/zip/Simple8BitZipEncoding.java,SonarQube: S1210,SonarQube,java:S1210,Simple8BitZipEncoding,62,62,MINOR,15,false
+src/main/java/org/apache/commons/compress/archivers/zip/Simple8BitZipEncoding.java,SonarQube: S1905,SonarQube,java:S1905,Simple8BitZipEncoding,92,92,MINOR,5,false
+src/main/java/org/apache/commons/compress/archivers/zip/Simple8BitZipEncoding.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,encodeHighChar,165,199,MAJOR,15,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S6213,SonarQube,java:S6213,isEOFRecord,157,157,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S1066,SonarQube,java:S1066,skipRecord,177,177,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S1066,SonarQube,java:S1066,readRecord,200,200,MAJOR,5,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S1168,SonarQube,java:S1168,readRecord,201,201,MAJOR,30,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,Heuristic: Long Method,Heuristic,MR:LONG_METHOD,readBlock,219,275,MAJOR,15,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,Heuristic: High Branch Complexity,Heuristic,MR:BRANCH_COMPLEXITY,readBlock,219,275,CRITICAL,20,true
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S1135,SonarQube,java:S1135,readBlock,268,268,INFO,,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S6213,SonarQube,java:S6213,writeRecord,302,302,MAJOR,5,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S106,SonarQube,java:S106,close,401,401,MAJOR,10,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S106,SonarQube,java:S106,close,402,402,MAJOR,10,false
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,SonarQube: S1066,SonarQube,java:S1066,close,408,408,MAJOR,5,true

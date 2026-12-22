@@ -1,0 +1,13 @@
+condition,round,median_original_smells_removed
+hq-ccmo,0,0
+hq-ccmo,1,12
+hq-ccmo,2,28
+hq-ccmo,3,45
+random-k,0,0
+random-k,1,13
+random-k,2,30
+random-k,3,44
+greedy-k,0,0
+greedy-k,1,12
+greedy-k,2,26
+greedy-k,3,36

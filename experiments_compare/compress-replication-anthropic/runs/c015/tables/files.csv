@@ -1,0 +1,63 @@
+path,language,status,loc_after,smells_before,smells_fixed,smells_remaining,complexity_before,complexity_after,debt_before_min,debt_saved_min,llm_model,optimizer_decision,note
+src/main/java/org/apache/commons/compress/archivers/zip/ZipFile.java,Java,REFACTORED,662,14,1,14,44,45,148,0,Anthropic (claude-sonnet-5-5),random baseline approved 6/14 fixes,"Kept change (last modified in round 3): heuristic smells 4 -> 4, branch complexity 44 -> 45 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveEntry.java,Java,REFACTORED,699,11,4,7,40,40,96,0,Anthropic (claude-sonnet-5-5),random baseline approved 8/9 fixes,"Kept change (last modified in round 3): heuristic smells 3 -> 3, branch complexity 40 -> 40 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,Java,SKIPPED,942,10,0,10,73,73,155,0,,random baseline approved 4/10 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,Java,SKIPPED,351,9,0,9,47,47,116,0,,random baseline approved 4/9 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,Java,REFACTORED,426,10,1,10,45,46,120,0,Anthropic (claude-sonnet-5-5),random baseline approved 6/10 fixes,"Kept change (last modified in round 3): heuristic smells 1 -> 1, branch complexity 45 -> 46 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/tar/TarUtils.java,Java,SKIPPED,263,3,0,3,19,19,70,0,,random baseline approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorOutputStream.java,Java,REFACTORED,1877,118,2,116,168,168,1953,0,Anthropic (claude-sonnet-5-5),random baseline approved 15/118 fixes,"Kept change (last modified in round 3): heuristic smells 17 -> 17, branch complexity 168 -> 168 (vs. the original code)"
+src/main/java/org/apache/commons/compress/compressors/CompressorStreamFactory.java,Java,CLEAN_PRESERVED,117,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,Java,SKIPPED,354,9,0,9,37,37,117,0,,random baseline approved 3/9 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveOutputStream.java,Java,REFACTORED,363,5,4,1,36,40,90,55,Anthropic (claude-sonnet-5-5),random baseline approved 4/5 fixes,"Kept change (last modified in round 2): heuristic smells 4 -> 1, branch complexity 36 -> 40 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveEntry.java,Java,SKIPPED,806,6,0,6,69,69,95,0,,random baseline approved 3/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,Java,REFACTORED,907,52,13,39,122,117,422,50,Anthropic (claude-sonnet-5-5),random baseline approved 13/49 fixes,"Kept change (last modified in round 2): heuristic smells 10 -> 7, branch complexity 122 -> 117 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/ArchiveStreamFactory.java,Java,SKIPPED,184,2,0,2,10,10,35,0,,random baseline approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorInputStream.java,Java,CLEAN_PRESERVED,73,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,Java,REFACTORED,498,18,9,9,64,67,194,70,Anthropic (claude-sonnet-5-5),random baseline approved 11/18 fixes,"Kept change (last modified in round 1): heuristic smells 8 -> 4, branch complexity 64 -> 67 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,Java,REFACTORED,272,17,16,1,34,33,215,55,Anthropic (claude-sonnet-5-5),random baseline approved 11/17 fixes,"Kept change (last modified in round 1): heuristic smells 4 -> 1, branch complexity 34 -> 33 (vs. the original code)"
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveOutputStream.java,Java,SKIPPED,422,8,0,8,40,40,40,0,,random baseline approved 4/8 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ExtraFieldUtils.java,Java,SKIPPED,187,5,0,5,19,19,80,0,,random baseline approved 3/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipUtil.java,Java,SKIPPED,171,4,0,4,7,7,40,0,,random baseline approved 2/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/utils/IOUtils.java,Java,CLEAN_PRESERVED,73,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/utils/ArchiveUtils.java,Java,SKIPPED,219,5,0,5,9,9,24,0,,random baseline approved 3/5 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/AsiExtraField.java,Java,REFACTORED,333,5,1,5,24,24,82,0,Anthropic (claude-sonnet-5-5),random baseline approved 4/5 fixes,"Kept change (last modified in round 3): heuristic smells 2 -> 2, branch complexity 24 -> 24 (vs. the original code)"
+src/main/java/org/apache/commons/compress/changes/ChangeSetPerformer.java,Java,SKIPPED,180,6,0,6,18,18,86,0,,random baseline approved 2/6 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/tar/TarConstants.java,Java,CLEAN_PRESERVED,173,2,0,2,0,0,25,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/archivers/ArchiveException.java,Java,CLEAN_PRESERVED,53,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/ArchiveInputStream.java,Java,SKIPPED,105,2,0,2,5,5,7,0,,random baseline approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipCompressorOutputStream.java,Java,SKIPPED,52,3,0,3,4,4,15,0,,random baseline approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/NioZipEncoding.java,Java,SKIPPED,124,1,0,1,9,9,15,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveOutputStream.java,Java,SKIPPED,199,2,0,2,29,29,16,0,,random baseline approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveEntry.java,Java,SKIPPED,187,2,0,2,16,16,30,0,,random baseline approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/ArchiveOutputStream.java,Java,CLEAN_PRESERVED,135,0,0,0,8,8,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/ZipLong.java,Java,SKIPPED,158,4,0,4,10,10,41,0,,random baseline approved 1/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/gzip/GzipUtils.java,Java,CLEAN_PRESERVED,142,0,0,0,9,9,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/AbstractUnicodeExtraField.java,Java,SKIPPED,169,1,0,1,16,16,1,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/changes/ChangeSet.java,Java,SKIPPED,164,3,0,3,18,18,26,0,,random baseline approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2Utils.java,Java,CLEAN_PRESERVED,113,0,0,0,7,7,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/ZipShort.java,Java,SKIPPED,138,2,0,2,10,10,35,0,,random baseline approved 2/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/CRC.java,Java,SKIPPED,134,1,0,1,0,0,5,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/UnrecognizedExtraField.java,Java,SKIPPED,157,1,0,1,13,13,30,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEncodingHelper.java,Java,SKIPPED,246,3,0,3,12,12,9,0,,random baseline approved 1/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveInputStream.java,Java,CLEAN_PRESERVED,52,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioConstants.java,Java,SKIPPED,138,1,0,1,0,0,10,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/Rand.java,Java,SKIPPED,91,1,0,1,1,1,5,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioUtil.java,Java,SKIPPED,107,4,0,4,5,5,14,0,,random baseline approved 4/4 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/JarMarker.java,Java,SKIPPED,116,2,0,2,8,8,30,0,,random baseline approved 1/2 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipEncoding.java,Java,CLEAN_PRESERVED,85,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/changes/ChangeSetResults.java,Java,CLEAN_PRESERVED,94,1,0,1,3,3,2,0,,No fix approved in 3 round(s),
+src/main/java/org/apache/commons/compress/changes/Change.java,Java,CLEAN_PRESERVED,97,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveEntry.java,Java,SKIPPED,83,1,0,1,5,5,30,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/ZipExtraField.java,Java,CLEAN_PRESERVED,93,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/ArchiveEntry.java,Java,SKIPPED,43,1,0,1,4,4,15,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/CompressorInputStream.java,Java,CLEAN_PRESERVED,46,0,0,0,3,3,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/compressors/CompressorException.java,Java,CLEAN_PRESERVED,52,0,0,0,0,0,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/UnicodeCommentExtraField.java,Java,CLEAN_PRESERVED,76,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/zip/UnicodePathExtraField.java,Java,CLEAN_PRESERVED,74,0,0,0,1,1,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/jar/JarArchiveOutputStream.java,Java,SKIPPED,53,1,0,1,2,2,5,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2Constants.java,Java,SKIPPED,38,1,0,1,0,0,10,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/compressors/CompressorOutputStream.java,Java,SKIPPED,26,1,0,1,0,0,15,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/UnixStat.java,Java,SKIPPED,63,1,0,1,0,0,10,0,,random baseline approved 1/1 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/Simple8BitZipEncoding.java,Java,SKIPPED,262,3,0,3,25,25,35,0,,random baseline approved 2/3 fixes,Not sent to the LLM: run-type limit of 5 files
+src/main/java/org/apache/commons/compress/archivers/zip/FallbackZipEncoding.java,Java,CLEAN_PRESERVED,96,0,0,0,5,5,0,0,,No smells detected,
+src/main/java/org/apache/commons/compress/archivers/tar/TarBuffer.java,Java,REFACTORED,412,11,3,8,48,47,125,0,Anthropic (claude-sonnet-5-5),random baseline approved 4/9 fixes,"Kept change (last modified in round 2): heuristic smells 2 -> 2, branch complexity 48 -> 47 (vs. the original code)"

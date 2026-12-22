@@ -1,0 +1,9 @@
+path,lines_executable,lines_covered,line_coverage_pct,line_coverage_pct_before,changed_lines,changed_executable,changed_covered,changed_coverage_pct
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveOutputStream.java,318,246,77.4,77.4,21,8,6,75
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveInputStream.java,164,150,91.5,91.5,136,79,71,89.9
+src/main/java/org/apache/commons/compress/archivers/zip/ZipArchiveEntry.java,128,108,84.4,84.4,15,4,3,75
+src/main/java/org/apache/commons/compress/archivers/tar/TarUtils.java,63,61,96.8,96.8,13,8,8,100
+src/main/java/org/apache/commons/compress/archivers/tar/TarArchiveInputStream.java,116,79,68.1,68.1,66,30,20,66.7
+src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java,488,381,78.1,78.1,49,25,25,100
+src/main/java/org/apache/commons/compress/archivers/cpio/CpioArchiveInputStream.java,200,117,58.5,58.5,76,50,36,72
+src/main/java/org/apache/commons/compress/archivers/ar/ArArchiveInputStream.java,95,80,84.2,84.2,64,25,22,88

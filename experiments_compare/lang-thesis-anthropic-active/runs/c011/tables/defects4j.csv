@@ -1,0 +1,7 @@
+metric,before,after
+compiled,true,true
+failing_tests,0,0
+line_coverage_pct,95.6,95.6
+branch_coverage_pct,,
+mutation_score_pct,,
+regressions,,0
