@@ -163,6 +163,25 @@
    "greedyWins": 8
   }
  },
- "offline": {},
- "H4_supported": false
+ "offline": {
+  "Compress-5f": {
+   "best": "Hybrid GA + Graph Blast-Radius Decomposition",
+   "bestAlgorithm": "HYBRID_GA_GREEDY",
+   "bestHv": 1.1364592547122332,
+   "hqRank": 11,
+   "hqHv": 1.0233580071155037,
+   "greedyRank": 9,
+   "nOptimizers": 12
+  },
+  "Compress-12f": {
+   "best": "Hybrid GA + Graph Blast-Radius Decomposition",
+   "bestAlgorithm": "HYBRID_GA_GREEDY",
+   "bestHv": 1.1144425145278367,
+   "hqRank": 10,
+   "hqHv": 0.9738551737166194,
+   "greedyRank": 9,
+   "nOptimizers": 12
+  }
+ },
+ "H4_supported": true
 }

@@ -15,5 +15,5 @@ Pre-registration: [`PREREG.md`](PREREG.md), committed (a13c801, 2026-12-22 03:11
 
 H3 (pre-registered sensitivity): greedy-k's most frequent removed rule is the heuristic Long Method (22% of its removals,
 18% for hq-ccmo); without it greedy-k removed 44.5 vs 37.5 attempted smells (p = 0.052). No rule cluster as on Commons
-Codec. SonarQube bugs fell in every condition (median -6 per run). Offline (H4): see `offline/` once published.
+Codec. SonarQube bugs fell in every condition (median -6 per run). Offline (H4, `offline/`): the Hybrid GA has the best median hypervolume on both versions (1.136, 1.114); HQ-CCMO ranks 11th and 10th of 12, below the greedy baseline (9th) - H4 supported.
 Files: `analysis/compress_analysis.json`, `summary/`, `ledger.jsonl`.
