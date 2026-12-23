@@ -1,0 +1,17 @@
+{
+ "hq-ccmo": {
+  "smellsRemoved": 59.5,
+  "attemptedRemoved": 46.5,
+  "collateral": 16.0
+ },
+ "greedy-k": {
+  "smellsRemoved": 58.5,
+  "attemptedRemoved": 58.5,
+  "collateral": 0.5
+ },
+ "random-k": {
+  "smellsRemoved": 56.5,
+  "attemptedRemoved": 41.0,
+  "collateral": 15.5
+ }
+}
