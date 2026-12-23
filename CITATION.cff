@@ -1,11 +1,12 @@
 cff-version: 1.2.0
 message: "If you use these results, please cite them as below."
 type: dataset
+doi: "10.5281/zenodo.25570781"
 title: "MORPH: Experimental results of Graph RAG and Multi-Objective Optimization for LLM-Based Code Refactoring"
 abstract: >-
   Experimental results, evaluation metrics and figures of MORPH (MetaRefactor), a Graph RAG-enhanced
   multi-optimizer framework for automated code quality improvement and refactoring, evaluated on
-  Defects4J (Apache Commons Lang) with SonarQube code quality assessments.
+  Defects4J (Apache Commons Lang, Codec and Compress) with SonarQube code quality assessments.
 authors:
   - given-names: Abdelrahman
     family-names: Amer
